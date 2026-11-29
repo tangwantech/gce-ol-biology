@@ -502,14 +502,14 @@ class SubscriptionActivity: AppCompatActivity(),
         val tvPaymentMessage: TextView = dialogView.findViewById(R.id.tvPaymentMessage)
         val tvTransactionUuid: TextView = dialogView.findViewById(R.id.tvTransactionUuid)
         val btnCopyUuid: MaterialButton = dialogView.findViewById(R.id.btnCopyUuid)
-        val btnOk: MaterialButton = dialogView.findViewById(R.id.btnOk)
+//        val btnOk: MaterialButton = dialogView.findViewById(R.id.btnOk)
 
         tvPendingTransactionTitle.text = "${transactionInfo.transactionStatus} TRANSACTION"
         tvPendingTransactionStatus.text = "Selected Package: ${transactionInfo.packageName}"
 
         val userMomoNumber = viewModel.getMomoNumber() ?: ""
 
-        val htmlInstruction = "Send <b>${transactionInfo.amountToPay} FCFA</b> from <b>$userMomoNumber</b> to <b>${transactionInfo.depositAccountNumber}</b> (<b>${transactionInfo.depositAccountName}</b>)."
+        val htmlInstruction = "Send <b>${transactionInfo.amountToPay} FCFA</b> from your account: <b>$userMomoNumber</b> to <b>${transactionInfo.depositAccountNumber}</b> (<b>${transactionInfo.depositAccountName}</b>)."
         tvPaymentMessage.text = Html.fromHtml(htmlInstruction, Html.FROM_HTML_MODE_LEGACY)
 
         tvTransactionUuid.text = transactionInfo.transactionUUid
@@ -532,9 +532,9 @@ class SubscriptionActivity: AppCompatActivity(),
 
         dialog?.setCanceledOnTouchOutside(false)
 
-        btnOk.setOnClickListener {
-            dialog?.dismiss()
-        }
+//        btnOk.setOnClickListener {
+//            dialog?.dismiss()
+//        }
 
         dialog?.show()
     }

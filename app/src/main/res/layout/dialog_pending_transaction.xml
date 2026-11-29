@@ -190,18 +190,18 @@
             </com.google.android.material.card.MaterialCardView>
 
             <!-- OK Button -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnOk"
-                style="@style/Widget.Material3.Button"
-                android:layout_width="match_parent"
-                android:layout_height="48dp"
-                android:layout_marginTop="18dp"
-                android:backgroundTint="@color/color_primary"
-                android:elevation="0dp"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/ok"
-                android:textSize="14sp"
-                app:cornerRadius="12dp" />
+<!--            <com.google.android.material.button.MaterialButton-->
+<!--                android:id="@+id/btnOk"-->
+<!--                style="@style/Widget.Material3.Button"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:layout_marginTop="18dp"-->
+<!--                android:backgroundTint="@color/color_primary"-->
+<!--                android:elevation="0dp"-->
+<!--                android:fontFamily="sans-serif-medium"-->
+<!--                android:text="@string/ok"-->
+<!--                android:textSize="14sp"-->
+<!--                app:cornerRadius="12dp" />-->
 
         </LinearLayout>
     </ScrollView>

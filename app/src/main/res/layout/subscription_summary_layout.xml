@@ -23,13 +23,13 @@
             android:gravity="center"
             android:orientation="vertical">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/verify_payment_info"
-                android:textColor="@color/color_primary"
-                android:textSize="20sp" />
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:fontFamily="sans-serif-medium"-->
+<!--                android:text="@string/verify_payment_info"-->
+<!--                android:textColor="@color/color_primary"-->
+<!--                android:textSize="20sp" />-->
 
             <TextView
                 android:layout_width="wrap_content"
@@ -38,7 +38,8 @@
                 android:fontFamily="sans-serif"
                 android:text="Please review your subscription details"
                 android:textColor="?android:attr/textColorSecondary"
-                android:textSize="14sp" />
+                android:textSize="16sp"
+                />
         </LinearLayout>
 
         <View
@@ -173,7 +174,7 @@
                         android:layout_weight="0.4"
                         android:fontFamily="sans-serif-medium"
                         android:text="@string/amount_to_pay"
-                        android:textColor="@color/primary_text_color"
+
                         android:textSize="15sp" />
 
                     <TextView
