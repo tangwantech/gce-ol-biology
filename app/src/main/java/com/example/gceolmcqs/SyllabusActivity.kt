@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.view.MenuItem
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.FragmentManager
 import androidx.lifecycle.ViewModelProvider
@@ -91,11 +92,31 @@ class SyllabusActivity : AppCompatActivity(), SyllabusChapterItemClickLister, Le
         }
     }
 
+    private fun showPackageExpiredDialog() {
+        AlertDialog.Builder(this)
+            .setMessage(getString(R.string.package_expired_message))
+            .setPositiveButton(getString(R.string.subscribe)) { dialog, _ ->
+                dialog.dismiss()
+                val subjectName = viewModel.getSubjectName()
+                startActivity(SubscriptionActivity.getIntent(this, 0, subjectName))
+            }
+            .setNegativeButton(getString(R.string.cancel)) { dialog, _ ->
+                dialog.dismiss()
+            }
+            .setCancelable(false)
+            .create()
+            .show()
+    }
+
     override fun onItemClick(itemIndex: Int) {
         gotoLessonsFragment(itemIndex)
     }
 
     override fun onLessonSelected(lesson: Lesson) {
-        gotoLessonNotesFragment(lesson)
+        if (viewModel.isPackageActive()) {
+            gotoLessonNotesFragment(lesson)
+        } else {
+            showPackageExpiredDialog()
+        }
     }
 }

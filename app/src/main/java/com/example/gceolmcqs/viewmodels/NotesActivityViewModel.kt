@@ -8,6 +8,14 @@ class NotesActivityViewModel: ViewModel() {
     private val userDataManager = UserDataManager()
     private var currentFragmentIndex = 0
 
+    fun isPackageActive(): Boolean {
+        return userDataManager.isSubscriptionActiveAt(0)
+    }
+
+    fun getSubjectName(): String {
+        return userDataManager.getSubjectPackageAt(0)?.subjectName ?: "Biology"
+    }
+
     fun isUserDataInitialised():Boolean{
         return userDataManager.isUserDataInitialised()
     }

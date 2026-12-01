@@ -33,6 +33,14 @@ class SyllabusViewModel: ViewModel() {
         }
     }
 
+    fun isPackageActive(): Boolean {
+        return userDataManager.isSubscriptionActiveAt(0)
+    }
+
+    fun getSubjectName(): String {
+        return userDataManager.getSubjectPackageAt(0)?.subjectName ?: "Biology"
+    }
+
     fun getChapterNamesForClassAt(classIndex: Int): List<String>{
         return syllabusRepository.getChapterNamesForClassAt(classIndex)
     }

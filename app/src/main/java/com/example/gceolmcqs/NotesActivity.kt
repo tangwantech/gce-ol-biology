@@ -3,13 +3,9 @@ package com.example.gceolmcqs
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import androidx.lifecycle.ViewModelProvider
 import com.example.gceolmcqs.databinding.ActivityNotesBinding
 import com.example.gceolmcqs.databinding.DefinitionDialogBinding
 import com.example.gceolmcqs.fragments.NotesFragment
@@ -58,13 +54,28 @@ class NotesActivity : AppCompatActivity(), TableOfContentsFragment.OnTableOfCont
         }
     }
 
+    private fun showPackageExpiredDialog() {
+        AlertDialog.Builder(this)
+            .setMessage(getString(R.string.package_expired_message))
+            .setPositiveButton(getString(R.string.subscribe)) { dialog, _ ->
+                dialog.dismiss()
+                val subjectName = viewModel.getSubjectName()
+                startActivity(SubscriptionActivity.getIntent(this, 0, subjectName))
+            }
+            .setNegativeButton(getString(R.string.cancel)) { dialog, _ ->
+                dialog.dismiss()
+            }
+            .setCancelable(false)
+            .create()
+            .show()
+    }
+
     private fun beginSetup(){
         val id = UtilityFunctions().getDeviceId(this)
         viewModel.beginSetup(id, this, object : UserDataManager.UserDataManagerListener{
             override fun onSuccess() {
                 runOnUiThread {
                     viewModel.initNotesDataRepository()
-//                    gotoCurrentFragment()
                     gotoTableOfContentsFragment()
                 }
 
@@ -83,36 +94,17 @@ class NotesActivity : AppCompatActivity(), TableOfContentsFragment.OnTableOfCont
             beginSetup()
         }else{
             viewModel.initNotesDataRepository()
-//            gotoCurrentFragment()
             gotoTableOfContentsFragment()
 
         }
     }
 
-//    private fun gotoCurrentFragment(){
-//        val count = supportFragmentManager.backStackEntryCount
-//        var currentIndex = 0
-//        if (count > 0){
-//            currentIndex = count - 1
-//
-//        }
-//        when (currentIndex){
-//            0 -> {
-//                gotoTableOfContentsFragment()
-//            }else ->{
-////                gotoNotesFragment()
-//            }
-//        }
-//    }
-
-
-    override fun onResume() {
-        super.onResume()
-
-    }
-
     override fun onTableOfContentItemClick(itemPosition: Int) {
-        gotoNotesFragment(itemPosition)
+        if (viewModel.isPackageActive()) {
+            gotoNotesFragment(itemPosition)
+        } else {
+            showPackageExpiredDialog()
+        }
     }
 
     companion object{

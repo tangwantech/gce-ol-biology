@@ -144,26 +144,26 @@
           "module": "Health education",
           "categoryOfActions": "Prevention of cardiovascular accidents and diseases",
           "lessons": [
-            { "lesson": "Review of how substances move in and out of cells (diffusion, osmosis and active transport)", "filename": "" },
-            { "lesson": "Importance of circulatory system", "filename": "" },
-            { "lesson": "composition of circulatory system", "filename": "" },
-            { "lesson": "Composition of blood", "filename": "" },
-            { "lesson": "Structure and functions of blood cells", "filename": "" },
-            { "lesson": "Blood vessels", "filename": "" },
-            { "lesson": "Comparing arteries, veins and capillaries", "filename": "" },
-            { "lesson": "Structure and function of the heart", "filename": "" },
-            { "lesson": "Pulmonary and systemic circulation", "filename": "" },
-            { "lesson": "Cardiac cycle", "filename": "" },
-            { "lesson": "Myogenic stimulation of heart beat", "filename": "" },
-            { "lesson": "Regulation of heart rate", "filename": "" },
-            { "lesson": "Blood pressure", "filename": "" },
-            { "lesson": "ABO blood group", "filename": "" },
-            { "lesson": "Antigens/Antibody reactions", "filename": "" },
-            { "lesson": "Tissue fluid formation", "filename": "" },
-            { "lesson": "Differences between blood and tissue fluid", "filename": "" },
-            { "lesson": "Differences between blood and lymph", "filename": "" },
-            { "lesson": "Importance of the lymphatic system", "filename": "" },
-            { "lesson": "Diseases and disorders of the circulatory system (Hypertension, Arterosclerosis, Anaemia, Stroke, Heart attack, Thrombosis, their causes and prevention)", "filename": "" }
+            { "lesson": "Review of how substances move in and out of cells (diffusion, osmosis and active transport)", "filename": "Transport in mammals/cellular_transport_review.html" },
+            { "lesson": "Importance of circulatory system", "filename": "Transport in mammals/importance_of_circulatory_system.html" },
+            { "lesson": "composition of circulatory system", "filename": "Transport in mammals/composition_of_circulatory_system.html" },
+            { "lesson": "Composition of blood", "filename": "Transport in mammals/composition_of_blood.html" },
+            { "lesson": "Structure and functions of blood cells", "filename": "Transport in mammals/structure_and_functions_of_blood_cells.html" },
+            { "lesson": "Blood vessels", "filename": "Transport in mammals/blood_vessels.html" },
+            { "lesson": "Comparing arteries, veins and capillaries", "filename": "Transport in mammals/comparing_arteries_veins_capillaries.html" },
+            { "lesson": "Structure and function of the heart", "filename": "Transport in mammals/structure_and_function_of_heart.html" },
+            { "lesson": "Pulmonary and systemic circulation", "filename": "Transport in mammals/pulmonary_and_systemic_circulation.html" },
+            { "lesson": "Cardiac cycle", "filename": "Transport in mammals/cardiac_cycle.html" },
+            { "lesson": "Myogenic stimulation of heart beat", "filename": "Transport in mammals/myogenic_stimulation_of_heart.html" },
+            { "lesson": "Regulation of heart rate", "filename": "Transport in mammals/regulation_of_heart_rate.html" },
+            { "lesson": "Blood pressure", "filename": "Transport in mammals/blood_pressure.html" },
+            { "lesson": "ABO blood group", "filename": "Transport in mammals/abo_blood_group.html" },
+            { "lesson": "Antigens/Antibody reactions", "filename": "Transport in mammals/antigen_antibody_reactions.html" },
+            { "lesson": "Tissue fluid formation", "filename": "Transport in mammals/tissue_fluid_formation.html" },
+            { "lesson": "Differences between blood and tissue fluid", "filename": "Transport in mammals/differences_blood_and_tissue_fluid.html" },
+            { "lesson": "Differences between blood and lymph", "filename": "Transport in mammals/differences_blood_and_lymph.html" },
+            { "lesson": "Importance of the lymphatic system", "filename": "Transport in mammals/importance_of_lymphatic_system.html" },
+            { "lesson": "Diseases and disorders of the circulatory system (Hypertension, Arterosclerosis, Anaemia, Stroke, Heart attack, Thrombosis, their causes and prevention)", "filename": "Transport in mammals/diseases_of_circulatory_system.html" }
           ]
         },
         {
@@ -171,17 +171,17 @@
           "module": "The living world",
           "categoryOfActions": "Improving food production by constructing and appropriating knowledge of mechanisms of functioning of living things",
           "lessons": [
-            { "lesson": "Nutritional requirement in plants", "filename": "" },
-            { "lesson": "The process of photosynthesis", "filename": "" },
-            { "lesson": "Adaptation of leaves to photosynthesis", "filename": "" },
-            { "lesson": "Importance of photosynthesis", "filename": "" },
-            { "lesson": "Factors affecting the rate of photosynthesis", "filename": "" },
-            { "lesson": "Experiment to demonstrate that starch is produced during photosynthesis", "filename": "" },
-            { "lesson": "Experiment to demonstrate that chlorophyll is necessary for photosynthesis", "filename": "" },
-            { "lesson": "Experiment to demonstrate that sunlight is necessary for photosynthesis", "filename": "" },
-            { "lesson": "Experiment to demonstrate that carbon dioxide is necessary for photosynthesis", "filename": "" },
-            { "lesson": "Experiment to show that oxygen is released during photosynthesis", "filename": "" },
-            { "lesson": "Fate of the products of photosynthesis", "filename": "" }
+            { "lesson": "Nutritional requirement in plants", "filename": "Nutrition in plants/nutritional_requirements_in_plants.html" },
+            { "lesson": "The process of photosynthesis", "filename": "Nutrition in plants/the_process_of_photosynthesis.html" },
+            { "lesson": "Adaptation of leaves to photosynthesis", "filename": "Nutrition in plants/adaptation_of_leaves_to_photosynthesis.html" },
+            { "lesson": "Importance of photosynthesis", "filename": "Nutrition in plants/importance_of_photosynthesis.html" },
+            { "lesson": "Factors affecting the rate of photosynthesis", "filename": "Nutrition in plants/factors_affecting_rate_of_photosynthesis.html" },
+            { "lesson": "Experiment to demonstrate that starch is produced during photosynthesis", "filename": "Nutrition in plants/experiment_starch_production_in_photosynthesis.html" },
+            { "lesson": "Experiment to demonstrate that chlorophyll is necessary for photosynthesis", "filename": "Nutrition in plants/experiment_chlorophyll_necessary_for_photosynthesis.html" },
+            { "lesson": "Experiment to demonstrate that sunlight is necessary for photosynthesis", "filename": "Nutrition in plants/experiment_sunlight_necessary_for_photosynthesis.html" },
+            { "lesson": "Experiment to demonstrate that carbon dioxide is necessary for photosynthesis", "filename": "Nutrition in plants/experiment_co2_necessary_for_photosynthesis.html" },
+            { "lesson": "Experiment to show that oxygen is released during photosynthesis", "filename": "Nutrition in plants/experiment_oxygen_released_in_photosynthesis.html" },
+            { "lesson": "Fate of the products of photosynthesis", "filename": "Nutrition in plants/fate_of_the_products_of_photosynthesis.html" }
           ]
         },
         {
@@ -189,19 +189,19 @@
           "module": "The living world",
           "categoryOfActions": "Improving food production by constructing and appropriating knowledge of mechanisms of functioning of living things",
           "lessons": [
-            { "lesson": "Notion and characteristics of enzymes", "filename": "" },
-            { "lesson": "Types and importance of enzymes", "filename": "" },
-            { "lesson": "Experiment to demonstrate enzyme activity", "filename": "" },
-            { "lesson": "Holozoic nutrition (Dentition", "filename": "" },
-            { "lesson": "function of various tooth in mammals", "filename": "" },
-            { "lesson": "Structure of incisor and molar teeth", "filename": "" },
-            { "lesson": "Structure of the human alimentary canal and its associated glands", "filename": "" },
-            { "lesson": "The process of digestion", "filename": "" },
-            { "lesson": "Structure of the villus and adaptation to its function", "filename": "" },
-            { "lesson": "Adaptation of the ileum to its function", "filename": "" },
-            { "lesson": "Cellulose digestion in ruminant herbivores", "filename": "" },
-            { "lesson": "Adaptation of herbivores and carnivores to their diet", "filename": "" },
-            { "lesson": "Other forms of animal nutrition-Saprotrophism and parasitism", "filename": "" }
+            { "lesson": "Notion and characteristics of enzymes", "filename": "Nutrition in animals/notion_and_characteristics_of_enzymes.html" },
+            { "lesson": "Types and importance of enzymes", "filename": "Nutrition in animals/types_and_importance_of_enzymes.html" },
+            { "lesson": "Experiment to demonstrate enzyme activity", "filename": "Nutrition in animals/experiment_enzyme_activity.html" },
+            { "lesson": "Holozoic nutrition (Dentition", "filename": "Nutrition in animals/holozoic_nutrition_and_dentition.html" },
+            { "lesson": "function of various tooth in mammals", "filename": "Nutrition in animals/functions_of_teeth_in_mammals.html" },
+            { "lesson": "Structure of incisor and molar teeth", "filename": "Nutrition in animals/structure_of_incisor_and_molar_teeth.html" },
+            { "lesson": "Structure of the human alimentary canal and its associated glands", "filename": "Nutrition in animals/structure_of_human_alimentary_canal.html" },
+            { "lesson": "The process of digestion", "filename": "Nutrition in animals/the_process_of_digestion.html" },
+            { "lesson": "Structure of the villus and adaptation to its function", "filename": "Nutrition in animals/structure_and_adaptations_of_villus.html" },
+            { "lesson": "Adaptation of the ileum to its function", "filename": "Nutrition in animals/adaptations_of_ileum.html" },
+            { "lesson": "Cellulose digestion in ruminant herbivores", "filename": "Nutrition in animals/cellulose_digestion_in_ruminants.html" },
+            { "lesson": "Adaptation of herbivores and carnivores to their diet", "filename": "Nutrition in animals/adaptations_of_herbivores_and_carnivores.html" },
+            { "lesson": "Other forms of animal nutrition-Saprotrophism and parasitism", "filename": "Nutrition in animals/saprotrophism_and_parasitism.html" }
           ]
         },
 
@@ -210,17 +210,17 @@
           "module": "Health education",
           "categoryOfActions": "Preventing respiratory diseases and infections",
           "lessons": [
-            { "lesson": "Notion of breathing, gaseous exchange and respiration", "filename": "" },
-            { "lesson": "Adaptation of the human respiratory system", "filename": "" },
-            { "lesson": "Mechanism of breathing (Inspiration and expiration)", "filename": "" },
-            { "lesson": "Control of breathing rate", "filename": "" },
-            { "lesson": "Volume of air exchanged during breathing", "filename": "" },
-            { "lesson": "Composition of inspired and expired air", "filename": "" },
-            { "lesson": "Gaseous exchange at the lungs and tissues", "filename": "" },
-            { "lesson": "Internal respiration (Aerobic and anaerobic respiration-Alcoholic and lactic acid fermentation)", "filename": "" },
-            { "lesson": "Diseases and disorders of the respiratory system", "filename": "" },
-            { "lesson": "Experiment to demonstrate that heat is given off during respiration (e.g. plant, animal, germinating seeds)", "filename": "" },
-            { "lesson": "Experiment to demonstrate that carbon dioxide is given off during respiration (e.g. plant, animal and yeast)", "filename": "" }
+            { "lesson": "Notion of breathing, gaseous exchange and respiration", "filename": "Breathing, gaseous exchange and respiration/notion_of_breathing_gaseous_exchange_respiration.html" },
+            { "lesson": "Adaptation of the human respiratory system", "filename": "Breathing, gaseous exchange and respiration/adaptation_of_human_respiratory_system.html" },
+            { "lesson": "Mechanism of breathing (Inspiration and expiration)", "filename": "Breathing, gaseous exchange and respiration/mechanism_of_breathing.html" },
+            { "lesson": "Control of breathing rate", "filename": "Breathing, gaseous exchange and respiration/control_of_breathing_rate.html" },
+            { "lesson": "Volume of air exchanged during breathing", "filename": "Breathing, gaseous exchange and respiration/volume_of_air_exchanged_during_breathing.html" },
+            { "lesson": "Composition of inspired and expired air", "filename": "Breathing, gaseous exchange and respiration/composition_of_inspired_and_expired_air.html" },
+            { "lesson": "Gaseous exchange at the lungs and tissues", "filename": "Breathing, gaseous exchange and respiration/gaseous_exchange_at_lungs_and_tissues.html" },
+            { "lesson": "Internal respiration (Aerobic and anaerobic respiration-Alcoholic and lactic acid fermentation)", "filename": "Breathing, gaseous exchange and respiration/internal_respiration.html" },
+            { "lesson": "Diseases and disorders of the respiratory system", "filename": "Breathing, gaseous exchange and respiration/diseases_and_disorders_of_respiratory_system.html" },
+            { "lesson": "Experiment to demonstrate that heat is given off during respiration (e.g. plant, animal, germinating seeds)", "filename": "Breathing, gaseous exchange and respiration/experiment_heat_given_off_during_respiration.html" },
+            { "lesson": "Experiment to demonstrate that carbon dioxide is given off during respiration (e.g. plant, animal and yeast)", "filename": "Breathing, gaseous exchange and respiration/experiment_co2_given_off_during_respiration.html" }
           ]
         },
         {
@@ -228,20 +228,20 @@
           "module": "Health education",
           "categoryOfActions": "Preventing infections and disorders of the excretory system",
           "lessons": [
-            { "lesson": "Notion and need for excretion", "filename": "" },
-            { "lesson": "Differences between excretion, secretion and defecation", "filename": "" },
-            { "lesson": "Excretory products plants, origin and methods of elimination", "filename": "" },
-            { "lesson": "Excretory products in animals, origin and methods of elimination", "filename": "" },
-            { "lesson": "Excretory organs in animals", "filename": "" },
-            { "lesson": "Structure of the kidney and nephron", "filename": "" },
-            { "lesson": "Function of the kidney in excretion and osmoregulation", "filename": "" },
-            { "lesson": "Role of the hypothalamus and posterior pituitary in osmoregulation", "filename": "" },
-            { "lesson": "Review of osmoregulation in marine/fresh water amoeba", "filename": "" },
-            { "lesson": "Role of the lungs", "filename": "" },
-            { "lesson": "liver and skin in excretion", "filename": "" },
-            { "lesson": "Structure and function of the mammalian skin", "filename": "" },
-            { "lesson": "Structure and function of the human liver", "filename": "" },
-            { "lesson": "Disorder and diseases of the kidney", "filename": "" }
+            { "lesson": "Notion and need for excretion", "filename": "The excretory system/notion_and_need_for_excretion.html" },
+            { "lesson": "Differences between excretion, secretion and defecation", "filename": "The excretory system/differences_excretion_secretion_defecation.html" },
+            { "lesson": "Excretory products plants, origin and methods of elimination", "filename": "The excretory system/excretory_products_in_plants.html" },
+            { "lesson": "Excretory products in animals, origin and methods of elimination", "filename": "The excretory system/excretory_products_in_animals.html" },
+            { "lesson": "Excretory organs in animals", "filename": "The excretory system/excretory_organs_in_animals.html" },
+            { "lesson": "Structure of the kidney and nephron", "filename": "The excretory system/structure_of_kidney_and_nephron.html" },
+            { "lesson": "Function of the kidney in excretion and osmoregulation", "filename": "The excretory system/function_of_kidney_excretion_osmoregulation.html" },
+            { "lesson": "Role of the hypothalamus and posterior pituitary in osmoregulation", "filename": "The excretory system/role_of_hypothalamus_and_pituitary_in_osmoregulation.html" },
+            { "lesson": "Review of osmoregulation in marine/fresh water amoeba", "filename": "The excretory system/osmoregulation_in_amoeba.html" },
+            { "lesson": "Role of the lungs", "filename": "The excretory system/role_of_lungs_in_excretion.html" },
+            { "lesson": "liver and skin in excretion", "filename": "The excretory system/role_of_liver_and_skin_in_excretion.html" },
+            { "lesson": "Structure and function of the mammalian skin", "filename": "The excretory system/structure_and_function_of_mammalian_skin.html" },
+            { "lesson": "Structure and function of the human liver", "filename": "The excretory system/structure_and_function_of_human_liver.html" },
+            { "lesson": "Disorder and diseases of the kidney", "filename": "The excretory system/disorders_and_diseases_of_kidney.html" }
           ]
         },
         {
@@ -249,12 +249,12 @@
           "module": "Health education",
           "categoryOfActions": "Preventing skeletal system deformities, diseases and accidents",
           "lessons": [
-            { "lesson": "Notion, function and types of skeletal system", "filename": "" },
-            { "lesson": "Structure of the human skeleton", "filename": "" },
-            { "lesson": "Joints, structure, types and functions", "filename": "" },
-            { "lesson": "Movement of the elbow joint", "filename": "" },
-            { "lesson": "Movement of the knee joint", "filename": "" },
-            { "lesson": "Posture and deformities", "filename": "" }
+            { "lesson": "Notion, function and types of skeletal system", "filename": "The skeletal and muscular system/notion_functions_and_types_of_skeletal_system.html" },
+            { "lesson": "Structure of the human skeleton", "filename": "The skeletal and muscular system/structure_of_human_skeleton.html" },
+            { "lesson": "Joints, structure, types and functions", "filename": "The skeletal and muscular system/joints_structure_types_functions.html" },
+            { "lesson": "Movement of the elbow joint", "filename": "The skeletal and muscular system/movement_of_elbow_joint.html" },
+            { "lesson": "Movement of the knee joint", "filename": "The skeletal and muscular system/movement_of_knee_joint.html" },
+            { "lesson": "Posture and deformities", "filename": "The skeletal and muscular system/posture_and_deformities.html" }
           ]
         },
         {
@@ -262,9 +262,9 @@
           "module": "Environmental education and sustainable development",
           "categoryOfActions": "Maintaining a clean environment and the natural equilibrium through controlled human activities",
           "lessons": [
-            { "lesson": "Harmful effects of population explosion, Urbanization and deforestation", "filename": "" },
-            { "lesson": "Pollution (Notion, types, causes and control)", "filename": "" },
-            { "lesson": "Beneficial effects of human activities on the ecosystem (e.g. conservation of natural resources, waste management, good farming methods, etc)", "filename": "" }
+            { "lesson": "Harmful effects of population explosion, Urbanization and deforestation", "filename": "Human impacts on the ecosystem/harmful_effects_population_urbanization_deforestation.html" },
+            { "lesson": "Pollution (Notion, types, causes and control)", "filename": "Human impacts on the ecosystem/pollution_types_causes_control.html" },
+            { "lesson": "Beneficial effects of human activities on the ecosystem (e.g. conservation of natural resources, waste management, good farming methods, etc)", "filename": "Human impacts on the ecosystem/beneficial_effects_of_human_activities.html" }
           ]
         },
         {
@@ -272,11 +272,11 @@
           "module": "Environmental education and sustainable development",
           "categoryOfActions": "Maintaining a clean environment and the natural equilibrium through controlled human activities",
           "lessons": [
-            { "lesson": "Pest control (Notion, types, advantages and disadvantages)", "filename": "" },
-            { "lesson": "Role of saprotrophs in the ecosystem", "filename": "" },
-            { "lesson": "Structure, feeding and lifecycle of Bread mould)", "filename": "" },
-            { "lesson": "Notion of parasitism and types", "filename": "" },
-            { "lesson": "Life cycle of Phytophtora, tapeworm and plasmodium)", "filename": "" }
+            { "lesson": "Pest control (Notion, types, advantages and disadvantages)", "filename": "Pest control/pest_control_types_advantages_disadvantages.html" },
+            { "lesson": "Role of saprotrophs in the ecosystem", "filename": "Pest control/role_of_saprotrophs_in_the_ecosystem.html" },
+            { "lesson": "Structure, feeding and lifecycle of Bread mould)", "filename": "Pest control/structure_feeding_lifecycle_of_bread_mould.html" },
+            { "lesson": "Notion of parasitism and types", "filename": "Pest control/notion_of_parasitism_and_types.html" },
+            { "lesson": "Life cycle of Phytophtora, tapeworm and plasmodium)", "filename": "Pest control/lifecycles_phytophthora_tapeworm_plasmodium.html" }
           ]
         }
       ]
@@ -300,17 +300,17 @@
           "module": "The living world",
           "categoryOfActions": "Improving food production by constructing and appropriating knowledge of mechanisms of functioning of living things",
           "lessons": [
-            { "lesson": "Notion and types of reproduction", "filename": "" },
-            { "lesson": "Advantages and disadvantages of asexual and sexual reproduction", "filename": "" },
-            { "lesson": "Comparing asexual and sexual reproduction", "filename": "" },
-            { "lesson": "Structure of a flower and function of parts", "filename": "" },
-            { "lesson": "Pollination (Notion, types, agents and importance)", "filename": "" },
-            { "lesson": "Insect and wind pollinated flowers", "filename": "" },
-            { "lesson": "Fertilization, seed and fruit formation", "filename": "" },
-            { "lesson": "Seed and fruit dispersal", "filename": "" },
-            { "lesson": "Structure of a seed", "filename": "" },
-            { "lesson": "Seed germination(Notion, types and factors necessary for seed germination)", "filename": "" },
-            { "lesson": "Experiment to demonstrate the conditions necessary for seed germination", "filename": "" }
+            { "lesson": "Notion and types of reproduction", "filename": "Reproduction in plants/notion_and_types_of_reproduction.html" },
+            { "lesson": "Advantages and disadvantages of asexual and sexual reproduction", "filename": "Reproduction in plants/advantages_and_disadvantages_of_reproduction_types.html" },
+            { "lesson": "Comparing asexual and sexual reproduction", "filename": "Reproduction in plants/comparing_asexual_and_sexual_reproduction.html" },
+            { "lesson": "Structure of a flower and function of parts", "filename": "Reproduction in plants/structure_of_a_flower.html" },
+            { "lesson": "Pollination (Notion, types, agents and importance)", "filename": "Reproduction in plants/pollination_types_agents_importance.html" },
+            { "lesson": "Insect and wind pollinated flowers", "filename": "Reproduction in plants/insect_and_wind_pollinated_flowers.html" },
+            { "lesson": "Fertilization, seed and fruit formation", "filename": "Reproduction in plants/fertilization_seed_and_fruit_formation.html" },
+            { "lesson": "Seed and fruit dispersal", "filename": "Reproduction in plants/seed_and_fruit_dispersal.html" },
+            { "lesson": "Structure of a seed", "filename": "Reproduction in plants/structure_of_a_seed.html" },
+            { "lesson": "Seed germination(Notion, types and factors necessary for seed germination)", "filename": "Reproduction in plants/seed_germination_types_and_factors.html" },
+            { "lesson": "Experiment to demonstrate the conditions necessary for seed germination", "filename": "Reproduction in plants/experiments_conditions_for_seed_germination.html" }
           ]
         },
         {
@@ -318,33 +318,33 @@
           "module": "The living world",
           "categoryOfActions": "Improving food production by constructing and appropriating knowledge of mechanisms of functioning of living things",
           "lessons": [
-            { "lesson": "Notion and types of plant movements", "filename": "" },
-            { "lesson": "Phototropism", "filename": "" },
-            { "lesson": "Geotropism", "filename": "" },
-            { "lesson": "Importance of Phototropism and geotropism", "filename": "" },
-            { "lesson": "Effects of auxins and other plant growth hormones on plant growth", "filename": "" },
-            { "lesson": "Horticulture and its importance", "filename": "" },
-            { "lesson": "Experiments to demonstrate phototropism and geotropism", "filename": "" }
+            { "lesson": "Notion and types of plant movements", "filename": "Coordination in plants/notion_and_types_of_plant_movements.html" },
+            { "lesson": "Phototropism", "filename": "Coordination in plants/phototropism.html" },
+            { "lesson": "Geotropism", "filename": "Coordination in plants/geotropism.html" },
+            { "lesson": "Importance of Phototropism and geotropism", "filename": "Coordination in plants/importance_of_phototropism_and_geotropism.html" },
+            { "lesson": "Effects of auxins and other plant growth hormones on plant growth", "filename": "Coordination in plants/effects_of_auxins_and_plant_hormones.html" },
+            { "lesson": "Horticulture and its importance", "filename": "Coordination in plants/horticulture_and_its_importance.html" },
+            { "lesson": "Experiments to demonstrate phototropism and geotropism", "filename": "Coordination in plants/experiments_phototropism_and_geotropism.html" }
           ]
         },
         {
-          "chapter": "The human nervous system",
+          "chapter": "Irritability in Humans",
           "module": "Health education",
           "categoryOfActions": "Preventing silent killer diseases",
           "lessons": [
-            { "lesson": "Irritability", "filename": "human nervous system/irritability.html" },
-            { "lesson": "Types of neurons", "filename": "human nervous system/neuron.html" },
-            { "lesson": "Structure of a motor neurone", "filename": "human nervous system/structure_of_motor_neuron.html" },
-            { "lesson": "Impulse transmission along a neurone", "filename": "human nervous system/impulse_transmission_along_a_neuron.html" },
-            { "lesson": "Impulse transmission across a synapse", "filename": "human nervous system/impulse_transmission_across_a_synapse.html" },
-            { "lesson": "Structure and function of the human brain and spinal cord", "filename": "human nervous system/brain_and_spinal_cord.html" },
-            { "lesson": "Division of the nervous system",  "filename": "human nervous system/divisions_of_nervous_system.html" },
-            { "lesson": "Voluntary and involuntary actions-reflex action and reflex arc", "filename": "human nervous system/reflex_action_reflex_arc.html" },
-            { "lesson": "Conditioned reflex", "filename": "human nervous system/conditioned_reflex.html" },
-            { "lesson": "Sense organs and their functions", "filename": "human nervous system/sense_organs.html" },
-            { "lesson": "Structure and function of the human eye", "filename": "human nervous system/human_eye.html" },
-            { "lesson": "Function of the human eye (Image formation, accomodation, color vision)", "filename": "human nervous system/functions_of_eye.html" },
-            { "lesson": "Eye defects (Long sightedness, short sightedness, presbyopia, conjunctivitis, glaucoma, cataract, astigmatism)", "filename": "human nervous system/eye_defects.html" }
+            { "lesson": "Notion of Irritability", "filename": "Irritability in humans/irritability.html" },
+            { "lesson": "Types of neurons", "filename": "Irritability in humans/neuron.html" },
+            { "lesson": "Structure of a motor neurone", "filename": "Irritability in humans/structure_of_motor_neuron.html" },
+            { "lesson": "Impulse transmission along a neurone", "filename": "Irritability in humans/impulse_transmission_along_a_neuron.html" },
+            { "lesson": "Impulse transmission across a synapse", "filename": "Irritability in humans/impulse_transmission_across_a_synapse.html" },
+            { "lesson": "Structure and function of the human brain and spinal cord", "filename": "Irritability in humans/brain_and_spinal_cord.html" },
+            { "lesson": "Division of the nervous system",  "filename": "Irritability in humans/divisions_of_nervous_system.html" },
+            { "lesson": "Voluntary and involuntary actions-reflex action and reflex arc", "filename": "Irritability in humans/reflex_action_reflex_arc.html" },
+            { "lesson": "Conditioned reflex", "filename": "Irritability in humans/conditioned_reflex.html" },
+            { "lesson": "Sense organs and their functions", "filename": "Irritability in humans/sense_organs.html" },
+            { "lesson": "Structure and function of the human eye", "filename": "Irritability in humans/human_eye.html" },
+            { "lesson": "Function of the human eye (Image formation, accomodation, color vision)", "filename": "Irritability in humans/functions_of_eye.html" },
+            { "lesson": "Eye defects (Long sightedness, short sightedness, presbyopia, conjunctivitis, glaucoma, cataract, astigmatism)", "filename": "Irritability in humans/eye_defects.html" }
           ]
         },
         {
@@ -352,11 +352,11 @@
           "module": "Health education",
           "categoryOfActions": "Preventing silent killer diseases",
           "lessons": [
-            { "lesson": "Notion and characteristics of endocrine glands and hormones", "filename": "" },
-            { "lesson": "Differences between endocrine and exocrine glands", "filename": "" },
-            { "lesson": "Position of main endocrine glands, their secretions and effects", "filename": "" },
-            { "lesson": "Hormonal control of blood glucose level", "filename": "" },
-            { "lesson": "Hormonal imbalance/consequences and some common disorders", "filename": "" }
+            { "lesson": "Notion and characteristics of endocrine glands and hormones", "filename": "Endocrine system/notion_and_characteristics_of_endocrine_glands.html" },
+            { "lesson": "Differences between endocrine and exocrine glands", "filename": "Endocrine system/differences_endocrine_and_exocrine_glands.html" },
+            { "lesson": "Position of main endocrine glands, their secretions and effects", "filename": "Endocrine system/main_endocrine_glands_secretions_effects.html" },
+            { "lesson": "Hormonal control of blood glucose level", "filename": "Endocrine system/hormonal_control_of_blood_glucose.html" },
+            { "lesson": "Hormonal imbalance/consequences and some common disorders", "filename": "Endocrine system/hormonal_imbalance_and_disorders.html" }
           ]
         },
         {
@@ -364,16 +364,16 @@
           "module": "Health education",
           "categoryOfActions": "",
           "lessons": [
-            { "lesson": "Importance of reproduction", "filename": "" },
-            { "lesson": "Structure of male and female reproductive systems", "filename": "" },
-            { "lesson": "Gametogenesis (Sperm and egg formation)", "filename": "" },
-            { "lesson": "Puberty", "filename": "" },
-            { "lesson": "Menstrual cycle", "filename": "" },
-            { "lesson": "Copulation and fertilization", "filename": "" },
-            { "lesson": "Implantation, Signs and symptoms of pregnancy", "filename": "" },
-            { "lesson": "functions of amniotic fluid and placenta", "filename": "" },
-            { "lesson": "Birth and parental care", "filename": "" },
-            { "lesson": "Family planning and birth control methods", "filename": "" }
+            { "lesson": "Importance of reproduction", "filename": "Reproduction in humans and family planning/importance_of_reproduction.html" },
+            { "lesson": "Structure of male and female reproductive systems", "filename": "Reproduction in humans and family planning/structure_of_male_and_female_reproductive_systems.html" },
+            { "lesson": "Gametogenesis (Sperm and egg formation)", "filename": "Reproduction in humans and family planning/gametogenesis_sperm_and_egg_formation.html" },
+            { "lesson": "Puberty", "filename": "Reproduction in humans and family planning/puberty.html" },
+            { "lesson": "Menstrual cycle", "filename": "Reproduction in humans and family planning/menstrual_cycle.html" },
+            { "lesson": "Copulation and fertilization", "filename": "Reproduction in humans and family planning/copulation_and_fertilization.html" },
+            { "lesson": "Implantation, Signs and symptoms of pregnancy", "filename": "Reproduction in humans and family planning/implantation_signs_and_symptoms_of_pregnancy.html" },
+            { "lesson": "functions of amniotic fluid and placenta", "filename": "Reproduction in humans and family planning/functions_of_amniotic_fluid_and_placenta.html" },
+            { "lesson": "Birth and parental care", "filename": "Reproduction in humans and family planning/birth_and_parental_care.html" },
+            { "lesson": "Family planning and birth control methods", "filename": "Reproduction in humans and family planning/family_planning_and_birth_control_methods.html" }
           ]
         },
         {
@@ -400,9 +400,9 @@
           "module": "Health education",
           "categoryOfActions": "",
           "lessons": [
-            { "lesson": "Definition of basic terminologies used in biotechnology", "filename": "" },
-            { "lesson": "Applications of biotechnology in production of human insulin, bear, wine and yoghurt, Baking", "filename": "" },
-            { "lesson": "DNA fingerprinting", "filename": "" }
+            { "lesson": "Definition of basic terminologies used in biotechnology", "filename": "Modern biotechnology/basic_terminologies_in_biotechnology.html" },
+            { "lesson": "Applications of biotechnology in production of human insulin, bear, wine and yoghurt, Baking", "filename": "Modern biotechnology/applications_of_biotechnology.html" },
+            { "lesson": "DNA fingerprinting", "filename": "Modern biotechnology/dna_fingerprinting.html" }
           ]
         },
         {
@@ -411,7 +411,7 @@
           "categoryOfActions": "Conserving the natural environment and recycling of matter in nature",
           "lessons": [
             { "lesson": "Ecological concepts (Ecosystem, environment, habitat, community, population, species, ecological niche)", "filename": "Ecology/ecological_concepts.html" },
-            { "lesson": "Effects of abiotic factors (Light, temperature, water, edaphic and topograhic factors)", "filename": "Ecology/abiotic_factors.html" },
+            { "lesson": "Effects of abiotic factors (Light, temperature, water, edaphic and topographic factors)", "filename": "Ecology/abiotic_factors.html" },
             { "lesson": "Adaptations of plants to dry habitat", "filename": "Ecology/plant_adaptations_to_dry_habitats.html" },
             { "lesson": "Adaption of plants to aquatic habitat", "filename": "Ecology/plant_adaptations_to_aquatic_habitat.html" },
             { "lesson": "Biotic interactions", "filename": "Ecology/biotic_interactions.html" },
