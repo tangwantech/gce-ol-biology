@@ -381,18 +381,18 @@
           "module": "Health education",
           "categoryOfActions": "",
           "lessons": [
-            { "lesson": "Notion of genetics and definition of key terms", "filename": "" },
-            { "lesson": "Relationship between chromosomes and genes", "filename": "" },
-            { "lesson": "Simple monohybrid cross-Complete dominance", "filename": "" },
-            { "lesson": "Test and back cross", "filename": "" },
-            { "lesson": "Incomplete dominance", "filename": "" },
-            { "lesson": "Codominance", "filename": "" },
-            { "lesson": "Sex determination", "filename": "" },
-            { "lesson": "Sex linkage", "filename": "" },
-            { "lesson": "Mutation", "filename": "" },
-            { "lesson": "Variation", "filename": "" },
-            { "lesson": "Genetic counselling", "filename": "" },
-            { "lesson": "Paternity determination", "filename": "" }
+            { "lesson": "Notion of genetics and definition of key terms", "filename": "Genetics/notion_of_genetics_and_key_terms.html" },
+            { "lesson": "Relationship between chromosomes and genes", "filename": "Genetics/relationship_between_chromosomes_and_genes.html" },
+            { "lesson": "Simple monohybrid cross-Complete dominance", "filename": "Genetics/monohybrid_cross_complete_dominance.html" },
+            { "lesson": "Test and back cross", "filename": "Genetics/test_cross_and_back_cross.html" },
+            { "lesson": "Incomplete dominance", "filename": "Genetics/incomplete_dominance.html" },
+            { "lesson": "Codominance", "filename": "Genetics/codominance.html" },
+            { "lesson": "Sex determination", "filename": "Genetics/sex_determination.html" },
+            { "lesson": "Sex linkage", "filename": "Genetics/sex_linkage.html" },
+            { "lesson": "Mutation", "filename": "Genetics/mutation.html" },
+            { "lesson": "Variation", "filename": "Genetics/variation.html" },
+            { "lesson": "Genetic counselling", "filename": "Genetics/genetic_counselling.html" },
+            { "lesson": "Paternity determination", "filename": "Genetics/paternity_determination.html" }
           ]
         },
         {

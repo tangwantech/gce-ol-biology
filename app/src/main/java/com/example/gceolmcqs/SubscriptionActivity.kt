@@ -509,7 +509,7 @@ class SubscriptionActivity: AppCompatActivity(),
 
         val userMomoNumber = viewModel.getMomoNumber() ?: ""
 
-        val htmlInstruction = "Send <b>${transactionInfo.amountToPay} FCFA</b> from your account: <b>$userMomoNumber</b> to <b>${transactionInfo.depositAccountNumber}</b> (<b>${transactionInfo.depositAccountName}</b>)."
+        val htmlInstruction = "Send <b>${transactionInfo.amountToPay} FCFA</b> From Sender account: <b>$userMomoNumber</b> To Receiver: <b>${transactionInfo.depositAccountNumber}</b> (<b>${transactionInfo.depositAccountName}</b>)."
         tvPaymentMessage.text = Html.fromHtml(htmlInstruction, Html.FROM_HTML_MODE_LEGACY)
 
         tvTransactionUuid.text = transactionInfo.transactionUUid

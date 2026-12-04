@@ -12,7 +12,8 @@
     <string name="mcq_week">MCQ Week</string>
     <string name="mcq_month">MCQ Month</string>
     <string name="type">Type</string>
-    <string name="status">Status:</string>
+    <string name="status">Status</string>
+    <string name="status_info">Status: %1$s</string>
     <string name="trial">TRIAL</string>
     <string name="active">ACTIVE</string>
     <string name="expired">EXPIRED</string>
@@ -33,7 +34,7 @@
     <string name="select">Select</string>
     <string name="select_package">Select package</string>
     <string name="pay_with">Pay with</string>
-    <string name="enter_number">Enter MOMO number</string>
+    <string name="enter_number">Enter Your MOMO number</string>
     <string name="processing_transaction">Processing Transaction</string>
     <string name="payment_status_image">payment status image</string>
     <string name="transaction_cancelled">Transaction Cancelled</string>
@@ -43,12 +44,12 @@
     <string name="retry">Retry</string>
     <string name="ok">OK</string>
     <string name="pending_transaction">Pending transaction</string>
-    <string name="time_remaining">Time remaining </string>
+    <string name="time_remaining">Time remaining</string>
     <string name="result">Result</string>
     <string name="sections_answered">Sections answered</string>
     <string name="tvPaperScore">Total Score</string>
     <string name="questions_answered">Questions answered</string>
-    <string name="score">Score: </string>
+    <string name="score">Score:</string>
     <string name="percentage">Percentage</string>
     <string name="wrong">Wrong</string>
     <string name="correct">Correct</string>
@@ -63,17 +64,16 @@
 
     <string name="activation_successful">activation successful</string>
     <string name="activation_failed">activation failed</string>
-    <string name="package_type">Package:</string>
+    <string name="package_type">Package</string>
+    <string name="package_info">Package: %1$s</string>
     <string name="amount_to_pay">Amount to pay:</string>
     <string name="transaction_id">Transaction ID:</string>
 
-    <string name="back4app_server_url">https://parseapi.back4app.com/</string>
-    <string name="back4app_app_id">k5qCXIjDC4S1MMJtpKWsJwyadC2Hb7zI2PoKei4j</string>
-    <string name="back4app_client_key">BQusbF13972k5Px17VylOsTpWhajMB171Zp0YnkG</string>
 
-<!--    <string name="back4app_server_url">https://parseapi.back4app.com/</string>-->
-<!--    <string name="back4app_app_id">lOrimb3v0d6BKwxS9JNvx8YWOPHwmffTyvCNdvfL</string>-->
-<!--    <string name="back4app_client_key">kSZftjbZrxznvvxdVBPuYJPPnscj9fgsT4M1QPh4</string>-->
+    <!-- Change BOTH strings as required -->
+    <string name="back4app_server_url">https://parseapi.back4app.com/</string>
+    <string name="back4app_app_id">9W3lYkeIpf3JWrjroH4bE9mL5HPC9ZFybVdLgOLn</string>
+    <string name="back4app_client_key">fUqJvhE2dPbRASrEbTLViYd53QOv22PY7gT6y8iB</string>
 
 
     <string name="campay_app_id">wC0GZDVBg_PuHYDwlo5rJeewzit0JSfQfLD_2_swn5twtDLLIpY6dGySSaKCVS6D4bFuWBGpM22_LmKmap2S1w</string>
@@ -81,6 +81,7 @@
     <string name="campay_app_pass_word">mKIfDgXPx3H03TocyIkxYdQg94GXKWl2b2fPcDWkVDhRggGkPKYX4hAbuiXs_3y19F2hHMeq9HW2yjZg82EmKQ</string>
     <string name="campay_token_url">https://www.campay.net/api/token/</string>
     <string name="campay_requestToPay_url">https://www.campay.net/api/collect/</string>
+
 
     <string name="statistics">Statistics</string>
     <string name="contact_us">Contact Us</string>
@@ -95,7 +96,7 @@
     <string name="subjects">Subjects</string>
     <string name="retry_message">Your current score for this section will be set to zero</string>
     <string name="_continue">Continue</string>
-    <string name="cancel">Cancel</string>access to all contents
+    <string name="cancel">Cancel</string>
     <string name="payment_received">Payment received successfully</string>
     <string name="content_access_denied_Message">This content is not available with TRIAL package. Please subscribe to another package to gain access to all contents</string>
     <string name="grade">Grade</string>
@@ -128,12 +129,15 @@
     <string name="restart">Restart</string>
     <string name="subscription">subscription</string>
     <string name="see_explanation">See Explanation</string>
+    <string name="answer_explanation">Answer Explanation</string>
+    <string name="got_it">Got It</string>
     <string name="accept">Accept</string>
     <string name="decline">Decline</string>
     <string name="company">Tangwan Tech</string>
     <string name="email">Email: tangwantech@gmail.com</string>
     <string name="next">Next</string>
     <string name="correct_answer">Correct answer:</string>
+    <string name="expires_in_label">Expires in</string>
     <string name="expires_in">Expires in: %1$s</string>
     <string name="tap_to_select_package">Tap to select package</string>
     <string name="tap_to_select_payment_method">Tap to select payment method</string>
@@ -148,8 +152,9 @@
     <string name="invalid_mobile_money_number">2. You may have entered an invalid mobile money number.</string>
     <string name="insufficient_funds_in_your_account">1. You may not have sufficient funds in your account.</string>
     <string name="canceled_the_transaction">3. You may have canceled the transaction.</string>
-    <string name="verify_payment_info">Please ensure the information below is correct before making your payment</string>
+    <string name="verify_payment_info">Please ensure that the following information is correct before making your payment</string>
     <string name="highest_score">Highest Score</string>
+    <string name="share_message">Have you been searching for an android app to help you or your loved ones practice answering multiple choice questions for GCE Biology OL Biology? Look no further. GCE OL MCQS has got you covered. Download GCE OL MCQS now and enjoy your journey to success.</string>
     <string name="section_questions">section questions</string>
     <string name="time_left_value">%1$s : %2$s</string>
     <string name="question_value">%1$s. %2$s</string>
@@ -157,13 +162,14 @@
     <string name="section_score">Score: %1$s</string>
     <string name="initialising">Initialising</string>
     <string name="network_timeout">Network timeout. Please verify you have an active internet connection</string>
+    <string name="update_app_data">Update app data</string>
     <string name="mins_tag">%1$s mins</string>
     <string name="bonus_message">Congratulations! You\'ve earned a bonus of %1$s minutes</string>
     <string name="redeem_now">Redeem now</string>
     <string name="redeem_later">Redeem later</string>
     <string name="spin_points">Spin points</string>
     <string name="bonus_time">Bonus time: %1$s</string>
-    <string name="your_revision_companion">Your revision companion</string>
+    <string name="your_revision_companion">Your ultimate revision companion</string>
     <string name="app_data_updated_successfully">App data updated successfully. Please exit and restart app for changes to take effect</string>
     <string name="checking_for_latest_update">Checking for the latest app data.</string>
     <string name="version">version %1$s</string>
@@ -175,7 +181,7 @@
     <string name="please_verify_internet_connection">Network timeout. Please verify that you have an active internet connection and try again</string>
     <string name="app_usage_reminder">Reminder to Use GCE OL MCQS</string>
     <string name="app_usage_reminder_message">You haven\'t used GCE OL Biology for a while. Tap to open it now!</string>
-    <string name="update_app_message">New version GCE OL Biology is available. Please kindly update to the latest version</string>
+    <string name="update_app_message">New version for GCE OL Biology is available. Please kindly update to the latest version</string>
     <string name="lesson_notes">Lesson Notes</string>
     <string name="paper_1">Paper 1</string>
     <string name="paper_2">Paper 2</string>
@@ -191,11 +197,11 @@
     <string name="notes">Notes</string>
     <string name="orange_money">Orange Money</string>
     <string name="mtn_mobile_money">MTN Mobile Money</string>
-    <string name="please_paste_the_transaction_unique_id">Please paste the Transaction Unique ID above as the reference message or reason when completing your transaction.</string>
+    <string name="please_paste_the_transaction_unique_id">Please copy and paste the Transaction Unique ID above as the reference message or reason when completing your payment.</string>
     <string name="copy">Copy</string>
-    <string name="transaction_reference_id">Transaction Reference ID</string>
-    <string name="payment_details">Payment Details</string>
-    <string name="important_if_you_fail_to_include_the_reference_message">⚠️ IMPORTANT: If you fail to include the reference message or send an incorrect amount, the sent amount will NOT be refunded.</string>
+    <string name="transaction_reference_id">Transaction Unique ID</string>
+    <string name="payment_details">Payment Instruction</string>
+    <string name="important_if_you_fail_to_include_the_reference_message">⚠️ IMPORTANT: If you fail to send the correct amount, or you sent from an account different from the sender\'s account you\'ve specified, or you entered an incorrect Unique ID in the place of reference message / reason, your package will not be activated and the amount sent will not be refunded.</string>
 
 
     <string-array name="paper_instruction">
@@ -203,28 +209,10 @@
         <item>questions divided into</item>
         <item>sections.</item>
         <item>Please read and understand each question before selecting your answer. If you change your mind about a selected answer, you can always select another.</item>
-        <item>There is no option to go back to the previous question.</item>
+        <item>There is no option to go back to a previous question.</item>
         <item>You must score at least</item>
-        <item>in order to see corrections to all wrong answers at the end of each section.</item>
+        <item>percent in order to see corrections to all wrong answers at the end of each section.</item>
     </string-array>
-
-<!--    <string-array name="package_types">-->
-
-<!--        <item>MCQ 3H</item>-->
-
-<!--    </string-array>-->
-
-<!--    <string-array name="package_durations">-->
-
-<!--        <item>3</item>-->
-
-<!--    </string-array>-->
-
-<!--    <string-array name="package_prices">-->
-
-<!--        <item>5</item>-->
-
-<!--    </string-array>-->
 
     <string-array name="momo_partners">
         <item>MTN MOMO</item>
