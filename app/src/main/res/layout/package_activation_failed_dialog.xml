@@ -21,7 +21,8 @@
             android:layout_height="64dp"
             android:background="@drawable/bg_explanation_icon_badge"
             android:backgroundTint="#FFEBEE"
-            android:padding="14dp">
+            android:padding="14dp"
+            android:visibility="gone">
 
             <ImageView
                 android:layout_width="match_parent"
@@ -59,10 +60,11 @@
                 android:padding="14dp">
 
                 <TextView
+                    android:id="@+id/tvFailReason"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="Possible reasons:"
+                    android:text="@string/possible_reasons"
                     android:textColor="@color/primary_text_color"
                     android:textSize="14sp" />
 
@@ -74,7 +76,8 @@
                     android:lineSpacingExtra="3dp"
                     android:text="• Insufficient Mobile Money balance\n• Invalid account or phone number\n• Transaction timed out or was canceled"
                     android:textColor="?android:attr/textColorSecondary"
-                    android:textSize="13sp" />
+                    android:textSize="13sp"
+                    android:visibility="gone"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

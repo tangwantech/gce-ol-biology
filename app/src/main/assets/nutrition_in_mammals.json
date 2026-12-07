@@ -1,0 +1,844 @@
+{
+  "title": "Nutrition in Mammals",
+  "paperData": {
+    "privateTitle": "Nutrition in Mammals",
+    "publicTitle": "Nutrition in Mammals",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "A food sample had some Benedict's solution added and the resulting mixture was boiled. An orange-red precipitate appeared. This means the food contains",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Protein",
+              "Starch",
+              "Reducing sugar",
+              "Fats"
+            ],
+            "wordAnswer": "Reducing sugar",
+            "explanation": "Benedict's solution turns orange-red upon boiling in the presence of reducing sugars like glucose. Proteins give a purple color with Biuret reagent; starch turns blue-black with Iodine solution; and fats leave a translucent stain or turn red with Sudan III."
+          },
+          {
+            "questionNumber": "2",
+            "question": "Which region of the alimentary canal has the lowest pH?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mouth",
+              "Duodenum",
+              "Stomach",
+              "Ileum"
+            ],
+            "wordAnswer": "Stomach",
+            "explanation": "The stomach secretes hydrochloric acid (HCl), creating a highly acidic environment (pH 1.5–2.0), which is the lowest pH in the alimentary canal. The mouth is slightly acidic to neutral (pH 6.5–7.5), while the duodenum and ileum are alkaline (pH 7.5–8.5)."
+          },
+          {
+            "questionNumber": "3",
+            "question": "Enzymes are",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Proteins",
+              "Carbohydrate",
+              "Fats",
+              "Vitamins"
+            ],
+            "wordAnswer": "Proteins",
+            "explanation": "Enzymes are protein in nature because they are composed of amino acid subunits."
+          },
+          {
+            "questionNumber": "4",
+            "question": "A food rich in starch",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Beans",
+              "Groundnut",
+              "Eggs",
+              "Rice"
+            ],
+            "wordAnswer": "Rice",
+            "explanation": "Rice is a cereal grain rich in starch (carbohydrates). Beans and eggs are rich in proteins, whereas groundnuts are rich in lipids (fats) and proteins."
+          },
+          {
+            "questionNumber": "5",
+            "question": "Lipids contain the elements",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon, Hydrogen and Oxygen",
+              "Carbon, Hydrogen, Oxygen and Nitrogen",
+              "Carbon, Hydrogen and Nitrogen",
+              "Carbon, Oxygen and Nitrogen"
+            ],
+            "wordAnswer": "Carbon, Hydrogen and Oxygen",
+            "explanation": "Lipids (fats and oils) are organic molecules made up exclusively of Carbon, Hydrogen, and Oxygen atoms. Nitrogen is characteristic of proteins and nucleic acids, not lipids."
+          },
+          {
+            "questionNumber": "6",
+            "question": "Proteins contain the elements",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon, Hydrogen, Oxygen, Potassium",
+              "Carbon, Hydrogen, Oxygen and Nitrogen",
+              "Carbon, Hydrogen, Nitrogen and Magnesium",
+              "Carbon, Oxygen, Nitrogen, Sodium"
+            ],
+            "wordAnswer": "Carbon, Hydrogen, Oxygen and Nitrogen",
+            "explanation": "Proteins consist of amino acids that always contain Carbon, Hydrogen, Oxygen, and Nitrogen (and often Sulfur). Elements like potassium, magnesium, and sodium are inorganic mineral ions, not structural elements of simple proteins."
+          },
+          {
+            "questionNumber": "7",
+            "question": "An element present in proteins but absent in Carbohydrates and lipids:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon",
+              "Nitrogen",
+              "Hydrogen",
+              "Oxygen"
+            ],
+            "wordAnswer": "Nitrogen",
+            "explanation": "Nitrogen is an essential component of amino groups in proteins, but is absent in pure carbohydrates and lipids. Carbon, Hydrogen, and Oxygen are present in carbohydrates, lipids, and proteins."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Which two organs are connected by the hepatic portal vein?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Intestine and kidneys",
+              "Liver and Intestine",
+              "Liver and spleen",
+              "Lungs and heart"
+            ],
+            "wordAnswer": "Liver and Intestine",
+            "explanation": "The hepatic portal vein carries nutrient-rich blood from the intestine directly to the liver for metabolic processing."
+          },
+          {
+            "questionNumber": "9",
+            "question": "Elements common to carbohydrates, proteins and lipids?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon, Hydrogen and Nitrogen",
+              "Carbon, Hydrogen and Phosphorus",
+              "Carbon, Hydrogen and Oxygen",
+              "Carbon, Hydrogen and Sulphur"
+            ],
+            "wordAnswer": "Carbon, Hydrogen and Oxygen",
+            "explanation": "Carbon, Hydrogen, and Oxygen form the chemical backbone of carbohydrates, lipids, and proteins alike. Nitrogen and Sulphur are found in proteins but absent in carbohydrates and simple lipids; Phosphorus is found in nucleic acids and phospholipids."
+          },
+          {
+            "questionNumber": "10",
+            "question": "It plays no role in digestion of food in humans but absorbs water, mineral salts and some vitamins",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Stomach",
+              "Duodenum",
+              "Ileum",
+              "Large Intestine"
+            ],
+            "wordAnswer": "Large Intestine",
+            "explanation": "The large intestine secretes no digestive enzymes, functioning primarily to reabsorb water, salts, and vitamins (like vitamin K). The stomach, duodenum, and ileum all participate actively in chemical digestion and nutrient absorption."
+          },
+          {
+            "questionNumber": "11",
+            "question": "An enzyme present in saliva?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pepsin",
+              "Ptyalin",
+              "Trypsin",
+              "Erepsin"
+            ],
+            "wordAnswer": "Ptyalin",
+            "explanation": "Ptyalin (salivary amylase) is secreted by salivary glands into the mouth to digest starch. Pepsin is in gastric juice; Trypsin is in pancreatic juice; and Erepsin is in intestinal juice."
+          },
+          {
+            "questionNumber": "12",
+            "question": "The chemical digestion of carbohydrate in humans begins in:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "The stomach",
+              "The mouth",
+              "The duodenum",
+              "The ileum"
+            ],
+            "wordAnswer": "The mouth",
+            "explanation": "In humans, th chemical digestion of carbohydrate begins in the mouth where salivary amylase (ptyalin) breaks down starch into maltose."
+          },
+          {
+            "questionNumber": "13",
+            "question": "It carries out physical digestion of food in the mouth",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Saliva",
+              "Salivary Amylase",
+              "Teeth",
+              "Gastric juice"
+            ],
+            "wordAnswer": "Teeth",
+            "explanation": "Teeth physically grind and chew food (mastication) to increase its surface area for enzyme action. Saliva lubricates food; salivary amylase carries out chemical digestion of starch; and gastric juice digests protein in the stomach."
+          },
+          {
+            "questionNumber": "14",
+            "question": "Which of the following prevents autodigestion of the stomach wall by gastric juice?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mucus",
+              "Smooth muscles",
+              "Food",
+              "HCl"
+            ],
+            "wordAnswer": "Mucus",
+            "explanation": "Mucus forms a protective lining over the stomach wall, shielding it from corrosive HCl and pepsin. Smooth muscles churn food; food buffers acid temporarily; and HCl promotes protein digestion and creates corrosive acidity."
+          },
+          {
+            "questionNumber": "15",
+            "question": "It regulates the release of chyme from the stomach into the duodenum",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pyloric sphincter",
+              "Cardiac sphincter",
+              "Epiglottis",
+              "Anal sphincter"
+            ],
+            "wordAnswer": "Pyloric sphincter",
+            "explanation": "The pyloric sphincter controls the periodic passage of chyme from the stomach into the duodenum. The cardiac sphincter prevents backflow from the stomach into the esophagus; the epiglottis covers the glottis during swallowing; anal sphincter regulates release of faeces from the rectum."
+          },
+          {
+            "questionNumber": "16",
+            "question": "Which of the following can help to prevent constipation?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Proteins",
+              "Vitamins",
+              "Minerals",
+              "Roughage"
+            ],
+            "wordAnswer": "Roughage",
+            "explanation": "Roughage (dietary fiber/cellulose) adds bulk to food residues, stimulating intestinal peristalsis to prevent constipation. Proteins, vitamins, and minerals are absorbed nutrients that do not contribute mechanical bulk to intestinal movement."
+          },
+          {
+            "questionNumber": "17",
+            "question": "It helps to emulsify fats",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pancreatic lipase",
+              "Pancreatic amylase",
+              "Bile",
+              "Trypsin"
+            ],
+            "wordAnswer": "Bile",
+            "explanation": "Bile contains bile salts that break large fat globules into tiny droplets (emulsification). Pancreatic lipase, pancreatic amylase and trypsin are enzymes that chemically digests fats, starch and proteins respectively."
+          },
+          {
+            "questionNumber": "18",
+            "question": "Which of the following prevents food from entering the trachea during swallowing?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Epiglottis",
+              "Cardiac sphincter",
+              "Oesophagus",
+              "Pyloric sphincter"
+            ],
+            "wordAnswer": "Epiglottis",
+            "explanation": "The epiglottis is a flap of cartilage that folds down over the glottis (trachea opening) during swallowing to prevent choking. Cardiac sphincter opens to allow food to enter the stomach; the esophagus carries food to the stomach; and the pyloric sphincter opens to allow food to enter the duodenum ."
+          },
+          {
+            "questionNumber": "19",
+            "question": "A secretion that lacks digestive enzymes but helps in lipid digestion",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Saliva",
+              "Gastric juice",
+              "Pancreatic juice",
+              "Bile"
+            ],
+            "wordAnswer": "Bile",
+            "explanation": "Bile contains no digestive enzymes but aids lipid digestion by emulsifying fats into smaller droplets. Saliva contains amylase; gastric juice contains pepsin and rennin; and pancreatic juice contains lipase, amylase, and trypsin."
+          },
+          {
+            "questionNumber": "20",
+            "question": "It produces bile important in lipid digestion",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Duodenum",
+              "Pancreas",
+              "Liver",
+              "Gall bladder"
+            ],
+            "wordAnswer": "Liver",
+            "explanation": "Bile is produced by liver cells (hepatocytes) from the breakdown of haemoglobin in old red blood cells. The gall bladder only stores and concentrates bile; the duodenum receives bile; and the pancreas produces pancreatic juice."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": "21",
+            "question": "Types of heterotrophic nutrition",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Photosynthesis",
+              "Parasitism",
+              "Saprophytism"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Parasitism and Saprophytism are heterotrophic modes of nutrition where organisms obtain organic nutrients from other organisms or decaying matter. Photosynthesis is an autotrophic process where organisms synthesize their own food using light energy."
+          },
+          {
+            "questionNumber": "22",
+            "question": "They enter the lacteal of the villus during absorption?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Fatty acids",
+              "Glycerol",
+              "Glucose"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Fatty acids and glycerol are absorbed into the central lacteals (lymphatic capillaries) of intestinal villi. Glucose is water-soluble and enters blood capillaries to travel via the hepatic portal vein."
+          },
+          {
+            "questionNumber": "23",
+            "question": "Water soluble vitamins include",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Vitamin C",
+              "Vitamin A",
+              "Vitamin K"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 only is correct",
+            "explanation": "Vitamin C (along with Vitamin B complex) is water-soluble. Vitamin A and Vitamin K, as well as Vitamins D and E, are fat-soluble vitamins."
+          },
+          {
+            "questionNumber": "24",
+            "question": "Food is masticated to:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "kill bacteria",
+              "increase surface area for enzyme action",
+              "facilitate swallowing"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Mastication (chewing) physically breaks food down to increase surface area for digestive enzymes and forms a smooth bolus to facilitate swallowing. Killing bacteria is performed chemically by hydrochloric acid in the stomach or lysozymes in saliva, not mechanically by chewing."
+          },
+          {
+            "questionNumber": "25",
+            "question": "The role of HCL in the stomach:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "It activates pepsinogen to pepsin",
+              "It kills bacteria",
+              "It provide optimum PH for pepsin"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "Hydrochloric acid in the stomach provides all three critical functions: activating inactive pepsinogen into active pepsin, destroying ingested pathogens and bacteria, and providing the strongly acidic optimum pH required for pepsin activity."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and Second statements. \nChoose: \nA. If both statements are TRUE and the second statement is a correct explanation of the first. \nB. If both statements are TRUE and the second statement is NOT a correct explanation of the first. \nC. If the first statement is TRUE and the second statement is FALSE. \nD. If the first statement is FALSE and the second statement is TRUE.",
+        "questions": [
+          {
+            "questionNumber": "26",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Chemical digestion of protein occurs in the stomach",
+              "Gastric juice contains protein digesting enzymes"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Chemical digestion of protein occurs in the stomach because gastric juice secreted by the stomach lining contains protein-digesting enzymes like pepsin."
+          },
+          {
+            "questionNumber": "27",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Animals are autotrophic",
+              "Animals cells lack chloroplasts"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The statement that animals are autotrophic is false because animals are heterotrophic and must ingest organic food. The statement that animal cells lack chloroplasts is true because chloroplasts are found only in photosynthetic plant and algal cells."
+          },
+          {
+            "questionNumber": "28",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Man is unable to digest cellulose.",
+              "The digestive system of man cannot produce cellulase"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Humans are unable to digest cellulose because the human digestive system cannot produce cellulase, the enzyme required to digest cellulose into glucose."
+          },
+          {
+            "questionNumber": "29",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Amino acids are the end products of protein digestion.",
+              "Excess amino acids are deaminated in the liver."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is NOT a correct explanation of the first",
+            "explanation": "Both statements are true biological facts. However, deamination of excess amino acids in the liver describes nitrogenous waste processing, not the reason why amino acids are formed as end products of digestive enzymatic breakdown."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Vitamin A is important for vision.",
+              "Deficiency of vitamin A causes scurvy."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is True. Second statement is False",
+            "explanation": "The statement that Vitamin A is vital for vision is true because it forms rhodopsin pigment in retinal rod cells. The statement that Vitamin A deficiency causes scurvy is false because scurvy is caused by Vitamin C deficiency (Vitamin A deficiency causes night blindness)."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect the heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": "31",
+            "question": "It stores bile",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pancreas",
+              "Liver",
+              "Gall bladder",
+              "Duodenum"
+            ],
+            "wordAnswer": "Gall bladder",
+            "explanation": "The gall bladder stores and concentrates bile until needed. The liver produces bile; the pancreas secretes pancreatic juice; and the duodenum receives bile from the bile duct."
+          },
+          {
+            "questionNumber": "32",
+            "question": "A protein digesting enzyme present in pancreatic juice.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pepsin",
+              "Erepsin",
+              "Enterokinase",
+              "Trypsin"
+            ],
+            "wordAnswer": "Trypsin",
+            "explanation": "Trypsin is a protease secreted in pancreatic juice. Pepsin is in gastric juice; Erepsin (peptidase) is in intestinal juice; and Enterokinase is an intestinal enzyme that activates trypsinogen."
+          },
+          {
+            "questionNumber": "33",
+            "question": "Its deficiency leads to beriberi",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vitamin A",
+              "Vitamin B1",
+              "Vitamin D",
+              "Vitamin C"
+            ],
+            "wordAnswer": "Vitamin B1",
+            "explanation": "Vitamin B1 (thiamine) deficiency causes beriberi. Vitamin A deficiency causes night blindness; Vitamin D deficiency causes rickets; and Vitamin C deficiency causes scurvy."
+          },
+          {
+            "questionNumber": "34",
+            "question": "Its deficiency leads to night blindness",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vitamin A",
+              "Vitamin B1",
+              "Vitamin D",
+              "Vitamin C"
+            ],
+            "wordAnswer": "Vitamin A",
+            "explanation": "Vitamin A deficiency impairs rhodopsin synthesis in rod cells, leading to night blindness. Vitamin B1 deficiency causes beriberi; Vitamin D deficiency causes rickets; and Vitamin C deficiency causes scurvy."
+          },
+          {
+            "questionNumber": "35",
+            "question": "Its deficiency leads to rickets",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vitamin A",
+              "Vitamin C",
+              "Vitamin D",
+              "Vitamin K"
+            ],
+            "wordAnswer": "Vitamin D",
+            "explanation": "Vitamin D deficiency impairs calcium absorption and bone mineralization, resulting in rickets in children. Vitamin A deficiency causes night blindness; Vitamin C deficiency causes scurvy; and Vitamin K deficiency impairs blood clotting."
+          },
+          {
+            "questionNumber": "36",
+            "question": "A deficiency disease caused by insufficient protein in the diet",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "kwashiorkor",
+              "scurvy",
+              "Ricket",
+              "Goitre"
+            ],
+            "wordAnswer": "kwashiorkor",
+            "explanation": "Kwashiorkor is severe malnutrition caused by inadequate protein intake in children. Scurvy is caused by Vitamin C deficiency; Rickets by Vitamin D deficiency; and Goitre by Iodine deficiency."
+          },
+          {
+            "questionNumber": "37",
+            "question": "Its deficiency leads to scurvy",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vitamin A",
+              "Vitamin C",
+              "Vitamin D",
+              "Vitamin K"
+            ],
+            "wordAnswer": "Vitamin C",
+            "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy characterized by bleeding gums and poor wound healing. Vitamin A deficiency causes night blindness; Vitamin D causes rickets; and Vitamin K leads to delayed blood clotting."
+          },
+          {
+            "questionNumber": "38",
+            "question": "Deficiency of iodine in the diet leads to",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Goitre",
+              "Night blindness",
+              "Scurvy",
+              "Constipation"
+            ],
+            "wordAnswer": "Goitre",
+            "explanation": "Iodine is required for thyroid hormone synthesis; its deficiency leads to enlargement of the thyroid gland (goitre). Night blindness is caused by Vitamin A deficiency; Scurvy by Vitamin C deficiency; and Constipation by lack of dietary roughage."
+          },
+          {
+            "questionNumber": "39",
+            "question": "A chemical used to test for proteins in a food sample",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Benedict's solution",
+              "Millon's reagent",
+              "Iodine solution",
+              "Sudan III solution"
+            ],
+            "wordAnswer": "Millon's reagent",
+            "explanation": "Millon's reagent (or Biuret reagent) yields a brick-red precipitate when heated with proteins. Benedict's solution tests for reducing sugars; Iodine solution tests for starch; and Sudan III tests for lipids/fats."
+          },
+          {
+            "questionNumber": "40",
+            "question": "Movement of food along the alimentary canal",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Digestion",
+              "Peristalsis",
+              "Ingestion",
+              "Defecation"
+            ],
+            "wordAnswer": "Peristalsis",
+            "explanation": "Peristalsis is the rhythmic muscular contraction and relaxation that propels food along the digestive tract. Digestion is the chemical/physical breakdown of food; Ingestion is taking food into the mouth; and Defecation is the elimination of indigestible waste."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "Trypsinogen is activated to Trypsin by",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Enterokinase",
+              "HCL",
+              "Chymotrypsin",
+              "Bile"
+            ],
+            "wordAnswer": "Enterokinase",
+            "explanation": "Enterokinase (enteropeptidase), an enzyme secreted by the intestinal mucosa, activates trypsinogen into active trypsin. HCl activates pepsinogen in the stomach; Chymotrypsin is activated by trypsin; and Bile emulsifies fats."
+          },
+          {
+            "questionNumber": "42",
+            "question": "The role of rennin in the stomach of a young mammal is to:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Digest proteins polypeptides",
+              "Digest fats to fatty acids and glycerol",
+              "Coagulate milk by converting soluble caseinogen to insoluble casein",
+              "Digest lactose to glucose and galactose"
+            ],
+            "wordAnswer": "Coagulate milk by converting soluble caseinogen to insoluble casein",
+            "explanation": "Rennin curdles milk in infant mammals by converting soluble caseinogen into insoluble casein, retaining it in the stomach long enough for pepsin digestion. Polypeptide digestion is done by pepsin and trypsin; fat digestion by lipase; and lactose digestion by lactase."
+          },
+          {
+            "questionNumber": "43",
+            "question": "It synthesizes vitamin K in the colon of humans?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Escherichia coli",
+              "Cellulase",
+              "Tape worm",
+              "Vibrio cholerae"
+            ],
+            "wordAnswer": "Escherichia coli",
+            "explanation": "Escherichia coli (E. coli) is a symbiotic bacterium residing in the human colon that synthesizes Vitamin K (and some B vitamins). Cellulase is an enzyme that digests cellulose; tapeworms are intestinal parasites; and Vibrio cholerae is a pathogen causing cholera."
+          },
+          {
+            "questionNumber": "44",
+            "question": "Animals that feeds only on plants are called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carnivores",
+              "Omnivores",
+              "Herbivores",
+              "Scavengers"
+            ],
+            "wordAnswer": "Herbivores",
+            "explanation": "Herbivores feed exclusively on plant material. Carnivores feed on meat/other animals; Omnivores consume both plants and animals; and Scavengers feed on dead organisms."
+          },
+          {
+            "questionNumber": "45",
+            "question": "Animal that feeds on both plants and animals are called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carnivores",
+              "Omnivores",
+              "Herbivores",
+              "Scavengers"
+            ],
+            "wordAnswer": "Omnivores",
+            "explanation": "Omnivores consume both plant matter and animal tissue. Carnivores feed strictly on flesh; Herbivores feed strictly on plants; and Scavengers consume dead animal carcasses."
+          },
+          {
+            "questionNumber": "46",
+            "question": "The process of regurgitating food and chewing it for a second time is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Rumination",
+              "Vomitting",
+              "Caecotrophy",
+              "Egestion"
+            ],
+            "wordAnswer": "Rumination",
+            "explanation": "Rumination (chewing the cud) is the process in ruminants where partially digested food is regurgitated from the rumen and re-chewed. Vomiting is involuntary expulsion of stomach contents; Caecotrophy is eating soft fecal pellets; and Egestion is discharging indigestible waste."
+          },
+          {
+            "questionNumber": "47",
+            "question": "It temporarily stores faeces?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Stomach",
+              "Duodenum",
+              "Anus",
+              "Rectum"
+            ],
+            "wordAnswer": "Rectum",
+            "explanation": "The rectum is the final section of the large intestine where feces are stored prior to defecation. The stomach stores ingested food; the duodenum receives chyme for digestion; and the anus is the sphincter opening for waste release."
+          },
+          {
+            "questionNumber": "48",
+            "question": "It acts as a solvent for vitamins A, D E and K?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbohydrate",
+              "Water",
+              "Fats",
+              "Proteins"
+            ],
+            "wordAnswer": "Fats",
+            "explanation": "Vitamins A, D, E, and K are fat-soluble vitamins that dissolve in dietary fats for absorption in the gut. Water acts as a solvent for water-soluble vitamins (B and C); carbohydrates and proteins are not lipid solvents."
+          },
+          {
+            "questionNumber": "49",
+            "question": "It contains taste buds which when stimulated results in secretion of saliva?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Stomach",
+              "Pancreas",
+              "Tongue",
+              "Salivary glands"
+            ],
+            "wordAnswer": "Tongue",
+            "explanation": "The tongue bears taste buds that detect taste sensations and reflexively stimulate salivary glands to secrete saliva. The stomach produces gastric juice; the pancreas produces pancreatic juice; and salivary glands produce saliva but do not contain taste buds."
+          },
+          {
+            "questionNumber": "50",
+            "question": "Their canines are well developed for piercing and tearing flesh",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carnivores",
+              "Omnivores",
+              "Herbivores",
+              "Ruminants"
+            ],
+            "wordAnswer": "Carnivores",
+            "explanation": "Carnivores have long, pointed canine teeth adapted for catching prey and tearing raw flesh. Herbivores and ruminants lack functional canines or have reduced ones; omnivores have moderately developed canines."
+          }
+        ]
+      }
+    ]
+  }
+}

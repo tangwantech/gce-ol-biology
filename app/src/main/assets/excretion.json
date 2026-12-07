@@ -1,0 +1,844 @@
+{
+  "title": "Excretion, Osmoregulation and Homeostasis",
+  "paperData": {
+    "privateTitle": "Excretion, Osmoregulation and Homeostasis",
+    "publicTitle": "Excretion, Osmoregulation and Homeostasis",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "It produces urea.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Liver",
+              "Lungs",
+              "Kidneys",
+              "Muscles"
+            ],
+            "wordAnswer": "Liver",
+            "explanation": "The liver synthesizes urea from ammonia during deamination of excess amino acids via the ornithine cycle. The lungs excrete carbon dioxide; the kidneys excrete urea in urine (but do not produce it); and muscles produce lactic acid and creatinine."
+          },
+          {
+            "questionNumber": "2",
+            "question": "The Break down of excess amino acids in the liver is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Detoxification",
+              "Deamination",
+              "Osmoregulation",
+              "Thermoregulation"
+            ],
+            "wordAnswer": "Deamination",
+            "explanation": "Deamination is the removal of the nitrogen-containing amino group (-NH2) from excess amino acids in the liver to form ammonia. Detoxification converts harmful substances into harmless ones; osmoregulation maintains water and salt balance; and thermoregulation maintains body temperature."
+          },
+          {
+            "questionNumber": "3",
+            "question": "It Produces insulin",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Liver",
+              "Pancreas",
+              "Gall bladder",
+              "Duodenum"
+            ],
+            "wordAnswer": "Pancreas",
+            "explanation": "Insulin is produced and secreted by the beta cells of the Islets of Langerhans in the pancreas."
+          },
+          {
+            "questionNumber": "4",
+            "question": "It stimulates conversion of excess glucose to glycogen.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Insulin",
+              "Glucagon",
+              "Gastrin",
+              "Secretin"
+            ],
+            "wordAnswer": "Insulin",
+            "explanation": "Insulin lowers blood glucose by stimulating liver and muscle cells to convert excess glucose into stored glycogen. Glucagon stimulates the breakdown of glycogen to glucose; gastrin stimulates secretion of gastric juice in the stomach; and secretin stimulates secretion of pancreatic bicarbonate."
+          },
+          {
+            "questionNumber": "5",
+            "question": "It stimulates conversion of stored glycogen to glucose.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Insulin",
+              "Glucagon",
+              "Gastrin",
+              "Secretin"
+            ],
+            "wordAnswer": "Glucagon",
+            "explanation": "Glucagon raises blood glucose by stimulating the liver to convert stored glycogen back into glucose. Insulin promotes glycogen synthesis from excess glucose; gastrin stimulates gastric juice secretion; and secretin stimulates secretion of pancreatic bicarbonate."
+          },
+          {
+            "questionNumber": "6",
+            "question": "It carries urine away from the bladder.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Ureter",
+              "Pelvis",
+              "Urethra",
+              "Collecting duct"
+            ],
+            "wordAnswer": "Urethra",
+            "explanation": "The urethra is the duct that conveys urine out of the body from the urinary bladder. Ureters carry urine from kidneys to the bladder; the renal pelvis collects urine inside the kidney; and collecting ducts channel urine into the renal pelvis."
+          },
+          {
+            "questionNumber": "7",
+            "question": "It carries filtered blood away from the kidneys.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hepatic portal vein",
+              "Pulmonary vein",
+              "Renal vein",
+              "Hepatic vein"
+            ],
+            "wordAnswer": "Renal vein",
+            "explanation": "The renal vein carries purified, filtered blood away from the kidney into the inferior vena cava. The hepatic portal vein carries blood from intestine to liver; the pulmonary vein carries oxygenated blood from lungs to heart; and the hepatic vein drains blood from liver to vena cava."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Heat loss from the body is increased by",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Sweating",
+              "Less blood flowing to the skin",
+              "Vaso-constriction of superficial arterioles",
+              "Hair standing erect"
+            ],
+            "wordAnswer": "Sweating",
+            "explanation": "Sweating increases heat loss because evaporation of sweat from skin absorbs heat energy from the body. Less skin blood flow, vasoconstriction of superficial arterioles, and erect skin hairs all work to reduce heat loss to conserve warmth."
+          },
+          {
+            "questionNumber": "9",
+            "question": "A hormone important in osmoregulation",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Insulin",
+              "Follicle stimulating hormone",
+              "Luteinizing hormone",
+              "Antiduiretic hormone"
+            ],
+            "wordAnswer": "Antiduiretic hormone",
+            "explanation": "Antidiuretic hormone (ADH) regulates water reabsorption in the kidney collecting ducts to maintain water potential. Insulin regulates blood glucose; follicle stimulating hormone stimulates gamete development; and luteinizing hormone triggers ovulation."
+          },
+          {
+            "questionNumber": "10",
+            "question": "When much water is drunk",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "much water is passed out in urine.",
+              "less water is passed out in urine",
+              "sweating increases.",
+              "more heat is produced."
+            ],
+            "wordAnswer": "much water is passed out in urine.",
+            "explanation": "Drinking much water dilutes body fluids, prompting the pituitary to release less ADH, which decreases water reabsorption so that a large volume of dilute urine is passed. Passing less water occurs in dehydration; sweating increases with heat; and heat production depends on metabolism."
+          },
+          {
+            "questionNumber": "11",
+            "question": "Shivering of the body in cold weather helps to",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "produce sweat.",
+              "eliminate excess heat",
+              "generate heat.",
+              "remove excess water"
+            ],
+            "wordAnswer": "generate heat.",
+            "explanation": "Shivering consists of involuntary muscle contractions that elevate cellular respiration to generate thermal energy. Producing sweat and eliminating excess heat occur during overheating; and removing water is an excretory process."
+          },
+          {
+            "questionNumber": "12",
+            "question": "It is an excretory product in plants only",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Glucose",
+              "Carbon dioxide",
+              "Urea",
+              "Oxygen"
+            ],
+            "wordAnswer": "Oxygen",
+            "explanation": "Oxygen is a byproduct of photosynthesis released by plants. Glucose is a metabolic nutrient; carbon dioxide is an excretory waste of respiration in both plants and animals; and urea is a nitrogenous waste product produced by animals."
+          },
+          {
+            "questionNumber": "13",
+            "question": "It detects changes in body temperature.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hypothalamus",
+              "Liver",
+              "Medulla oblongata",
+              "kidney"
+            ],
+            "wordAnswer": "Hypothalamus",
+            "explanation": "The hypothalamus contains central thermoreceptors that monitor blood temperature and initiate thermoregulatory reflexes. The liver carries out metabolic tasks; the medulla oblongata controls heart and breathing rates; and kidneys manage excretion and fluid balance."
+          },
+          {
+            "questionNumber": "14",
+            "question": "It excretes carbon dioxide from the body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Liver",
+              "Kidney",
+              "Lungs",
+              "Anus"
+            ],
+            "wordAnswer": "Lungs",
+            "explanation": "The lungs excrete carbon dioxide gas produced by cellular respiration during exhalation. The liver forms urea and bile; kidneys excrete liquid nitrogenous waste; and the anus eliminates solid undigested waste (faeces)."
+          },
+          {
+            "questionNumber": "15",
+            "question": "It is the main organ of heat loss from the body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lungs",
+              "Kidneys",
+              "Liver",
+              "Skin"
+            ],
+            "wordAnswer": "Skin",
+            "explanation": "The skin accounts for the vast majority of body heat loss via sweating, radiation, and vasodilation. Lungs lose minor heat via exhaled air; the liver is a heat producer; and kidneys regulate solutes without significant heat transfer."
+          },
+          {
+            "questionNumber": "16",
+            "question": "It is absent in urine of a healthy person.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Salts",
+              "Glucose",
+              "Urea",
+              "Water"
+            ],
+            "wordAnswer": "Glucose",
+            "explanation": "Glucose is filtered at the glomerulus but entirely reabsorbed by active transport in the proximal convoluted tubule, leaving none in normal urine. Salts, urea, and water are normal components of urine."
+          },
+          {
+            "questionNumber": "17",
+            "question": "Movement of water and other small soluble substances through the walls of the glomerulus into the Bowman's capsule under high pressure.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Active transport",
+              "Ultra-filtration",
+              "Osmosis",
+              "Diffusion"
+            ],
+            "wordAnswer": "Ultra-filtration",
+            "explanation": "Ultra-filtration is high-pressure forced movement of fluid and small solutes through glomerular capillaries into Bowman's capsule. Active transport reabsorbs solutes against concentration gradients; osmosis is passive movement of water; and diffusion is solute movement down concentration gradients."
+          },
+          {
+            "questionNumber": "18",
+            "question": "The process by which the liver converts harmful substances into harmless ones is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "detoxification",
+              "deamination",
+              "excretion",
+              "secretion"
+            ],
+            "wordAnswer": "detoxification",
+            "explanation": "Detoxification is the process where liver cells neutralize toxic compounds like alcohol, drugs, and metabolic poisons. Deamination removes nitrogen from amino acids; excretion eliminates waste from the body; and secretion releases functional chemicals."
+          },
+          {
+            "questionNumber": "19",
+            "question": "It breaks down old and worn out red blood cells",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pancreas",
+              "Kidneys",
+              "Liver",
+              "Lungs"
+            ],
+            "wordAnswer": "Liver",
+            "explanation": "The liver (along with the spleen) breaks down worn-out red blood cells, recycling iron and converting hemoglobin into bile pigments. The pancreas produces digestive enzymes; kidneys filter blood waste; and lungs exchange respiratory gases."
+          },
+          {
+            "questionNumber": "20",
+            "question": "It protects the skin against ultraviolet radiation from the sun?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hair",
+              "Melanin",
+              "Sebum",
+              "Subcutaneous fat"
+            ],
+            "wordAnswer": "Melanin",
+            "explanation": "Melanin is a protective pigment synthesized in the skin that absorbs harmful ultraviolet rays. Hair provides physical insulation; sebum lubricates skin; and subcutaneous fat acts as a thermal insulator."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": "21",
+            "question": "Components of blood found in glomerular filtrate.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Water",
+              "Urea",
+              "Fibrinogen"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Water and urea are small dissolved molecules that pass freely through glomerular filtration pores into the Bowman's capsule. Fibrinogen is a large plasma protein that cannot pass through the capillary filter."
+          },
+          {
+            "questionNumber": "22",
+            "question": "Examples of metabolic waste products",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Carbon dioxide",
+              "Urea",
+              "Bile pigments"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "Carbon dioxide (respiration product), urea (deamination product), and bile pigments (hemoglobin breakdown product) are all metabolic waste products produced by chemical processes inside body cells."
+          },
+          {
+            "questionNumber": "23",
+            "question": "It increases the osmotic pressure of blood and tissue fluid?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Much sweating",
+              "Eating too much salt",
+              "Drinking too much water"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Sweating removes water and eating excess salt adds solutes, both increasing blood osmotic concentration. Drinking excess water dilutes blood solutes, lowering osmotic pressure."
+          },
+          {
+            "questionNumber": "24",
+            "question": "In diuresis",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "the kidney tubules are more permeable to water.",
+              "the kidney produces a large volume of dilute urine.",
+              "posterior pituitary gland does not release ADH ."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Diuresis occurs when the pituitary gland stops releasing ADH, reducing kidney tubule permeability so less water is reabsorbed, yielding a large volume of dilute urine. Tubule permeability increases when ADH is present, which inhibits diuresis."
+          },
+          {
+            "questionNumber": "25",
+            "question": "During over heating of the body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Blood vessels below the skin dilate",
+              "Hairs on the skin stand erect.",
+              "There is decreased production of sweat."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 only is correct",
+            "explanation": "When overheated, skin blood vessels dilate (vasodilation) to increase heat loss by radiation. Erect hairs and decreased sweating are heat-conserving responses triggered during cold exposure."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and Second statements. \nChoose: \nA. If both statements are true and the second statement is a correct explanation of the first. \nB. If both statements are true and the second statement is not a correct explanation of the first. \nC. If the first statement is true and the second statement is false. \nD. If the first statement is false and the second statement is true.",
+        "questions": [
+          {
+            "questionNumber": "26",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Plants produce more metabolic wastes products than animals ",
+              "Plants are less active than animals"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The statement that plants produce more metabolic wastes than animals is false because plants have lower metabolic rates and recycle wastes. The statement that plants are less active than animals is true because plants are sedentary organisms."
+          },
+          {
+            "questionNumber": "27",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "In diabetes mellitus, glucose is present in urine.",
+              "Insulin reduces blood glucose level."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is NOT a correct explanation of the first",
+            "explanation": "Both statements are true facts. However, glucose appears in urine in diabetes mellitus because blood glucose exceeds the renal reabsorption limit, not because insulin normally lowers blood sugar."
+          },
+          {
+            "questionNumber": "28",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "The Cornified layer of the skin prevent entry of microbes.",
+              "The Cornified layer of the skin is tough and keratinized."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: the cornified layer prevents entry of pathogens because its cells are filled with tough, waterproof keratin that forms a protective physical barrier."
+          },
+          {
+            "questionNumber": "29",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "ADH is responsible for osmoregulation.",
+              "ADH is secreted by the kidney."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is True. Second statement is False",
+            "explanation": "The statement that ADH is responsible for osmoregulation is true because it controls nephron water reabsorption. The statement that ADH is secreted by the kidney is false because ADH is secreted by the posterior pituitary gland."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Glucose is normally absent in the urine of a health person",
+              "Glucose is completely reabsorbed from the glomerular filtrate."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: glucose is absent in healthy urine because 100% of filtered glucose is actively reabsorbed from the glomerular filtrate in the proximal convoluted tubule."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect the heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": "31",
+            "question": "Maintenance of a constant internal environment",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Osmoregulation",
+              "Sweating",
+              "Homeostasis",
+              "Excretion"
+            ],
+            "wordAnswer": "Homeostasis",
+            "explanation": "Homeostasis is the regulation and maintenance of a constant internal environment. Osmoregulation maintains fluid balance; sweating is a cooling response; and excretion removes metabolic wastes."
+          },
+          {
+            "questionNumber": "32",
+            "question": "Maintenance of a constant water and salt content of body fluids.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Osmoregulation",
+              "Deamination",
+              "Sweating",
+              "Excretion"
+            ],
+            "wordAnswer": "Osmoregulation",
+            "explanation": "Osmoregulation is the process of maintaining water potential and salt levels in body fluids. Deamination removes amino groups; sweating provides evaporative cooling; and excretion removes wastes."
+          },
+          {
+            "questionNumber": "33",
+            "question": "Removal of metabolic wastes products from the body.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Osmoregulation",
+              "Deamination",
+              "Sweating",
+              "Excretion"
+            ],
+            "wordAnswer": "Excretion",
+            "explanation": "Excretion is the removal of toxic metabolic waste products of cell activity from the body. Osmoregulation manages salt/water balance; deamination breaks down amino acids; and sweating cools the skin."
+          },
+          {
+            "questionNumber": "34",
+            "question": "Tightly coiled blood capillaries present in the Bowman's capsule",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Loop of Henle",
+              "Glomerulus",
+              "Proximal convoluted tubule",
+              "Distal convoluted tubule"
+            ],
+            "wordAnswer": "Glomerulus",
+            "explanation": "The glomerulus is a high-pressure knot of capillaries located within Bowman's capsule that carries out ultra-filtration. Loop of Henle concentrates filtrate; PCT reabsorbs solutes; and DCT fine-tunes ion balance."
+          },
+          {
+            "questionNumber": "35",
+            "question": "The region where selective reabsorption of glucose and amino acids take place",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Loop of Henle",
+              "Glomerulus",
+              "Proximal convoluted tubule",
+              "Distal convoluted tubule"
+            ],
+            "wordAnswer": "Proximal convoluted tubule",
+            "explanation": "The proximal convoluted tubule actively reabsorbs all filtered glucose and amino acids back into the blood. Glomerulus filters blood; Loop of Henle creates concentration gradients; and DCT reabsorbs salts."
+          },
+          {
+            "questionNumber": "36",
+            "question": "The functional unit of the kidney",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Neuron",
+              "Nephron",
+              "Hepatocyte",
+              "Muscles"
+            ],
+            "wordAnswer": "Nephron",
+            "explanation": "The nephron is the basic functional filtering unit of the kidney. Neurons transmit nerve impulses; hepatocytes are liver cells; and muscles produce movement."
+          },
+          {
+            "questionNumber": "37",
+            "question": "It excretes bile",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Kidneys",
+              "Lungs",
+              "Liver",
+              "Pancreas"
+            ],
+            "wordAnswer": "Liver",
+            "explanation": "The liver produces and excretes bile containing bile pigments into the gut. Kidneys excrete urine; lungs excrete carbon dioxide; and the pancreas produces digestive enzymes."
+          },
+          {
+            "questionNumber": "38",
+            "question": "It insulates the body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Subcutaneous fat",
+              "Epidermis",
+              "Sebum",
+              "Malpighian layer"
+            ],
+            "wordAnswer": "Subcutaneous fat",
+            "explanation": "Subcutaneous fat forms an insulating adipose layer beneath the skin that reduces heat loss. Epidermis is the outer skin layer; sebum lubricates skin; and Malpighian layer produces new skin cells."
+          },
+          {
+            "questionNumber": "39",
+            "question": "It produces Melanin which screens off harmful ultraviolet light from the sun.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Subcutaneous fat",
+              "Cornified layer",
+              "Malpighian layer",
+              "Granular layer"
+            ],
+            "wordAnswer": "Malpighian layer",
+            "explanation": "The Malpighian layer contains melanocytes that synthesize melanin to block UV radiation. Subcutaneous fat insulates against cold; cornified layer provides physical protection; and granular layer is a middle epidermal layer."
+          },
+          {
+            "questionNumber": "40",
+            "question": "It contains osmoreceptors which detect changes in blood osmostic pressure.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Kidneys",
+              "Liver",
+              "Pancreas",
+              "Hypothalamus"
+            ],
+            "wordAnswer": "Hypothalamus",
+            "explanation": "Osmoreceptors in the hypothalamus monitor blood water potential and stimulate ADH release accordingly. Kidneys reabsorb water under ADH direction; the liver manages metabolism; and the pancreas manages blood glucose."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "The following are functions of the kidney except",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Excretion of nitrogenous waste.",
+              "Osmoregulation of body fluids.",
+              "Maintenance of pH of body fluids.",
+              "Regulation of body temperature."
+            ],
+            "wordAnswer": "Regulation of body temperature.",
+            "explanation": "Regulation of body temperature is a function of the skin and hypothalamus, not the kidneys. Excretion of nitrogenous waste, osmoregulation, and maintaining blood pH are all primary functions of the kidneys."
+          },
+          {
+            "questionNumber": "42",
+            "question": "The following are functions of the skin except",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Excretion of bile pigments.",
+              "Maintenance of a constant body temperature.",
+              "Acts as barrier to the entry of pathogenic micro-organisms.",
+              "Screens off harmful ultraviolet radiation."
+            ],
+            "wordAnswer": "Excretion of bile pigments.",
+            "explanation": "Excretion of bile pigments is performed by the liver into the intestine, not by the skin. Maintaining body temperature, barrier protection against pathogens, and screening UV radiation are all skin functions."
+          },
+          {
+            "questionNumber": "43",
+            "question": "It is produced by deamination of excess amino acids",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon dioxide",
+              "Oxygen",
+              "Ammonia",
+              "Bile pigments"
+            ],
+            "wordAnswer": "Ammonia",
+            "explanation": "Ammonia is produced when amino groups are removed from excess amino acids during deamination in the liver. Carbon dioxide comes from cellular respiration; oxygen is produced in photosynthesis; and bile pigments result from hemoglobin breakdown."
+          },
+          {
+            "questionNumber": "44",
+            "question": "When the osmotic pressure of blood rises",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Little or no ADH is secreted by the posterior pituitary gland",
+              "Much water is reabsorbed by the kidney tubules",
+              "Large volume of dilute urine is produced.",
+              "Glucose is excreted."
+            ],
+            "wordAnswer": "Much water is reabsorbed by the kidney tubules",
+            "explanation": "High blood osmotic pressure stimulates ADH secretion, making kidney tubules reabsorb much water to dilute the blood back to normal. Low ADH secretion and large volumes of dilute urine occur when osmotic pressure is low; glucose excretion is caused by diabetes."
+          },
+          {
+            "questionNumber": "45",
+            "question": "It bring blood reach in metabolic waste to the kidneys",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Renal vein",
+              "Renal artery",
+              "Hepatic artery",
+              "Hepatic vein"
+            ],
+            "wordAnswer": "Renal artery",
+            "explanation": "The renal artery transports waste-laden blood from the aorta into the kidneys for filtration. The renal vein carries filtered blood away from the kidneys; hepatic artery supplies the liver; and hepatic vein drains blood from the liver."
+          },
+          {
+            "questionNumber": "46",
+            "question": "It protects the skin from mechanical damage.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Malpighian layer",
+              "Cornified layer",
+              "Granular layer",
+              "Sebaceous gland"
+            ],
+            "wordAnswer": "Cornified layer",
+            "explanation": "The cornified layer contains tough, dead cells filled with keratin that protect underlying skin from friction and mechanical injury. Malpighian layer produces new cells; granular layer is a transitional stratum; and sebaceous glands secrete oil."
+          },
+          {
+            "questionNumber": "47",
+            "question": "It produces an antiseptic oily secretion in the skin.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Sweet gland",
+              "Sebaceous gland",
+              "Malpighian layer",
+              "Subcutaneous layer"
+            ],
+            "wordAnswer": "Sebaceous gland",
+            "explanation": "Sebaceous glands secrete sebum, an oily substance with mild antiseptic properties that lubricates and protects the skin. Sweat glands produce sweat for evaporative cooling; Malpighian layer produces new skin cells/melanin; and subcutaneous layer insulates the body."
+          },
+          {
+            "questionNumber": "48",
+            "question": "It carries out ultra-filtration",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Glomerulus",
+              "Loop of Henle",
+              "Proximal convoluted tubule",
+              "Collecting duct"
+            ],
+            "wordAnswer": "Glomerulus",
+            "explanation": "The glomerulus filters blood under high pressure, driving small solutes into Bowman's capsule (ultra-filtration). Loop of Henle concentrates urine; PCT reabsorbs nutrients; and collecting duct reabsorbs water."
+          },
+          {
+            "questionNumber": "49",
+            "question": "It is not a waste product of metabolism?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Urea",
+              "Water",
+              "Faeces",
+              "Carbon dioxide"
+            ],
+            "wordAnswer": "Faeces",
+            "explanation": "Faeces consist of undigested, unabsorbed food residue egested from the gut, not chemical wastes produced by cellular metabolic reactions. Urea, water, and carbon dioxide are true metabolic wastes generated inside body cells."
+          },
+          {
+            "questionNumber": "50",
+            "question": "It carries out osmoregulation in fresh water amoeba",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Contractile vacuole",
+              "Cell surface membrane",
+              "Food vacuole",
+              "Pseudopodia"
+            ],
+            "wordAnswer": "Contractile vacuole",
+            "explanation": "The contractile vacuole collects excess water entering the freshwater amoeba by osmosis and expels it to prevent cell bursting. Cell surface membrane allows diffusion; food vacuoles digest food; and pseudopodia function in movement."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,844 @@
+{
+  "title": "Transport in Mammals",
+  "paperData": {
+    "privateTitle": "Transport in Mammals",
+    "publicTitle": "Transport in Mammals",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "Which of the following is NOT true of white blood cells?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "They produce antibodies",
+              "They fight invading bacteria",
+              "They engulf invading bacteria",
+              "They transport oxygen"
+            ],
+            "wordAnswer": "They transport oxygen",
+            "explanation": "Oxygen transport is performed by red blood cells using hemoglobin, not white blood cells. Lymphocytes produce antibodies, while phagocytes fight and engulf invading bacteria."
+          },
+          {
+            "questionNumber": "2",
+            "question": "Plasma is blood minus",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "blood cells",
+              "blood cells and fibrinogen",
+              "food substances",
+              "red blood cells"
+            ],
+            "wordAnswer": "blood cells",
+            "explanation": "Plasma is the liquid portion of blood left after removing all cellular components (red blood cells, white blood cells, and platelets). Removing blood cells and fibrinogen leaves serum; food substances are dissolved in plasma; and removing only red blood cells leaves white cells and platelets."
+          },
+          {
+            "questionNumber": "3",
+            "question": "The wall of the left ventricle is thicker than that of the right ventricle because:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "The left ventricle is bigger than the right ventricle.",
+              "The muscular contractions have to force blood out of the heart to reach all parts of the body.",
+              "The muscular contractions have to be powerful to send the blood to the lungs.",
+              "They have to be strong enough to hold a large volume of blood."
+            ],
+            "wordAnswer": "The muscular contractions have to force blood out of the heart to reach all parts of the body.",
+            "explanation": "The left ventricle pumps blood through systemic circulation to the entire body against high resistance, requiring thick muscle. Physical size does not dictate wall thickness; sending blood to the lungs is the function of the thinner right ventricle; and both ventricles pump equal volumes."
+          },
+          {
+            "questionNumber": "4",
+            "question": "It returns deoxygenated blood from all parts of the body to the right side of the heart?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pulmonary vein",
+              "Vena cava",
+              "Pulmonary artery",
+              "Aorta"
+            ],
+            "wordAnswer": "Vena cava",
+            "explanation": "The vena cava carries deoxygenated blood from systemic circulation back to the right atrium. The pulmonary vein carries oxygenated blood from lungs to left atrium; the pulmonary artery carries deoxygenated blood to the lungs; and the aorta carries oxygenated blood to the body."
+          },
+          {
+            "questionNumber": "5",
+            "question": "Which of the following is NOT true of an artery?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "It has thick, elastic, muscular walls.",
+              "It has valves to prevent back flow of blood.",
+              "It carries blood away from the heart",
+              "It is deeply situated in the body"
+            ],
+            "wordAnswer": "It has valves to prevent back flow of blood.",
+            "explanation": "Arteries do not have internal valves (except semilunar valves at heart exits) because high pressure keeps blood moving forward. Arteries feature thick elastic muscular walls, carry blood away from the heart, and are deeply situated in body tissues."
+          },
+          {
+            "questionNumber": "6",
+            "question": "Substances produced by some white blood cells against infections",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Toxins",
+              "Antibodies",
+              "Antigens",
+              "Fibrinogen"
+            ],
+            "wordAnswer": "Antibodies",
+            "explanation": "Antibodies are protective proteins made by lymphocytes (white blood cells) to target pathogens. Toxins are harmful chemicals released by bacteria; antigens are surface markers on pathogens; and fibrinogen is a blood-clotting protein in plasma."
+          },
+          {
+            "questionNumber": "7",
+            "question": "A blood cell that transports oxygen",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lymph",
+              "Red blood cell",
+              "White blood cell",
+              "Platelet"
+            ],
+            "wordAnswer": "Red blood cell",
+            "explanation": "Red blood cells contain hemoglobin, which binds and transports oxygen. Lymph is a fluid returning interstitial fluid to blood; white blood cells fight infections; and platelets participate in blood clotting."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Which of the following is not carried in plasma?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hormones",
+              "Glucose",
+              "bicarbonate ions",
+              "Oxygen"
+            ],
+            "wordAnswer": "Oxygen",
+            "explanation": "Oxygen is carried bound to hemoglobin inside red blood cells, not dissolved directly in plasma. Hormones, glucose, and bicarbonate ions are all carried dissolved in the blood plasma."
+          },
+          {
+            "questionNumber": "9",
+            "question": "Which of the following allows for exchange of dissolved substances between blood and tissue fluid?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Arteries",
+              "Capillaries",
+              "Veins",
+              "Arterioles"
+            ],
+            "wordAnswer": "Capillaries",
+            "explanation": "Capillaries have single-cell thin walls that permit diffusion of nutrients, gases, and wastes. Arteries, arterioles, and veins have thick, impermeable muscular walls designed for blood transport, not material exchange."
+          },
+          {
+            "questionNumber": "10",
+            "question": "A blood vessel that carries nutrients from the small intestine to the liver",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Aorta",
+              "Renal vein",
+              "Hepatic artery",
+              "Hepatic portal vein"
+            ],
+            "wordAnswer": "Hepatic portal vein",
+            "explanation": "The hepatic portal vein carries nutrient-rich blood from the digestive tract directly to the liver. The aorta supplies oxygenated blood from the heart; the renal vein drains blood from the kidneys; and the hepatic artery brings oxygenated blood to the liver."
+          },
+          {
+            "questionNumber": "11",
+            "question": "All arteries transport",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "oxygenated blood",
+              "deoxygenated blood",
+              "blood away from the heart",
+              "blood towards the heart"
+            ],
+            "wordAnswer": "blood away from the heart",
+            "explanation": "All arteries carry blood away from the heart. The pulmonary artery is an artery that carries deoxygenated blood, while systemic arteries carry oxygenated blood; veins carry blood towards the heart."
+          },
+          {
+            "questionNumber": "12",
+            "question": "Which of the following is NOT a function of lymph?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Transport of fats",
+              "Destruction of pathogens",
+              "Drainage of excess tissue fluid",
+              "Production of red blood cells"
+            ],
+            "wordAnswer": "Production of red blood cells",
+            "explanation": "Red blood cells are produced in the red bone marrow, not in the lymphatic system. Transporting absorbed fats, destroying pathogens in lymph nodes, and draining excess tissue fluid back into blood are all lymphatic functions."
+          },
+          {
+            "questionNumber": "13",
+            "question": "Blood flows from the right atrium to the right ventricle through:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "The tricuspid valves",
+              "The bicuspid valves",
+              "Semi-luna valves",
+              "Aortic valves"
+            ],
+            "wordAnswer": "The tricuspid valves",
+            "explanation": "The tricuspid valve guards the right atrioventricular opening. The bicuspid (mitral) valve is on the left side of the heart, while semilunar valves (including aortic valves) lie at artery exits leading out of the ventricles."
+          },
+          {
+            "questionNumber": "14",
+            "question": "Which of the following is necessary for blood clot formation?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "vitamin A",
+              "vitamin K",
+              "vitamin D",
+              "vitamin C"
+            ],
+            "wordAnswer": "vitamin K",
+            "explanation": "Vitamin K is required by the liver to synthesize prothrombin and other blood clotting factors. Vitamin A functions in vision, Vitamin D in calcium homeostasis, and Vitamin C in collagen formation."
+          },
+          {
+            "questionNumber": "15",
+            "question": "Which blood vessel has these characteristics? High oxygen concentration, low carbon dioxide concentration and high pressure",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vena cava",
+              "Pulmonary artery",
+              "Pulmonary vein",
+              "Aorta"
+            ],
+            "wordAnswer": "Aorta",
+            "explanation": "The aorta carries oxygenated blood under high pressure directly from the left ventricle. Vena cava carries deoxygenated blood under low pressure; pulmonary artery carries deoxygenated blood to the lungs; and pulmonary vein carries oxygenated blood under low pressure to the heart."
+          },
+          {
+            "questionNumber": "16",
+            "question": "The site of red blood cells formation in an adult human:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Liver",
+              "Spleen",
+              "Bone marrow",
+              "Lymph nodes"
+            ],
+            "wordAnswer": "Bone marrow",
+            "explanation": "Red bone marrow is the main site of adult red blood cell synthesis (erythropoiesis). The liver and spleen produce RBCs in embryos and destroy old ones in adults, while lymph nodes produce lymphocytes."
+          },
+          {
+            "questionNumber": "17",
+            "question": "It prevents mixing of oxygenated and deoxygenated blood in the heart.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Septum",
+              "Tricuspid valves",
+              "Bicuspid valves",
+              "Semi-lunar valves"
+            ],
+            "wordAnswer": "Septum",
+            "explanation": "The septum is the central wall dividing the heart into left and right halves. Tricuspid and bicuspid valves prevent backflow from ventricles into atria, while semilunar valves prevent backflow from arteries into ventricles."
+          },
+          {
+            "questionNumber": "18",
+            "question": "It acts as the medium of exchange of materials between blood and cells of the human body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Blood",
+              "Tissue fluid",
+              "Lymph",
+              "Plasma"
+            ],
+            "wordAnswer": "Tissue fluid",
+            "explanation": "Tissue fluid bathes cells and serves as the exchange medium between capillaries and cells. Blood and plasma stay inside blood vessels, while lymph drains tissue fluid away into lymphatic vessels."
+          },
+          {
+            "questionNumber": "19",
+            "question": "It transports oxygenated blood from the placenta to the foetus",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pulmonary artery",
+              "Pulmonary vein",
+              "Umbilical artery",
+              "Umbilical vein"
+            ],
+            "wordAnswer": "Umbilical vein",
+            "explanation": "The umbilical vein delivers oxygenated, nutrient-rich blood from placenta to fetus. The umbilical artery carries deoxygenated waste-filled blood from fetus to placenta; pulmonary vessels are involved in postnatal lung circulation."
+          },
+          {
+            "questionNumber": "20",
+            "question": "A function of the lymphatic system",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "It returns excess tissue fluid to the general circulation",
+              "Transport of oxygen",
+              "It carries glucose from the ileum to the liver",
+              "It transports hormones from endocrine glands to target organs"
+            ],
+            "wordAnswer": "Return of excess tissue fluid to the general circulation",
+            "explanation": "The lymphatic system collects excess tissue fluid and drains it back into systemic blood circulation. Oxygen is carried by RBCs; glucose is transported by the hepatic portal vein; and hormones are carried in blood plasma."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": "21",
+            "question": "A transport system is necessary to",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "To link various parts of the body together.",
+              "Distribute nutrients to all body organs.",
+              "Carry metabolic waste products to excretory organs."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "Connecting body organs, delivering nutrients to all body organs, and removing metabolic waste products for excretion are all essential functions of a transport system."
+          },
+          {
+            "questionNumber": "22",
+            "question": "Components of blood plasma",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Fibrinogen",
+              "Water",
+              "Red blood cells"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Blood plasma consists of water (about 90%) and dissolved proteins like fibrinogen. Red blood cells are cellular elements suspended in plasma, not components of plasma itself."
+          },
+          {
+            "questionNumber": "23",
+            "question": "Bone marrow produces",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "White blood cells",
+              "Red blood cells",
+              "Tissue fluid"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Red bone marrow manufactures blood cells, including white blood cells and red blood cells. Tissue fluid is formed by blood plasma filtering through capillary walls into tissue spaces, not produced by bone marrow."
+          },
+          {
+            "questionNumber": "24",
+            "question": "Carries oxygenated blood",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Pulmonary artery",
+              "Hepatic artery",
+              "Renal artery"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Hepatic and renal arteries transport oxygenated blood to the liver and kidneys. The pulmonary artery carries deoxygenated blood from the heart to the lungs."
+          },
+          {
+            "questionNumber": "25",
+            "question": "Arteries are characterised by having",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "a large lumen relative to diameter",
+              "thick muscular wall",
+              "more elastic tissue"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Arteries feature thick muscular walls and rich elastic tissue to handle high arterial pressure, resulting in a narrow lumen (a large lumen is characteristic of veins)."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and a Second statement. \nChoose: \nA. If both statements are TRUE and the second statement is a correct explanation of the first. \nB. If both statements are TRUE and the second statement is NOT a correct explanation of the first. \nC. If the first statement is TRUE and the second statement is FALSE. \nD. If the first statement is FALSE and the second statement is TRUE.",
+        "questions": [
+          {
+            "questionNumber": "26",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Red blood cells are produced in the bone marrow.",
+              "Mature red blood cells lack nucleus."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is is NOT a correct explanation of the first",
+            "explanation": "Both statements are true biological facts. However, lacking a nucleus is an adaptation to maximize space for hemoglobin/oxygen transport, not the explanation for why RBCs originate in the bone marrow."
+          },
+          {
+            "questionNumber": "27",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Veins have valves.",
+              "Veins carry blood away from the heart."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is True. Second statement is False",
+            "explanation": "The statement that veins have valves is true because valves prevent backflow under low pressure. The statement that veins carry blood away from the heart is false because veins carry blood towards the heart."
+          },
+          {
+            "questionNumber": "28",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Blood in arteries is under high pressure.",
+              "Arteries receive blood directly from the ventricles of the heart."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: blood in arteries is under high pressure because arteries receive blood directly forced out by powerful ventricular contractions."
+          },
+          {
+            "questionNumber": "29",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Deoxygenated blood in the right side of the heart never mixes with oxygenated blood in the left side.",
+              "The right side of the heart is completely separated from the left by the septum"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: deoxygenated and oxygenated blood do not mix because the muscular septum forms a complete wall separating the left and right sides of the heart."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Arteries have a small lumen than veins",
+              "Arteries have thicker walls than veins"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The first statement is false (due to faulty comparison phrasing), whereas the second statement is true because arteries have thicker, more muscular and elastic walls than veins to withstand high blood pressure."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect te heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": "31",
+            "question": "Formation of blood clot within an undamaged blood vessel",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Thrombosis",
+              "Hypertension",
+              "Sickle cell anaemia",
+              "Arterosclerosis"
+            ],
+            "wordAnswer": "Thrombosis",
+            "explanation": "Thrombosis is the formation of a blood clot inside an uninjured vessel. Hypertension is high blood pressure; Sickle cell anemia is a genetic disorder of abnormal hemoglobin; and Arterosclerosis is the hardening of arterial walls."
+          },
+          {
+            "questionNumber": "32",
+            "question": "They Engulf bacteria",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Platelets",
+              "Phagocytes",
+              "Lymphocytes",
+              "Antibodies"
+            ],
+            "wordAnswer": "Phagocytes",
+            "explanation": "Phagocytes engulf and digest bacteria via phagocytosis. Platelets initiate blood clotting; lymphocytes produce antibodies or destroy virus-infected cells; and antibodies are non-cellular proteins."
+          },
+          {
+            "questionNumber": "33",
+            "question": "Destroy pathogens in blood",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Antigens",
+              "Antibodies",
+              "Fibrinogen",
+              "Platelets"
+            ],
+            "wordAnswer": "Antibodies",
+            "explanation": "Antibodies destroy or neutralize pathogens in the bloodstream. Antigens are foreign proteins on pathogen surfaces; Fibrinogen is a plasma protein precursor for blood clotting; and Platelets initiate blood clotting."
+          },
+          {
+            "questionNumber": "34",
+            "question": "Contains amino acids and sugars but not lipids",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hepatic portal vein",
+              "Hepatic artery",
+              "Hepatic vein",
+              "Renal vein"
+            ],
+            "wordAnswer": "Hepatic portal vein",
+            "explanation": "The hepatic portal vein transports water-soluble nutrients (glucose, amino acids) from the gut to the liver (lipids enter lacteals first). The hepatic artery carries oxygenated blood; the hepatic vein drains the liver; and the renal vein drains filtered blood from the kidneys."
+          },
+          {
+            "questionNumber": "35",
+            "question": "Carries filtered blood away from the kidneys",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Vena cava",
+              "Renal vein",
+              "Renal artery",
+              "Pulmonary artery"
+            ],
+            "wordAnswer": "Renal vein",
+            "explanation": "The renal vein carries filtered, deoxygenated blood away from the kidneys to the inferior vena cava. The vena cava is the major systemic vein; the renal artery carries unfiltered blood into the kidney; and the pulmonary artery carries blood to the lungs."
+          },
+          {
+            "questionNumber": "36",
+            "question": "A pigment found in red blood cells that transports oxygen",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Haemoglobin",
+              "Melanin",
+              "Iodopsin",
+              "Myoglobin"
+            ],
+            "wordAnswer": "Haemoglobin",
+            "explanation": "Hemoglobin is the red iron-containing protein in RBCs that binds oxygen. Melanin is skin pigment; Iodopsin is a photoreceptor pigment in retinal cones; and Myoglobin stores oxygen in muscle tissue, not red blood cells."
+          },
+          {
+            "questionNumber": "37",
+            "question": "Are Myogenic",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Cardiac muscles",
+              "Skeletal muscles",
+              "Smooth muscles",
+              "Voluntary muscles"
+            ],
+            "wordAnswer": "Cardiac muscles",
+            "explanation": "Cardiac muscle is myogenic because it generates its own electrical impulses to contract without external nerve stimulation. Skeletal and voluntary muscles require nervous impulses, while smooth muscle contraction is controlled neurogenically/hormonally."
+          },
+          {
+            "questionNumber": "38",
+            "question": "It lacks elastic fibres and smooth muscles",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Aorta",
+              "Vena cava",
+              "Capillary",
+              "Artery"
+            ],
+            "wordAnswer": "Capillary",
+            "explanation": "Capillaries consist solely of a single layer of endothelial cells, lacking smooth muscle and elastic fibers. The aorta, arteries, and vena cava all contain smooth muscle and elastic tissue in their walls."
+          },
+          {
+            "questionNumber": "39",
+            "question": "It pumps blood to all organs in the body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lungs",
+              "Heart",
+              "Liver",
+              "Kidney"
+            ],
+            "wordAnswer": "Heart",
+            "explanation": "The heart is the muscular pump that drives blood circulation to all body organs. The lungs exchange gases; the liver processes metabolic products; and the kidneys filter blood wastes."
+          },
+          {
+            "questionNumber": "40",
+            "question": "Transport deoxygenated blood except",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Heptic portal vein",
+              "Renal vein",
+              "Pulmonary vein",
+              "Vena cava"
+            ],
+            "wordAnswer": "Pulmonary vein",
+            "explanation": "The pulmonary vein is an exception among veins because it carries oxygenated blood from the lungs to the heart. Hepatic portal vein, renal vein, and vena cava all transport deoxygenated blood."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "Contain deoxygenated blood",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Right atrium and left atrium",
+              "Right atrium and right ventricle",
+              "Left atrium and left ventricle",
+              "Left ventricle and right ventricle"
+            ],
+            "wordAnswer": "Right atrium and right ventricle",
+            "explanation": "The right atrium and right ventricle process deoxygenated blood returning from the body. The left atrium and left ventricle handle oxygenated blood returning from the lungs."
+          },
+          {
+            "questionNumber": "42",
+            "question": "It transports oxygenated blood to the muscles of the heart",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pulmonary artery",
+              "Coronary Artery",
+              "Vena cava",
+              "Aorta"
+            ],
+            "wordAnswer": "Coronary Artery",
+            "explanation": "Coronary arteries branch off the aorta to supply oxygenated blood directly to heart muscle tissue. The pulmonary artery carries deoxygenated blood to the lungs; the vena cava returns deoxygenated blood to the heart; and the aorta supplies oxygenated blood to the rest of the body."
+          },
+          {
+            "questionNumber": "43",
+            "question": "In the longitudinal section of the mammalian heart, which of the following is true?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "The aorta carries oxygenated blood out of the left atrium.",
+              "The wall of the left ventricle is thicker than that of the right ventricle.",
+              "The tricuspid valves separate the left atrium from the left ventricle.",
+              "Semi-lunar valves prevent back flow of blood into the auricles."
+            ],
+            "wordAnswer": "The wall of the left ventricle is thicker than that of the right ventricle.",
+            "explanation": "The left ventricle wall is thicker to pump blood under high pressure through systemic circulation. The aorta leaves the left ventricle (not atrium); the tricuspid valve is on the right side; and semilunar valves prevent backflow into ventricles, not auricles/atria."
+          },
+          {
+            "questionNumber": "44",
+            "question": "Which of the following best describes blood in renal vein?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Deoxygenated, poor in food and under low pressure.",
+              "Oxygenated, rich in food and under low pressure.",
+              "Oxygenated, poor in food and under low pressure.",
+              "Deoxygenated, rich in food and under high pressure."
+            ],
+            "wordAnswer": "Deoxygenated, poor in food and under low pressure.",
+            "explanation": "Blood in the renal vein has lost oxygen to kidney tissues (deoxygenated), had nutrients used for renal cell metabolism (poor in food), and flows under low venous pressure. The alternative choices incorrectly claim oxygenation, high nutrient content, or high pressure."
+          },
+          {
+            "questionNumber": "45",
+            "question": "Red blood cells transport oxygen because:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "They are numerous.",
+              "They contain myoglobin.",
+              "They contain Haemoglobin.",
+              "They lack nucleus."
+            ],
+            "wordAnswer": "They contain Haemoglobin.",
+            "explanation": "Hemoglobin is the iron-containing protein that directly binds oxygen molecules. High cell count and lack of nucleus are structural adaptations, but hemoglobin itself performs oxygen binding; myoglobin is in muscles, not RBCs."
+          },
+          {
+            "questionNumber": "46",
+            "question": "It reduces friction between the heart wall and surrounding tissue when the heart is beating.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pericardial fluid",
+              "Synovial fluid",
+              "Amniotic fluid",
+              "Mucus"
+            ],
+            "wordAnswer": "Pericardial fluid",
+            "explanation": "Pericardial fluid lubricates the pericardial cavity around the heart. Synovial fluid lubricates joint cavities; Amniotic fluid cushions a fetus in the uterus; and Mucus lubricates mucous membranes."
+          },
+          {
+            "questionNumber": "47",
+            "question": "The form in which oxygen is transported to the tissues in mammals",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carboxyhaemoglobin",
+              "Bicarbonate",
+              "Oxyhaemoglobin",
+              "Carbaminohaemoglobin"
+            ],
+            "wordAnswer": "Oxyhaemoglobin",
+            "explanation": "Oxygen combines reversibly with hemoglobin in red blood cells to form oxyhemoglobin. Carboxyhemoglobin forms when carbon monoxide binds hemoglobin; Bicarbonate is the primary form of carbon dioxide transport; and Carbaminohemoglobin is carbon dioxide bound to hemoglobin."
+          },
+          {
+            "questionNumber": "48",
+            "question": "Deposition of fats in the wall of arteries",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Thrombosis",
+              "Arterosclerosis",
+              "Myocardial infaction",
+              "Hypertension"
+            ],
+            "wordAnswer": "Arterosclerosis",
+            "explanation": "Atherosclerosis/Arterosclerosis is the buildup of fatty plaques inside arterial walls. Thrombosis is blood clot formation; Myocardial infarction is heart muscle death due to blocked coronary supply; and Hypertension is high blood pressure."
+          },
+          {
+            "questionNumber": "49",
+            "question": "It converts fibrinogen to fibrin during blood clotting.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Prothrombin",
+              "Thrombokinase",
+              "Thrombin",
+              "Fibrinogen"
+            ],
+            "wordAnswer": "Thrombin",
+            "explanation": "Thrombin is the enzyme that converts soluble fibrinogen into insoluble fibrin. Prothrombin is the inactive precursor of thrombin; Thrombokinase converts prothrombin into thrombin; and Fibrinogen is the precursor protein converted into fibrin."
+          },
+          {
+            "questionNumber": "50",
+            "question": "It forms a mesh to trap blood cells at the site of a wound.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Thrombin",
+              "Thrombokinase",
+              "Fibrin",
+              "Fibrinogen"
+            ],
+            "wordAnswer": "Fibrin",
+            "explanation": "Fibrin forms an insoluble thread-like mesh that entangles blood cells to form a clot. Thrombin and Thrombokinase are clotting enzymes, while Fibrinogen is the soluble precursor protein."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -249,9 +249,9 @@ class SubscriptionActivityViewModel: ViewModel() {
                         listener.onTransactionPending()
                     }
 
-                    override fun onTransactionFailed() {
+                    override fun onTransactionFailed(message:String) {
                         tempStatus = MCQConstants.FAILED
-                        listener.onTransactionFailed()
+                        listener.onTransactionFailed(message)
                     }
 
                     override fun onTransactionSuccessful() {

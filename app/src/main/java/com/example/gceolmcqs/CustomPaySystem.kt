@@ -46,7 +46,12 @@ class CustomPaySystem {
 
                     when (status.uppercase()) {
                         MCQConstants.SUCCESSFUL, "SUCCESS", "SUCCESSFUL" -> listener.onTransactionSuccessful()
-                        MCQConstants.FAILED, "FAIL", "FAILED" -> listener.onTransactionFailed()
+                        MCQConstants.FAILED, "FAIL", "FAILED" ->
+                        {
+                            val json = JSONObject(result)
+                            val failureReason = if (json.has("failureReason")) json.getString("failureReason") else "Unknown error"
+                            listener.onTransactionFailed(failureReason)
+                        }
                         else -> listener.onTransactionPending()
                     }
                 } catch (e: Exception) {
@@ -55,8 +60,8 @@ class CustomPaySystem {
             }
 
             override fun onError(error: String?) {
-                Log.d("GetTransactionStatus", error ?: "Unknown error")
-                listener.onTransactionFailed()
+//                Log.d("GetTransactionStatus", error ?: "Unknown error")
+                listener.onTransactionFailed(error!!)
             }
         })
     }
@@ -68,7 +73,7 @@ class CustomPaySystem {
 
     interface TransactionStatusChangeListener {
         fun onTransactionPending()
-        fun onTransactionFailed()
+        fun onTransactionFailed(message: String)
         fun onTransactionSuccessful()
     }
 }

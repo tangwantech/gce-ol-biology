@@ -1,0 +1,844 @@
+{
+  "title": "Genetics and Modern Biotechnology",
+  "paperData": {
+    "privateTitle": "Genetics and Modern Biotechnology",
+    "publicTitle": "Genetics and Modern Biotechnology",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "The physical or observable appearance of an organism resulting from the interaction of its genotype and environment is called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Genotype",
+              "Phenotype",
+              "Allele",
+              "Karyotype"
+            ],
+            "wordAnswer": "Phenotype",
+            "explanation": "Phenotype refers to the physical or observable characteristics of an organism determined by its gene expression and environment. Genotype is the underlying genetic makeup; an allele is an alternative form of a gene; and karyotype is the complete set of chromosomes in a cell."
+          },
+          {
+            "questionNumber": "2",
+            "question": "An individual possessing two identical alleles for a particular gene is said to be",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Heterozygous",
+              "Homozygous",
+              "Hemizygous",
+              "Dominant"
+            ],
+            "wordAnswer": "Homozygous",
+            "explanation": "An organism is homozygous when it inherits two identical alleles for a given gene. Heterozygous individuals possess two different alleles; hemizygous refers to having only one allele copy; and dominant refers to an allele that masks another."
+          },
+          {
+            "questionNumber": "3",
+            "question": "Which human condition is inherited as a sex-linked recessive trait?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Albinism",
+              "Sickle cell anaemia",
+              "Haemophilia",
+              "Down syndrome"
+            ],
+            "wordAnswer": "Haemophilia",
+            "explanation": "Haemophilia is carried on the X chromosome and inherited as a sex-linked recessive trait. Albinism and sickle cell anemia are autosomal recessive traits; and Down syndrome is a numerical chromosome mutation."
+          },
+          {
+            "questionNumber": "4",
+            "question": "In a monohybrid cross between two heterozygous tall pea plants (Tt), what proportion of the offspring is expected to be dwarf?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "100%",
+              "75%",
+              "50%",
+              "25%"
+            ],
+            "wordAnswer": "25%",
+            "explanation": "Crossing two heterozygous plants yields genotypes in a 1:2:1 ratio, meaning 25% will display the homozygous recessive dwarf phenotype. 75% will show the dominant tall phenotype, while 100% or 50% occur in other crosses involving homozygous recessive parents."
+          },
+          {
+            "questionNumber": "5",
+            "question": "A cross carried out to determine the unknown genotype of an organism displaying a dominant phenotype is a",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Monohybrid cross",
+              "Test cross",
+              "Reciprocal cross",
+              "Dihybrid cross"
+            ],
+            "wordAnswer": "Test cross",
+            "explanation": "A test cross involves mating an organism displaying the dominant phenotype with a homozygous recessive individual to determine if the dominant organism is homozygous or heterozygous. Monohybrid and dihybrid crosses study trait inheritance ratios; and reciprocal crosses test for sex linkage."
+          },
+          {
+            "questionNumber": "6",
+            "question": "Microorganisms widely used in baking to produce carbon dioxide for leavening bread dough are",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Bacteria",
+              "Yeast",
+              "Viruses",
+              "Protozoa"
+            ],
+            "wordAnswer": "Yeast",
+            "explanation": "Yeast respires anaerobically to produce carbon dioxide gas that makes bread dough rise. Bacteria are used in dairy fermentation; viruses cannot perform metabolic fermentation; and protozoa are not used in leavening dough."
+          },
+          {
+            "questionNumber": "7",
+            "question": "Human insulin is commercially produced in large quantities using genetically modified",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Fungi",
+              "Viruses",
+              "Bacteria",
+              "Algae"
+            ],
+            "wordAnswer": "Bacteria",
+            "explanation": "Recombinant DNA technology inserts the human insulin gene into plasmids of bacteria, which then synthesize human insulin. Fungi, viruses, and algae are not the primary host organisms used for commercial insulin production."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Which of the following represents the sex chromosome complement of a normal human male?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "XX",
+              "XY",
+              "XO",
+              "XXY"
+            ],
+            "wordAnswer": "XY",
+            "explanation": "Normal human males possess one X and one Y sex chromosome (XY). XX represents a normal human female; XO causes Turner syndrome; and XXY causes Klinefelter syndrome."
+          },
+          {
+            "questionNumber": "9",
+            "question": "A condition where both alleles in a heterozygous individual are fully expressed in the phenotype is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Complete dominance",
+              "Incomplete dominance",
+              "Codominance",
+              "Epistasis"
+            ],
+            "wordAnswer": "Codominance",
+            "explanation": "In codominance, both alleles are fully and independently expressed in the phenotype, as seen in AB blood group. Complete dominance masks recessive alleles; incomplete dominance produces a blended phenotype; and epistasis involves one gene masking another locus."
+          },
+          {
+            "questionNumber": "10",
+            "question": "Which blood group phenotype exhibits codominance?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Group A",
+              "Group B",
+              "Group AB",
+              "Group O"
+            ],
+            "wordAnswer": "Group AB",
+            "explanation": "Blood group AB individuals inherit both A and B alleles and express both antigens equally on red blood cells (codominance). Group A and Group B exhibit complete dominance over the O allele; and Group O is homozygous recessive."
+          },
+          {
+            "questionNumber": "11",
+            "question": "Down syndrome is caused by which type of genetic abnormality?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Gene mutation",
+              "Trisomy 21",
+              "Sex-linked recessive gene",
+              "Autosomal recessive gene"
+            ],
+            "wordAnswer": "Trisomy 21",
+            "explanation": "Down syndrome is caused by a numerical chromosome mutation resulting in three copies of chromosome 21 (trisomy 21). Gene mutations alter nucleotide sequences; sex-linked recessive genes cause conditions like hemophilia; and autosomal recessive genes cause conditions like albinism."
+          },
+          {
+            "questionNumber": "12",
+            "question": "A sudden, permanent change in the structure or quantity of genetic material in an organism is called a",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Variation",
+              "Mutation",
+              "Fertilization",
+              "Recombination"
+            ],
+            "wordAnswer": "Mutation",
+            "explanation": "A mutation is a sudden, permanent change in DNA sequence or chromosome structure/number. Variation describes phenotype differences; fertilization restores diploid chromosome numbers; and recombination rearranges existing alleles during meiosis."
+          },
+          {
+            "questionNumber": "13",
+            "question": "Which of the following is an example of continuous variation in humans?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Blood groups",
+              "Tongue rolling ability",
+              "Human height",
+              "Sex determination"
+            ],
+            "wordAnswer": "Human height",
+            "explanation": "Height shows a continuous spectrum of intermediate values influenced by multiple polygenes and environment. Blood groups, tongue rolling, and sex are controlled by single genes, producing distinct non-overlapping categories (discontinuous variation)."
+          },
+          {
+            "questionNumber": "14",
+            "question": "Which human genetic trait shows discontinuous variation?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Body mass",
+              "Skin color",
+              "ABO blood group",
+              "Intelligence"
+            ],
+            "wordAnswer": "ABO blood group",
+            "explanation": "ABO blood groups fall into distinct, discrete categories (A, B, AB, O) controlled by a single gene without environmental influence. Body mass, skin color, and intelligence exhibit continuous variation with a wide spectrum of intermediate values."
+          },
+          {
+            "questionNumber": "15",
+            "question": "The process of providing prospective parents with information about genetic disorders and risk of inheritance is called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Genetic engineering",
+              "Genetic counselling",
+              "DNA fingerprinting",
+              "Paternity testing"
+            ],
+            "wordAnswer": "Genetic counselling",
+            "explanation": "Genetic counselling helps prospective parents understand inheritance patterns, health impacts, and risks of transmitting inherited genetic disorders. Genetic engineering alters DNA directly; DNA fingerprinting identifies individuals; and paternity testing determines parentage."
+          },
+          {
+            "questionNumber": "16",
+            "question": "Which technique is used to identify individuals based on unique patterns in their DNA?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Karyotyping",
+              "Monohybrid crossing",
+              "DNA fingerprinting",
+              "Gene therapy"
+            ],
+            "wordAnswer": "DNA fingerprinting",
+            "explanation": "DNA fingerprinting analyzes hypervariable non-coding DNA fragments to produce unique pattern profiles for identification. Karyotyping displays whole chromosome sets; monohybrid crossing studies trait ratios; and gene therapy corrects defective genes."
+          },
+          {
+            "questionNumber": "17",
+            "question": "Enzymes used to cut DNA molecules at specific base sequences in genetic engineering are called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "DNA ligases",
+              "Restriction enzymes",
+              "DNA polymerases",
+              "Amylases"
+            ],
+            "wordAnswer": "Restriction enzymes",
+            "explanation": "Restriction endonucleases act as molecular scissors to cut DNA at specific recognition sequences. DNA ligase seals DNA fragments together; DNA polymerase synthesizes new DNA strands; and amylase digests starch."
+          },
+          {
+            "questionNumber": "18",
+            "question": "Small circular pieces of bacterial DNA used as vectors in recombinant DNA technology are called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Chromosomes",
+              "Plasmids",
+              "Ribosomes",
+              "Nucleoli"
+            ],
+            "wordAnswer": "Plasmids",
+            "explanation": "Plasmids are small, extrachromosomal circular DNA loops in bacteria that are easily joined with foreign genes to act as vectors. Chromosomes form the main bacterial genome; ribosomes assemble proteins; and nucleoli are eukaryotic structures."
+          },
+          {
+            "questionNumber": "19",
+            "question": "Lactic acid bacteria convert milk sugar into lactic acid during the production of",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Beer",
+              "Yogurt",
+              "Bread",
+              "Wine"
+            ],
+            "wordAnswer": "Yogurt",
+            "explanation": "Lactic acid bacteria ferment lactose into lactic acid, causing milk proteins to coagulate and form yogurt. Beer and wine are produced by yeast alcohol fermentation; and bread is leavened by yeast carbon dioxide production."
+          },
+          {
+            "questionNumber": "20",
+            "question": "If a mother of blood group O has a child of blood group O, which of the following blood groups CANNOT belong to the biological father?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Group O",
+              "Group A",
+              "Group B",
+              "Group AB"
+            ],
+            "wordAnswer": "Group AB",
+            "explanation": "A group O child inherits recessive 'i' alleles from both parents. A father with blood group AB possesses alleles A and B and cannot pass on an 'i' allele, making it impossible to father a group O child. Fathers of group O, group A, or group B can pass on an 'i' allele."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": "21",
+            "question": "Definitions associated with key genetic terms",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Alleles are alternative forms of the same gene.",
+              "Genotype is the genetic makeup of an organism.",
+              "Recessive alleles express their phenotype in both homozygous and heterozygous conditions."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Statements 1 and 2 correctly define alleles and genotype. Statement 3 is incorrect because recessive alleles express their phenotype only in the homozygous condition, as they are masked by dominant alleles in heterozygous individuals."
+          },
+          {
+            "questionNumber": "22",
+            "question": "Characteristics of sex-linked traits in humans",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "They are carried on sex chromosomes, usually the X chromosome.",
+              "They occur more frequently in males than in females.",
+              "Fathers pass X-linked traits directly to their sons."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Sex-linked traits are carried on X chromosomes (1) and affect males more frequently (2) because males possess only one X chromosome. Statement 3 is false because fathers pass their Y chromosome to sons; fathers transmit X-linked traits to daughters."
+          },
+          {
+            "questionNumber": "23",
+            "question": "Applications of DNA fingerprinting include",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Resolving paternity disputes.",
+              "Forensic identification of suspects at crime scenes.",
+              "Determining evolutionary relationships between species."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "All three statements represent valid applications of DNA fingerprinting: establishing parentage, identifying crime scene evidence, and comparing species DNA profiles for evolutionary classification."
+          },
+          {
+            "questionNumber": "24",
+            "question": "Industrial biotechnology processes",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Yeast produces ethanol and carbon dioxide during fermentation.",
+              "Recombinant bacteria synthesize human insulin.",
+              "Lactic acid bacteria convert alcohol into vinegar."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Yeast ferments sugars into ethanol and carbon dioxide (1), and genetically engineered bacteria produce human insulin (2). Statement 3 is incorrect because acetic acid bacteria (Acetobacter), not lactic acid bacteria, oxidize alcohol into vinegar."
+          },
+          {
+            "questionNumber": "25",
+            "question": "Causes of genetic variation in organisms",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Gene and chromosome mutations",
+              "Crossing over during meiosis",
+              "Random fertilization of gametes"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "All three mechanisms generate genetic variation: mutations introduce new DNA sequences, crossing over recombines linked genes during meiosis, and random fusion of gametes creates unique genetic combinations."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and Second statements. \nChoose: \nA. If both statements are true and the second statement is a correct explanation of the first. \nB. If both statements are true and the second statement is not a correct explanation of the first. \nC. If the first statement is true and the second statement is false. \nD. If the first statement is false and the second statement is true.",
+        "questions": [
+          {
+            "questionNumber": "26",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "A man with red-green color blindness cannot pass the trait to his sons.",
+              "The gene for red-green color blindness is located on the X chromosome."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: a father transmits his Y chromosome (and not his X chromosome) to his sons, so he cannot pass an X-linked trait like color blindness to his male offspring."
+          },
+          {
+            "questionNumber": "27",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Human insulin produced by genetically modified bacteria is identical to natural human insulin.",
+              "Bacteria contain human chromosomes."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is True. Second statement is False",
+            "explanation": "The first statement is true because inserting the human insulin gene into bacteria causes them to synthesize genuine human insulin. The second statement is false because bacteria do not contain human chromosomes; they receive only the specific isolated human gene carried inside a plasmid vector."
+          },
+          {
+            "questionNumber": "28",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Sickle cell anaemia is an example of a gene mutation.",
+              "Sickle cell anaemia is caused by a change in a single base pair of DNA."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: sickle cell anemia is a point gene mutation caused by a single base substitution in the gene coding for the beta-globin polypeptide chain."
+          },
+          {
+            "questionNumber": "29",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "A test cross always results in a 1:1 phenotypic ratio.",
+              "A test cross uses a homozygous recessive parent."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The first statement is false because a test cross yields a 1:1 ratio only if the tested dominant parent is heterozygous; if the parent is homozygous dominant, 100% of offspring show the dominant phenotype. The second statement is true because test crosses always use a homozygous recessive parent."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Identical twins have identical DNA fingerprints.",
+              "Identical twins develop from a single fertilized egg."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: identical (monozygotic) twins possess identical DNA profiles because they originate from the mitotic division of the same single fertilized zygote."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect the heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": "31",
+            "question": "The transmission of genetic characteristics from parents to offspring",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Heredity",
+              "Variation",
+              "Mutation",
+              "Biotechnology"
+            ],
+            "wordAnswer": "Heredity",
+            "explanation": "Heredity (inheritance) is the process by which genetic information and traits are passed from parents to offspring. Variation refers to differences between individuals; mutation is a change in genetic sequence; and biotechnology is the industrial application of biological organisms."
+          },
+          {
+            "questionNumber": "32",
+            "question": "An allele that masks the expression of another allele in a heterozygous individual",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Recessive allele",
+              "Dominant allele",
+              "Codominant allele",
+              "Lethal allele"
+            ],
+            "wordAnswer": "Dominant allele",
+            "explanation": "A dominant allele expresses its phenotype regardless of whether it is paired with an identical or different allele, masking recessive alleles. Recessive alleles are expressed only when homozygous; codominant alleles are expressed equally; and lethal alleles cause death."
+          },
+          {
+            "questionNumber": "33",
+            "question": "A diagram used to predict the genotypic and phenotypic ratios of offspring from a genetic cross",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pedigree chart",
+              "Punnett square",
+              "Karyotype",
+              "Histogram"
+            ],
+            "wordAnswer": "Punnett square",
+            "explanation": "A Punnett square is a grid diagram used by geneticists to calculate probabilities of offspring genotypes and phenotypes. Pedigree charts trace family trait inheritance across generations; karyotypes display chromosomes; and histograms graph continuous distributions."
+          },
+          {
+            "questionNumber": "34",
+            "question": "Condition resulting from incomplete dominance in snapdragon flowers where red and white parents produce",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Pink flowers",
+              "Red flowers",
+              "White flowers",
+              "Spotted flowers"
+            ],
+            "wordAnswer": "Pink flowers",
+            "explanation": "In incomplete dominance, neither allele is completely dominant, producing an intermediate blended phenotype (pink flowers from red and white parents). Red or white flowers result from complete dominance or homozygous states, while spotted flowers indicate codominance."
+          },
+          {
+            "questionNumber": "35",
+            "question": "A change in the base sequence of a single gene",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Gene mutation",
+              "Chromosome mutation",
+              "Polyploidy",
+              "Nondisjunction"
+            ],
+            "wordAnswer": "Gene mutation",
+            "explanation": "A gene mutation involves a localized change in the nucleotide base sequence of a single gene. Chromosome mutations alter whole chromosome structures; polyploidy multiplies complete chromosome sets; and nondisjunction is failure of chromosomes to separate."
+          },
+          {
+            "questionNumber": "36",
+            "question": "Failure of homologous chromosomes to separate during meiotic cell division",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Crossing over",
+              "Nondisjunction",
+              "Recombination",
+              "Translocation"
+            ],
+            "wordAnswer": "Nondisjunction",
+            "explanation": "Nondisjunction is the failure of homologous chromosomes or sister chromatids to separate during nuclear division, leading to abnormal chromosome numbers in gametes. Crossing over and recombination exchange genetic material, while translocation moves chromosome segments."
+          },
+          {
+            "questionNumber": "37",
+            "question": "The use of living organisms or biological systems to produce useful commercial products",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Biotechnology",
+              "Genetics",
+              "Ecology",
+              "Physiology"
+            ],
+            "wordAnswer": "Biotechnology",
+            "explanation": "Biotechnology is the technological application that uses biological systems, living organisms, or derivatives to create or modify products for specific use. Genetics studies heredity; ecology studies organisms and their environment; and physiology studies internal body functions."
+          },
+          {
+            "questionNumber": "38",
+            "question": "An organism that contains functional foreign DNA inserted into its genome",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mutant",
+              "Transgenic organism",
+              "Clone",
+              "Hybrid"
+            ],
+            "wordAnswer": "Transgenic organism",
+            "explanation": "A transgenic organism (genetically modified organism) contains foreign genes artificially introduced from another species into its genome. Mutants have altered natural DNA; clones are genetically identical copies; and hybrids are offspring of different varieties or species."
+          },
+          {
+            "questionNumber": "39",
+            "question": "Enzyme used to join sugar-phosphate backbones of DNA fragments during gene cloning",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "DNA ligase",
+              "Restriction enzyme",
+              "DNA polymerase",
+              "RNA polymerase"
+            ],
+            "wordAnswer": "DNA ligase",
+            "explanation": "DNA ligase seals single-stranded nicks and joins cut DNA fragments together by forming covalent phosphodiester bonds. Restriction enzymes cut DNA; DNA polymerase replicates DNA; and RNA polymerase synthesizes RNA."
+          },
+          {
+            "questionNumber": "40",
+            "question": "The total collection of genes and alleles present in a breeding population",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Genome",
+              "Gene pool",
+              "Karyotype",
+              "Genotype"
+            ],
+            "wordAnswer": "Gene pool",
+            "explanation": "A gene pool consists of the total sum of all genes and their different alleles present in an interbreeding population. A genome is the complete set of DNA in an individual; a karyotype is a visual chromosome map; and a genotype is the genetic makeup of a single organism."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "What percentage of offspring will have blood group O if both parents are heterozygous for blood group A (IAi) and blood group B (IBi)?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "0%",
+              "25%",
+              "50%",
+              "75%"
+            ],
+            "wordAnswer": "25%",
+            "explanation": "Crossing heterozygous group A and group B parents yields AB, A, B, and O blood groups in equal proportions, giving a 25% (1 in 4) chance of a group O child. 0%, 50%, or 75% reflect different parental genotype combinations."
+          },
+          {
+            "questionNumber": "42",
+            "question": "If a color-blind man marries a normal woman who is not a carrier, what percentage of their daughters will be carriers?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "0%",
+              "25%",
+              "50%",
+              "100%"
+            ],
+            "wordAnswer": "100%",
+            "explanation": "A color-blind man passes his X chromosome carrying the color blindness allele to all daughters. Since the mother contributes a normal X allele, 100% of the daughters will be carrier females."
+          },
+          {
+            "questionNumber": "43",
+            "question": "If a color-blind man marries a normal woman who is not a carrier, what percentage of their sons will be color-blind?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "0%",
+              "25%",
+              "50%",
+              "100%"
+            ],
+            "wordAnswer": "0%",
+            "explanation": "Sons inherit their single X chromosome from their mother (who passes a normal X allele) and their Y chromosome from their father. Therefore, 0% of the sons will be color-blind."
+          },
+          {
+            "questionNumber": "44",
+            "question": "Which pair of parents can produce children representing all four ABO blood groups (A, B, AB, and O)?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Group A (IAIA) and Group B (IBIB)",
+              "Group A (IAi) and Group B (IBi)",
+              "Group AB (IAIB) and Group O (ii)",
+              "Group O (ii) and Group O (ii)"
+            ],
+            "wordAnswer": "Group A (IAi) and Group B (IBi)",
+            "explanation": "Crossing heterozygous group A and group B parents yields AB, A, B, and O blood group offspring. Homozygous group A x homozygous group B yields only AB; AB x O yields only A and B; and O x O yields only group O."
+          },
+          {
+            "questionNumber": "45",
+            "question": "Sickle cell anaemia carriers have an adaptive advantage in tropical regions because they are resistant to",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Cholera",
+              "Malaria",
+              "Tuberculosis",
+              "Typhoid"
+            ],
+            "wordAnswer": "Malaria",
+            "explanation": "Heterozygous carriers of the sickle cell allele have red blood cells that hinder the reproduction of Plasmodium parasites, offering natural protection against severe malaria. Cholera, tuberculosis, and typhoid are bacterial infections unaffected by sickle cell trait."
+          },
+          {
+            "questionNumber": "46",
+            "question": "A woman with normal vision whose father was color-blind marries a man with normal vision. What is the probability that their son will be color-blind?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "0%",
+              "25%",
+              "50%",
+              "100%"
+            ],
+            "wordAnswer": "50%",
+            "explanation": "The carrier woman passes her normal X allele to half her sons and her color-blind X allele to the other half. Because sons inherit Y from their father, there is a 50% chance that any son born will be color-blind."
+          },
+          {
+            "questionNumber": "47",
+            "question": "During ethanol production for brewing beer, yeast cells perform anaerobic respiration using which sugar substrate derived from germinated barley?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lactose",
+              "Maltose",
+              "Cellulose",
+              "Sucrose"
+            ],
+            "wordAnswer": "Maltose",
+            "explanation": "Germinated barley releases amylase enzymes that break down grain starch into maltose sugar, which yeast ferments into ethanol and carbon dioxide. Lactose is milk sugar; cellulose is indigestible plant fiber; and sucrose is sugarcane sugar."
+          },
+          {
+            "questionNumber": "48",
+            "question": "Which of the following describes the correct order of steps in genetic engineering to produce a recombinant protein?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Isolation of gene -> Cutting vector -> Ligation into plasmid -> Transformation into host bacteria",
+              "Transformation -> Cutting vector -> Ligation -> Gene isolation",
+              "Ligation -> Transformation -> Gene isolation -> Cutting vector",
+              "Cutting vector -> Transformation -> Ligation -> Gene isolation"
+            ],
+            "wordAnswer": "Isolation of gene -> Cutting vector -> Ligation into plasmid -> Transformation into host bacteria",
+            "explanation": "The correct chronological sequence is isolating the target gene, cutting the vector plasmid with restriction enzymes, ligating the gene into the plasmid using DNA ligase, and transforming host bacterial cells to produce the target protein."
+          },
+          {
+            "questionNumber": "49",
+            "question": "In DNA fingerprinting, DNA fragments separated on an agarose gel form distinct bands based on differences in their",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Charge",
+              "Molecular size and length",
+              "Base nitrogen content",
+              "Phosphate density"
+            ],
+            "wordAnswer": "Molecular size and length",
+            "explanation": "Gel electrophoresis separates negatively charged DNA fragments according to molecular size and length; smaller fragments migrate faster and further through the gel matrix than larger fragments."
+          },
+          {
+            "questionNumber": "50",
+            "question": "A human genetic disorder characterized by the inability to synthesize normal melanin pigment is called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hemophilia",
+              "Albinism",
+              "Cystic fibrosis",
+              "Phenylketonuria"
+            ],
+            "wordAnswer": "Albinism",
+            "explanation": "Albinism is an autosomal recessive genetic condition caused by lack of the enzyme required for melanin production in skin, hair, and eyes. Hemophilia affects blood clotting; cystic fibrosis affects mucus secretion; and phenylketonuria affects amino acid metabolism."
+          }
+        ]
+      }
+    ]
+  }
+}

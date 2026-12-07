@@ -1,0 +1,844 @@
+{
+  "title": "Cell Division and Reproduction",
+  "paperData": {
+    "privateTitle": "Cell Division and Reproduction",
+    "publicTitle": "Cell Division and Reproduction",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "The type of nuclear division that produces two genetically identical diploid daughter cells is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mitosis",
+              "Meiosis",
+              "Binary fission",
+              "Fertilization"
+            ],
+            "wordAnswer": "Mitosis",
+            "explanation": "Mitosis is the nuclear division process that yields two daughter cells with chromosome number and genetic composition identical to the parent cell. Meiosis yields four genetically different haploid gametes; binary fission is prokaryotic cell division; and fertilization is gamete fusion."
+          },
+          {
+            "questionNumber": "2",
+            "question": "In flowering plants, the transfer of pollen grains from the anther to the stigma of a flower is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Fertilization",
+              "Pollination",
+              "Germination",
+              "Dispersal"
+            ],
+            "wordAnswer": "Pollination",
+            "explanation": "Pollination is the process of transferring pollen grains from an anther to a receptive stigma. Fertilization is the fusion of male and female gametes; germination is the growth of an embryo into a seedling; and dispersal is the spreading of seeds or fruits."
+          },
+          {
+            "questionNumber": "3",
+            "question": "Where does fertilization normally take place in the human female reproductive system?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Ovary",
+              "Uterus",
+              "Oviduct",
+              "Vagina"
+            ],
+            "wordAnswer": "Oviduct",
+            "explanation": "Fertilization normally occurs in the Fallopian tube (oviduct). The ovary produces ova and sex hormones; the uterus is the site of implantation and fetal development; and the vagina receives sperm during copulation."
+          },
+          {
+            "questionNumber": "4",
+            "question": "In mitosis, sister chromatids separate and move toward opposite poles of the cell during",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Prophase",
+              "Metaphase",
+              "Anaphase",
+              "Telophase"
+            ],
+            "wordAnswer": "Anaphase",
+            "explanation": "During anaphase of mitosis, centromeres split and sister chromatids are pulled apart toward opposite spindle poles. Prophase involves chromosome condensation; metaphase aligns chromosomes at the equator; and telophase reforms nuclear membranes around daughter nuclei."
+          },
+          {
+            "questionNumber": "5",
+            "question": "Which floral structure develops into the fruit after double fertilization?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Ovule",
+              "Ovary wall",
+              "Petal",
+              "Sepal"
+            ],
+            "wordAnswer": "Ovary wall",
+            "explanation": "Following double fertilization, the ovary wall (pericarp) enlarges and matures to form the fruit. The fertilized ovule develops into the seed; petals and sepals usually wither and fall off after fertilization."
+          },
+          {
+            "questionNumber": "6",
+            "question": "The hormone responsible for the development of secondary sexual characteristics in human males at puberty is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Estrogen",
+              "Progesterone",
+              "Testosterone",
+              "Prolactin"
+            ],
+            "wordAnswer": "Testosterone",
+            "explanation": "Testosterone, produced by interstitial cells in the testes, stimulates male secondary sexual characteristics such as facial hair, voice deepening, and muscle development. Estrogen and progesterone regulate female secondary characteristics and menstrual cycles; prolactin stimulates milk production."
+          },
+          {
+            "questionNumber": "7",
+            "question": "A permanent surgical method of birth control in human males involving cutting and tying the sperm ducts is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Tubal ligation",
+              "Vasectomy",
+              "Intrauterine device",
+              "Condom use"
+            ],
+            "wordAnswer": "Vasectomy",
+            "explanation": "Vasectomy is a permanent male sterilization procedure in which the vas deferens (sperm ducts) are cut and tied to prevent sperm from reaching semen. Tubal ligation is female sterilization cutting Fallopian tubes; intrauterine devices prevent implantation; and condoms are barrier methods."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Human somatic (body) cells contain 46 chromosomes. How many chromosomes are present in a human secondary oocyte?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "46",
+              "23",
+              "92",
+              "12"
+            ],
+            "wordAnswer": "23",
+            "explanation": "Human gametes and secondary oocytes are haploid (n) as a result of meiotic reduction division, containing 23 chromosomes. Somatic cells are diploid (2n = 46); 92 is the chromatid count in G2 phase; and 12 is an arbitrary number."
+          },
+          {
+            "questionNumber": "9",
+            "question": "Which of the following is an advantage of asexual reproduction over sexual reproduction?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Produces extensive genetic variation.",
+              "Requires only a single parent organism.",
+              "Allows rapid adaptation to changing environments.",
+              "Promotes evolutionary survival against disease epidemics."
+            ],
+            "wordAnswer": "Requires only a single parent organism.",
+            "explanation": "Asexual reproduction requires only one parent and no gametes, enabling rapid population increase without needing a mate. Genetic variation, environmental adaptation, and disease resistance are benefits of sexual reproduction, not asexual reproduction."
+          },
+          {
+            "questionNumber": "10",
+            "question": "Insect-pollinated flowers typically possess which of the following features?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Large, feathery stigmas exposed outside the flower",
+              "Brightly colored petals and sweet nectar",
+              "Light, smooth pollen produced in huge quantities",
+              "Dull, small petals without scent or nectar"
+            ],
+            "wordAnswer": "Brightly colored petals and sweet nectar",
+            "explanation": "Insect-pollinated flowers attract insect pollinators using large, colorful petals, scent, and nectar rewards. Large feathery stigmas, light smooth pollen in huge quantities, and small dull petals are features of wind-pollinated flowers."
+          },
+          {
+            "questionNumber": "11",
+            "question": "During double fertilization in angiosperms, one male nucleus fuses with the egg cell to form the zygote, while the second male nucleus fuses with two polar nuclei to form the",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Embryo",
+              "Endosperm nucleus",
+              "Seed coat",
+              "Fruit wall"
+            ],
+            "wordAnswer": "Endosperm nucleus",
+            "explanation": "In double fertilization, the second male gamete fuses with the diploid central cell polar nuclei to form the triploid (3n) endosperm nucleus, which provides nutrient storage for the developing seed. The zygote forms the embryo; the integuments form the seed coat; and the ovary wall forms the fruit."
+          },
+          {
+            "questionNumber": "12",
+            "question": "Which part of a seed provides or stores food for the germinating embryo in dicotyledonous seeds like beans?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Testa",
+              "Plumule",
+              "Radicle",
+              "Cotyledon"
+            ],
+            "wordAnswer": "Cotyledon",
+            "explanation": "In non-endospermic dicot seeds such as beans, food reserves (starch and protein) are stored in the swollen cotyledons. The testa is the protective outer seed coat; the plumule develops into the shoot; and the radicle develops into the root."
+          },
+          {
+            "questionNumber": "13",
+            "question": "Type of seed germination in which the cotyledons are carried above the soil surface due to rapid elongation of the hypocotyl is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hypogeal germination",
+              "Epigeal germination",
+              "Vegetative propagation",
+              "Vivipary"
+            ],
+            "wordAnswer": "Epigeal germination",
+            "explanation": "In epigeal germination (e.g. in castor and bean seeds), the hypocotyl elongates rapidly, raising the cotyledons above the soil level. In hypogeal germination (e.g. in maize and pea), the epicotyl elongates so cotyledons remain below the ground."
+          },
+          {
+            "questionNumber": "14",
+            "question": "The release of a mature secondary oocyte from the Graafian follicle of the ovary is called",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Menstruation",
+              "Ovulation",
+              "Implantation",
+              "Copulation"
+            ],
+            "wordAnswer": "Ovulation",
+            "explanation": "Ovulation is the discharge of an egg cell from a mature Graafian follicle into the Fallopian tube, triggered by a surge in luteinizing hormone (LH). Menstruation is the shedding of the uterine lining; implantation is attachment of the blastocyst; and copulation is sexual intercourse."
+          },
+          {
+            "questionNumber": "15",
+            "question": "Which hormone secreted by the corpus luteum maintains the thickened uterine lining during early pregnancy?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Follicle stimulating hormone",
+              "Progesterone",
+              "Oxytocin",
+              "Luteinizing hormone"
+            ],
+            "wordAnswer": "Progesterone",
+            "explanation": "Progesterone maintains the vascularized endometrium of the uterus to support pregnancy and inhibits uterine contractions. FSH stimulates follicle development; LH triggers ovulation; and oxytocin stimulates labor contractions."
+          },
+          {
+            "questionNumber": "16",
+            "question": "The fluid-filled sac surrounding the human embryo that protects it against mechanical shock and temperature changes is the",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Placenta",
+              "Amniotic sac",
+              "Umbilical cord",
+              "Allantois"
+            ],
+            "wordAnswer": "Amniotic sac",
+            "explanation": "The amniotic sac filled with amniotic fluid surrounds the developing fetus, absorbing mechanical shocks, preventing desiccation, and maintaining a constant temperature environment. The placenta manages metabolic exchange; the umbilical cord connects fetus to placenta; and the allantois contributes to umbilical blood vessels."
+          },
+          {
+            "questionNumber": "17",
+            "question": "Which organ allows the exchange of nutrients, oxygen, and metabolic wastes between maternal and fetal blood without direct mixing?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Uterus",
+              "Placenta",
+              "Amnion",
+              "Oviduct"
+            ],
+            "wordAnswer": "Placenta",
+            "explanation": "The placenta facilitates diffusion of oxygen, glucose, and antibodies from maternal blood to fetal blood, and removal of fetal urea and carbon dioxide without direct blood mixing. The uterus holds the fetus; the amnion cushions it; and the oviduct transports eggs."
+          },
+          {
+            "questionNumber": "18",
+            "question": "In human females, the shedding of the functional endometrial lining accompanied by bleeding every 28 days is known as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Gametogenesis",
+              "Menstruation",
+              "Gestation",
+              "Parturition"
+            ],
+            "wordAnswer": "Menstruation",
+            "explanation": "Menstruation is the periodic discharge of blood and mucosal tissue from the inner lining of the uterus when fertilization does not occur. Gametogenesis is gamete production; gestation is pregnancy duration; and parturition is childbirth."
+          },
+          {
+            "questionNumber": "19",
+            "question": "Which contraceptive method works by preventing ovulation through synthetic hormones?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Diaphragm",
+              "Oral contraceptive pill",
+              "Male condom",
+              "Spermicide cream"
+            ],
+            "wordAnswer": "Oral contraceptive pill",
+            "explanation": "Combined oral contraceptive pills contain synthetic estrogen and progesterone that suppress FSH and LH release from the pituitary gland, inhibiting ovulation. Diaphragms and condoms act as physical barriers; and spermicides chemical kill sperm."
+          },
+          {
+            "questionNumber": "20",
+            "question": "Sperm cells mature and are temporarily stored in which part of the male reproductive system?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Testis",
+              "Epididymis",
+              "Prostate gland",
+              "Seminal vesicle"
+            ],
+            "wordAnswer": "Epididymis",
+            "explanation": "Sperm produced in the seminiferous tubules of the testis move into the epididymis to complete maturation and be stored prior to ejaculation. The prostate gland and seminal vesicles secrete seminal fluids."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": "21",
+            "question": "Comparing mitosis and meiosis",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Mitosis results in two daughter cells while meiosis results in four daughter cells.",
+              "Mitosis maintains chromosome number while meiosis halves chromosome number.",
+              "Crossing over occurs during mitosis but not during meiosis."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Mitosis produces 2 identical diploid daughter cells and maintains chromosome number, while meiosis produces 4 different haploid daughter cells and halves chromosome number (1 and 2). Statement 3 is false because crossing over occurs during prophase I of meiosis, not during mitosis."
+          },
+          {
+            "questionNumber": "22",
+            "question": "Adaptations of wind-pollinated flowers",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Anthers hang loosely outside the flower on long filaments.",
+              "Pollen grains are light, dry, and produced in huge numbers.",
+              "Petals are large, scented, and brightly colored."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Wind-pollinated flowers have exposed anthers on dangling filaments (1) and produce abundant, lightweight, dry pollen (2). Large, scented, bright petals (3) are characteristic of insect-pollinated flowers to attract pollinators."
+          },
+          {
+            "questionNumber": "23",
+            "question": "Essential conditions necessary for seed germination",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Suitable temperature",
+              "Water or moisture",
+              "Oxygen"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "All three factors (1, 2, and 3) are essential for seed germination: water activates enzymes and softens the seed coat, oxygen is needed for aerobic respiration, and suitable temperature provides optimum enzyme activity."
+          },
+          {
+            "questionNumber": "24",
+            "question": "Functions of the placenta during human pregnancy",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Allows diffusion of oxygen and nutrients from mother to fetus.",
+              "Secretes progesterone and estrogen to maintain the pregnancy.",
+              "Mixes maternal and fetal blood directly to increase transport speed."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "The placenta enables metabolic diffusion (1) and functions as an endocrine gland secreting progesterone and estrogen (2). Statement 3 is false because maternal and fetal blood do not mix directly; they are kept separate by thin placental membranes to prevent pressure damage and agglutination."
+          },
+          {
+            "questionNumber": "25",
+            "question": "Barrier contraceptive methods that also help protect against sexually transmitted infections (STIs)",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Male latex condom",
+              "Female condom",
+              "Oral birth control pills"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Male and female condoms (1 and 2) provide physical barrier protection that prevents exchange of bodily fluids, reducing STI transmission. Oral birth control pills (3) prevent pregnancy hormonally but offer no protection against STIs."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and Second statements. \nChoose: \nA. If both statements are true and the second statement is a correct explanation of the first. \nB. If both statements are true and the second statement is not a correct explanation of the first. \nC. If the first statement is true and the second statement is false. \nD. If the first statement is false and the second statement is true.",
+        "questions": [
+          {
+            "questionNumber": "26",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Meiosis is essential for maintaining a constant chromosome number in sexually reproducing species.",
+              "Meiosis reduces the chromosome number from diploid to haploid in gametes."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: meiosis halves the chromosome number to form haploid gametes, so that when fertilization occurs, the diploid number is restored in the zygote without doubling in successive generations."
+          },
+          {
+            "questionNumber": "27",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Asexual reproduction produces offspring that are genetically identical to the parent.",
+              "Asexual reproduction involves the fusion of male and female gametes."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is True. Second statement is False",
+            "explanation": "The first statement is true because asexual offspring (clones) arise purely by mitotic division from a single parent. The second statement is false because asexual reproduction occurs without gamete formation or fertilization."
+          },
+          {
+            "questionNumber": "28",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Wind-pollinated flowers produce large quantities of light pollen grains.",
+              "Most wind-borne pollen grains fail to reach a receptive stigma."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: because wind direction is random and wasteful, producing immense quantities of light pollen increases the probability that some pollen will land on a stigma."
+          },
+          {
+            "questionNumber": "29",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "High levels of progesterone inhibit the secretion of FSH and LH during pregnancy.",
+              "Inhibition of FSH and LH prevents new Graafian follicles from developing during pregnancy."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: elevated progesterone levels exert negative feedback on the anterior pituitary gland, suppressing FSH and LH release so no new follicles mature or ovulate while a fetus is developing."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Dry seeds require light in order to begin germination.",
+              "Oxygen is necessary for aerobic respiration to release energy during seed germination."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The first statement is false because most seeds do not require light to germinate (they germinate underground in darkness). The second statement is true because oxygen is required for aerobic respiration to oxidize stored cotyledon food reserves."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect the heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": "31",
+            "question": "The phase of mitosis in which chromosomes line up single file along the equatorial plane of the cell",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Prophase",
+              "Metaphase",
+              "Anaphase",
+              "Telophase"
+            ],
+            "wordAnswer": "Metaphase",
+            "explanation": "In metaphase, spindle fibers attach to centromeres and align chromosomes along the equatorial plate of the cell. Prophase involves chromosome condensation; anaphase separates sister chromatids; and telophase reforms nuclear membranes."
+          },
+          {
+            "questionNumber": "32",
+            "question": "Structure formed by the pairing of homologous chromosomes during prophase I of meiosis",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Bivalent",
+              "Centromere",
+              "Chromatid",
+              "Asters"
+            ],
+            "wordAnswer": "Bivalent",
+            "explanation": "A bivalent (or tetrad) is formed during synapsis in prophase I of meiosis when two homologous chromosomes pair up. Centromeres hold sister chromatids; chromatids are single chromosome strands; and asters radiate from centrioles."
+          },
+          {
+            "questionNumber": "33",
+            "question": "The protective outer coat of a seed formed from the integuments of the ovule",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Testa",
+              "Tegmen",
+              "Pericarp",
+              "Coleoptile"
+            ],
+            "wordAnswer": "Testa",
+            "explanation": "The testa is the tough outer seed coat that protects the internal embryo against physical damage and desiccation. Tegmen is the delicate inner coat; pericarp is the fruit wall; and coleoptile is a protective sheath covering monocot shoots."
+          },
+          {
+            "questionNumber": "34",
+            "question": "Method of seed or fruit dispersal characterized by light, winged, or plume-like structures",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Wind dispersal",
+              "Water dispersal",
+              "Animal dispersal",
+              "Self-dispersal (Explosive mechanism)"
+            ],
+            "wordAnswer": "Wind dispersal",
+            "explanation": "Wind-dispersed seeds and fruits possess parachutes, hairs, or wing-like extensions to float in air currents. Water dispersal uses buoyant fibrous husks; animal dispersal uses hook structures or fleshy fruits; and explosive mechanisms use internal tension."
+          },
+          {
+            "questionNumber": "35",
+            "question": "A specialized male reproductive gland that secretes an alkaline fluid to neutralize acidity in the female vagina",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Prostate gland",
+              "Seminal vesicle",
+              "Cowper's gland",
+              "Epididymis"
+            ],
+            "wordAnswer": "Prostate gland",
+            "explanation": "The prostate gland secretes a milky, alkaline fluid that neutralizes acidic vaginal secretions to enhance sperm motility and survival. Seminal vesicles secrete fructose-rich fluid; Cowper's gland secretes lubricating mucus; and the epididymis stores sperm."
+          },
+          {
+            "questionNumber": "36",
+            "question": "The process of egg formation in the ovaries of human females",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Spermatogenesis",
+              "Oogenesis",
+              "Fertilization",
+              "Implantation"
+            ],
+            "wordAnswer": "Oogenesis",
+            "explanation": "Oogenesis is the meiotic sequence occurring in ovaries that produces mature haploid ova from oogonia. Spermatogenesis produces sperm in testes; fertilization is gamete fusion; and implantation is embryo attachment to the endometrium."
+          },
+          {
+            "questionNumber": "37",
+            "question": "The attachment of the young embryo (blastocyst) to the inner vascular wall of the uterus",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Ovulation",
+              "Copulation",
+              "Implantation",
+              "Parturition"
+            ],
+            "wordAnswer": "Implantation",
+            "explanation": "Implantation occurs about 6-7 days after fertilization when the blastocyst burrows into the vascularized uterine endometrium. Ovulation releases the egg; copulation is sexual intercourse; and parturition is childbirth."
+          },
+          {
+            "questionNumber": "38",
+            "question": "Synthetic hormone-releasing contraceptive device inserted directly into the uterus by a healthcare provider",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Diaphragm",
+              "Intrauterine device (IUD)",
+              "Subdermal implant",
+              "Cervical cap"
+            ],
+            "wordAnswer": "Intrauterine device (IUD)",
+            "explanation": "An intrauterine device (IUD) is a small T-shaped device placed inside the uterine cavity to prevent implantation and fertilization. Diaphragms and cervical caps fit over the cervix; and subdermal implants are inserted beneath the skin of the arm."
+          },
+          {
+            "questionNumber": "39",
+            "question": "The period during human adolescence when reproductive organs become mature and functional",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Menopause",
+              "Puberty",
+              "Gestation",
+              "Lactation"
+            ],
+            "wordAnswer": "Puberty",
+            "explanation": "Puberty is the developmental stage when endocrine glands release gonadotropins, maturing sex organs and secondary sexual characteristics. Menopause is cessation of menstrual cycles; gestation is pregnancy; and lactation is milk secretion."
+          },
+          {
+            "questionNumber": "40",
+            "question": "Process by which an organism regenerates a complete new individual from a fragment of its body",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Fragmentation",
+              "Budding",
+              "Binary fission",
+              "Spore formation"
+            ],
+            "wordAnswer": "Fragmentation",
+            "explanation": "Fragmentation is an asexual process where a parent body breaks into pieces, each developing into a complete organism. Budding forms an outgrowth; binary fission splits a cell into two equal parts; and spore formation produces reproductive spores."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "If an unfertilized cell of an onion plant contains 16 chromosomes, how many chromosomes will be present in its endosperm cell after double fertilization?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "8",
+              "16",
+              "24",
+              "32"
+            ],
+            "wordAnswer": "24",
+            "explanation": "In flowering plants, gametes are haploid (n = 8) and somatic cells are diploid (2n = 16). The endosperm is formed by the fusion of three haploid nuclei (one male gamete and two polar nuclei), making it triploid (3n = 3 x 8 = 24 chromosomes)."
+          },
+          {
+            "questionNumber": "42",
+            "question": "Which sequence correctly traces the path of sperm cells from their site of production to the outside of the human male body?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Seminiferous tubules -> Epididymis -> Vas deferens -> Urethra",
+              "Epididymis -> Seminiferous tubules -> Urethra -> Vas deferens",
+              "Vas deferens -> Epididymis -> Seminiferous tubules -> Urethra",
+              "Urethra -> Vas deferens -> Epididymis -> Seminiferous tubules"
+            ],
+            "wordAnswer": "Seminiferous tubules -> Epididymis -> Vas deferens -> Urethra",
+            "explanation": "Sperm are produced in the seminiferous tubules inside testes, mature in the epididymis, travel through the vas deferens (sperm duct) during ejaculation, and exit through the urethra."
+          },
+          {
+            "questionNumber": "43",
+            "question": "Which of the following events is directly triggered by a sharp surge in Luteinizing Hormone (LH) on around day 14 of the human menstrual cycle?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Menstruation",
+              "Ovulation",
+              "Implantation",
+              "Fertilization"
+            ],
+            "wordAnswer": "Ovulation",
+            "explanation": "A sharp peak in LH concentration (the LH surge) around day 14 triggers rupture of the mature Graafian follicle and release of the secondary oocyte (ovulation). Menstruation occurs around day 1-5 when progesterone drops; implantation occurs 6-7 days post-fertilization."
+          },
+          {
+            "questionNumber": "44",
+            "question": "An experiment was set up with three test tubes containing seeds to investigate conditions for germination: Tube 1 (water, air, 25°C), Tube 2 (water, pyrogallic acid to absorb oxygen, 25°C), Tube 3 (water, air, 4°C). In which tube(s) will germination occur?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Tube 1 only",
+              "Tube 2 only",
+              "Tube 3 only",
+              "Tubes 1 and 3"
+            ],
+            "wordAnswer": "Tube 1 only",
+            "explanation": "Germination requires water, oxygen, and a suitable temperature. Tube 1 has all three conditions, so seeds germinate. Tube 2 lacks oxygen (absorbed by pyrogallic acid) and Tube 3 lacks a suitable temperature (4°C is too cold), so seeds in Tubes 2 and 3 do not germinate."
+          },
+          {
+            "questionNumber": "45",
+            "question": "The structure in a bean seed that emerges first through the micropyle during germination to form the primary root is the",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Plumule",
+              "Radicle",
+              "Cotyledon",
+              "Hypocotyl"
+            ],
+            "wordAnswer": "Radicle",
+            "explanation": "During seed germination, the radicle emerges first through the seed micropyle to grow downwards into the soil as the primary root system. The plumule emerges later to form the shoot; cotyledons store food; and the hypocotyl is the embryonic stem region below cotyledons."
+          },
+          {
+            "questionNumber": "46",
+            "question": "What is the primary function of the hormone Human Chorionic Gonadotropin (hCG) secreted by the developing blastocyst during early pregnancy?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Maintains the corpus luteum to continue progesterone secretion",
+              "Stimulates milk secretion from mammary glands",
+              "Causes uterine contractions during labor",
+              "Triggers menstruation"
+            ],
+            "wordAnswer": "Maintains the corpus luteum to continue progesterone secretion",
+            "explanation": "hCG signals the corpus luteum in the ovary to prevent its degeneration, ensuring continuous high progesterone secretion to maintain the uterine lining and prevent menstruation. Prolactin stimulates milk; oxytocin causes labor contractions."
+          },
+          {
+            "questionNumber": "47",
+            "question": "A flower possessing both functional stamens and carpels in the same structure is described as",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Unisexual",
+              "Bisexual (Hermaphrodite)",
+              "Staminal",
+              "Dioecious"
+            ],
+            "wordAnswer": "Bisexual (Hermaphrodite)",
+            "explanation": "A bisexual (hermaphrodite) flower contains both male (stamens) and female (carpels) reproductive organs. Unisexual flowers contain only stamens or carpels; and dioecious plants bear male and female flowers on separate individual plants."
+          },
+          {
+            "questionNumber": "48",
+            "question": "Which birth control method relies on tracking body temperature and cervical mucus changes to determine fertile days?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Rhythm (Natural/Calendar) method",
+              "Withdrawal method",
+              "Vasectomy",
+              "Diaphragm"
+            ],
+            "wordAnswer": "Rhythm (Natural/Calendar) method",
+            "explanation": "The natural rhythm method (fertility awareness) tracks physiological signs such as basal body temperature elevation and cervical mucus changes to identify and avoid intercourse during ovulation days. Withdrawal is coitus interruptus; vasectomy is surgery; and diaphragms are physical barriers."
+          },
+          {
+            "questionNumber": "49",
+            "question": "How do cross-pollinated plants benefit compared to self-pollinated plants?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Produce genetically varied offspring with greater adaptability",
+              "Require no external pollinating agents",
+              "Guarantee fertilization even in isolated habitats",
+              "Preserve parental genotypes without any changes"
+            ],
+            "wordAnswer": "Produce genetically varied offspring with greater adaptability",
+            "explanation": "Cross-pollination combines alleles from two distinct parent plants, generating genetic variation that increases resistance to diseases and environmental adaptability. Self-pollination preserves parental traits and requires no external agents but leads to inbreeding depression."
+          },
+          {
+            "questionNumber": "50",
+            "question": "During human childbirth (parturition), which hormone released from the posterior pituitary gland stimulates powerful contractions of the uterine smooth muscle?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Progesterone",
+              "Oxytocin",
+              "Estrogen",
+              "Prolactin"
+            ],
+            "wordAnswer": "Oxytocin",
+            "explanation": "Oxytocin secreted by the posterior pituitary gland stimulates rhythmic, powerful uterine muscle contractions during labor to expel the fetus. Progesterone inhibits contractions; estrogen sensitizes the uterus; and prolactin stimulates milk synthesis."
+          }
+        ]
+      }
+    ]
+  }
+}

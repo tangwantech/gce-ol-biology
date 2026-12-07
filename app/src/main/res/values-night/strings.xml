@@ -20,7 +20,7 @@
     <string name="activate_on">Activated on:</string>
     <string name="expires_on">Expires on:</string>
     <string name="price">Price</string>
-    <string name="momo_number">MoMo Number</string>
+    <string name="momo_number">Payment Number</string>
     <string name="subscribe">Subscribe</string>
 
     <string name="activated_on_value">Oct 6, 2022 00:22:49 PM</string>
@@ -34,7 +34,7 @@
     <string name="select">Select</string>
     <string name="select_package">Select package</string>
     <string name="pay_with">Pay with</string>
-    <string name="enter_number">Enter Your MOMO number</string>
+    <string name="enter_number">Enter the number you intend to pay from</string>
     <string name="processing_transaction">Processing Transaction</string>
     <string name="payment_status_image">payment status image</string>
     <string name="transaction_cancelled">Transaction Cancelled</string>
@@ -202,6 +202,7 @@
     <string name="transaction_reference_id">Transaction Unique ID</string>
     <string name="payment_details">Payment Instruction</string>
     <string name="important_if_you_fail_to_include_the_reference_message">⚠️ IMPORTANT: If you fail to send the correct amount, or you sent from an account different from the sender\'s account you\'ve specified, or you entered an incorrect Unique ID in the place of reference message / reason, your package will not be activated and the amount sent will not be refunded.</string>
+    <string name="possible_reasons">%1$s</string>
 
 
     <string-array name="paper_instruction">

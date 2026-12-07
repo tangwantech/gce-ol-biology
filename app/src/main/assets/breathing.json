@@ -1,0 +1,844 @@
+{
+  "title": "Breathing, Gaseous exchange and Respiration",
+  "paperData": {
+    "privateTitle": "Breathing, Gaseous Exchange and Respiration",
+    "publicTitle": "Breathing, Gaseous Exchange and Respiration",
+    "numberOfQuestions": 50,
+    "numberOfSections": 6,
+    "sections": [
+      {
+        "sectionType": "fourAlts",
+        "title": "Section I",
+        "numberOfQuestions": 7,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "1",
+            "question": "Products of anaerobic respiration in plants are",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Alcohol and carbon dioxide",
+              "Glucose and carbon dioxide",
+              "Glucose and oxygen",
+              "Alcohol and Lactic acid"
+            ],
+            "wordAnswer": "Alcohol and carbon dioxide",
+            "explanation": "Anaerobic respiration in plants and yeast yields ethanol (alcohol) and carbon dioxide along with ATP energy. Glucose is the substrate used rather than a product; oxygen is consumed during aerobic respiration; and lactic acid is produced during anaerobic respiration in animals, not plants."
+          },
+          {
+            "questionNumber": "2",
+            "question": "Respiration always involves",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "production of alcohol",
+              "production of carbon dioxide",
+              "production of energy",
+              "production of water"
+            ],
+            "wordAnswer": "production of energy",
+            "explanation": "Respiration is fundamentally the cellular process of breaking down organic nutrients to release ATP energy. Production of alcohol occurs only in plant/yeast fermentation; carbon dioxide is not produced in lactic acid fermentation; and water is produced in aerobic respiration but not in anaerobic fermentation."
+          },
+          {
+            "questionNumber": "3",
+            "question": "It results in accumulation of lactic acid in muscles:",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Insufficient carbon dioxide",
+              "Insufficient oxygen",
+              "Insufficient vitamin A",
+              "Insufficidnt protein"
+            ],
+            "wordAnswer": "Insufficient oxygen",
+            "explanation": "Insufficient oxygen supply during strenuous muscular activity forces muscle cells to respire anaerobically, converting pyruvate into lactic acid. Carbon dioxide level does not cause lactic acid buildup; and insufficient vitamin A or protein causes nutritional deficiency disorders."
+          },
+          {
+            "questionNumber": "4",
+            "question": "In order to respire aerobically, an organism needs",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbon dioxide",
+              "Oxygen",
+              "Proteins",
+              "Glucose"
+            ],
+            "wordAnswer": "Oxygen",
+            "explanation": "Aerobic respiration specifically requires molecular oxygen as the final electron acceptor to break down glucose. Carbon dioxide is a waste product, not a required input; proteins are secondary substrates; and glucose can also be respired anaerobically."
+          },
+          {
+            "questionNumber": "5",
+            "question": "Respiratory rate increases when jumping because",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "jumping requires less oxygen and energy.",
+              "jumping is a passive activity.",
+              "jumping requires more carbon dioxide.",
+              "jumping requires more oxygen and energy."
+            ],
+            "wordAnswer": "jumping requires more oxygen and energy.",
+            "explanation": "Jumping involves active muscular contractions demanding increased ATP energy and oxygen, which stimulates the brain to raise respiratory rate. Jumping requires more (not less) oxygen/energy; it is an active (not passive) exercise; and carbon dioxide is a waste product produced, not required."
+          },
+          {
+            "questionNumber": "6",
+            "question": "Which of the following would produce the greatest oxygen debt?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Sleeping",
+              "Singing",
+              "Thirty press-ups",
+              "Watching TV"
+            ],
+            "wordAnswer": "Thirty press-ups",
+            "explanation": "Doing thirty press-ups is intense physical exercise that forces muscle cells to generate energy anaerobically, creating an oxygen debt. Sleeping, singing, and watching TV are low-intensity activities supplied entirely by normal aerobic respiration."
+          },
+          {
+            "questionNumber": "7",
+            "question": "During expiration",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Rib cage moves outwards and upwards.",
+              "Diaphragm muscles contract.",
+              "Volume of the thoracic cavity reduces.",
+              "Air rushes into the lungs."
+            ],
+            "wordAnswer": "Volume of the thoracic cavity reduces.",
+            "explanation": "During expiration (exhalation), the diaphragm and intercostal muscles relax, causing the rib cage to move downwards and inwards, reducing thoracic cavity volume to force air out. Rib cage moving outwards/upwards, diaphragm contraction, and air rushing in occur during inspiration."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section II",
+        "numberOfQuestions": 13,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "8",
+            "question": "Which of the following requires the most amount of oxygen consumption?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Writing",
+              "Walking",
+              "Reading",
+              "Running"
+            ],
+            "wordAnswer": "Running",
+            "explanation": "Running is a strenuous physical activity requiring rapid muscle contractions and high cellular respiration, demanding the highest oxygen consumption. Writing, walking, and reading require significantly less metabolic energy and oxygen."
+          },
+          {
+            "questionNumber": "9",
+            "question": "The site of gaseous exchange in the lungs?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Bronchioles",
+              "Bronchi",
+              "Trachea",
+              "Alveoli"
+            ],
+            "wordAnswer": "Alveoli",
+            "explanation": "Alveoli are tiny, thin-walled air sacs surrounded by capillaries where oxygen and carbon dioxide diffuse between air and blood. Bronchioles, bronchi, and the trachea are conducting airways that transport air without carrying out gas exchange."
+          },
+          {
+            "questionNumber": "10",
+            "question": "The product of anaerobic respiration most useful in baking",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lactic acid",
+              "Alcohol",
+              "Carbon dioxide",
+              "Water"
+            ],
+            "wordAnswer": "Carbon dioxide",
+            "explanation": "Carbon dioxide produced by yeast fermentation gets trapped in dough, forming gas pockets that make bread rise. Lactic acid is used in dairy fermentation; alcohol evaporates during baking; and water is a liquid ingredient, not a fermentation gas."
+          },
+          {
+            "questionNumber": "11",
+            "question": "The product of anaerobic respiration most useful in brewing (beer production)",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lactic acid",
+              "Alcohol",
+              "Carbon dioxide",
+              "Water"
+            ],
+            "wordAnswer": "Alcohol",
+            "explanation": "Ethanol (alcohol) produced by yeast fermentation of sugars is the key desired component in beverage brewing. Lactic acid is involved in dairy fermentations; carbon dioxide provides carbonation but alcohol is the primary brewing product; and water is the solvent added."
+          },
+          {
+            "questionNumber": "12",
+            "question": "After vigorous exercise, breathing rate increases in order to",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Remove protein",
+              "Remove glucose",
+              "Remove fats",
+              "Remove lactic acid"
+            ],
+            "wordAnswer": "Remove lactic acid",
+            "explanation": "Increased breathing rate after exercise supplies extra oxygen to break down accumulated lactic acid in the liver, repaying the oxygen debt. Proteins, glucose, and fats are valuable nutrients retained by the body, not metabolic wastes."
+          },
+          {
+            "questionNumber": "13",
+            "question": "It protects the lungs?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Trachea",
+              "Ribs",
+              "Heart",
+              "Diaphragm"
+            ],
+            "wordAnswer": "Ribs",
+            "explanation": "The rib cage forms a bony framework around the thoracic cavity that physically shields the delicate lungs and heart from impact. The trachea is the main airway; the heart is a circulatory organ; and the diaphragm is a respiratory muscle."
+          },
+          {
+            "questionNumber": "14",
+            "question": "It prevents collapse of the trachea during breathing",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "C-shaped cartilage",
+              "vertebrae",
+              "Epiglottis",
+              "Tendons"
+            ],
+            "wordAnswer": "C-shaped cartilage",
+            "explanation": "Rigid C-shaped cartilage rings in the tracheal wall keep the airway open during pressure changes during breathing. Vertebrae protect the spinal cord; the epiglottis prevents food entry; and tendons connect muscles to bones."
+          },
+          {
+            "questionNumber": "15",
+            "question": "It helps to move trapped dust particles and bacteria up the trachea?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Flagella",
+              "Mucus",
+              "Cilia",
+              "Cartilage"
+            ],
+            "wordAnswer": "Cilia",
+            "explanation": "Microscopic, hair-like cilia lining the trachea beat rhythmically to sweep mucus containing trapped dust and pathogens upward toward the throat. Flagella propel single cells; mucus traps particles but cannot move them; and cartilage provides structural support."
+          },
+          {
+            "questionNumber": "16",
+            "question": "Gaseous exchange in lung occurs by",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Osmosis",
+              "Active transport",
+              "Diffusion",
+              "Endocytosis"
+            ],
+            "wordAnswer": "Diffusion",
+            "explanation": "Oxygen and carbon dioxide cross alveolar and capillary membranes passively down their concentration gradients by simple diffusion. Osmosis is water movement; active transport moves solutes against gradients using energy; and endocytosis engulfs particles."
+          },
+          {
+            "questionNumber": "17",
+            "question": "It produces the highest amount of energy when oxidized?",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Carbohydrate",
+              "Protein",
+              "Lipid",
+              "Nucleic acid"
+            ],
+            "wordAnswer": "Lipid",
+            "explanation": "Lipids (fats) yield roughly 38 kJ/g when oxidized, which is more than double the energy yield of carbohydrates or proteins (about 17 kJ/g). Carbohydrates are primary quick energy sources; proteins are for growth/repair; and nucleic acids carry genetic material."
+          },
+          {
+            "questionNumber": "18",
+            "question": "The organ of gaseous exchange in a fish",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Lungs",
+              "Gills",
+              "Skin",
+              "Tracheoles"
+            ],
+            "wordAnswer": "Gills",
+            "explanation": "Gills possess highly vascularized filaments that extract dissolved oxygen from water passing over them in fish. Lungs function in air-breathing land vertebrates; skin is the primary respiratory organ in frogs; and tracheoles are air tubes in insects."
+          },
+          {
+            "questionNumber": "19",
+            "question": "The site of aerobic respiration in a cell is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mitochondrion",
+              "Chloroplast",
+              "Nucleus",
+              "Cytoplasm"
+            ],
+            "wordAnswer": "Mitochondrion",
+            "explanation": "Mitochondria contain the enzymes required for Krebs cycle and oxidative phosphorylation in aerobic respiration. Chloroplasts carry out photosynthesis; the nucleus stores genetic material; and cytoplasm is the site of anaerobic glycolysis."
+          },
+          {
+            "questionNumber": "20",
+            "question": "The site of anaerobic respiration in a cell is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Mitochondrion",
+              "Chloroplast",
+              "Nucleus",
+              "Cytoplasm"
+            ],
+            "wordAnswer": "Cytoplasm",
+            "explanation": "Glycolysis and anaerobic fermentation occur in the cytoplasm without requiring oxygen or mitochondria. Mitochondria carry out aerobic respiration; chloroplasts carry out photosynthesis; and the nucleus controls cell activities."
+          }
+        ]
+      },
+      {
+        "sectionType": "threeAlts",
+        "title": "Section III",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of three responses. \nOne or more of the response(s) is or are correct. \nSelect: \nA. If 1, 2 and 3 are all correct. \nB. If 1 and 2 only are correct. \nC. If 2 and 3 only are correct. \nD. If 1 only is correct.",
+        "questions": [
+          {
+            "questionNumber": 21,
+            "question": "Characteristics of a good respiratory surface",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "It is moist",
+              "It is thin",
+              "It has a small surface area to volume ratio"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 and 2 only are correct",
+            "explanation": "Efficient gas exchange surfaces must be moist to dissolve gases and thin to shorten diffusion distance. Having a small surface area to volume ratio reduces gas exchange efficiency; a large surface area to volume ratio is required."
+          },
+          {
+            "questionNumber": 22,
+            "question": "Respiratory substrates include",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Protein",
+              "Carbohydrate",
+              "Lipid"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "Carbohydrates (glucose), lipids (fatty acids), and proteins (amino acids) can all be oxidized during cellular respiration to release ATP energy."
+          },
+          {
+            "questionNumber": 23,
+            "question": "Difference(s) between Inspired and expired air",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Inspired air contains more oxygen than expired air.",
+              "Inspired air contains more carbon dioxide than expired air.",
+              "Inspired air is warmer than expired air."
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1 only is correct",
+            "explanation": "Inspired air contains about 21% oxygen compared to 16% in expired air. Expired air contains more carbon dioxide (4%) than inspired air (0.04%), and expired air is warmer than inspired air because it absorbs body heat."
+          },
+          {
+            "questionNumber": 24,
+            "question": "Difference(s) between respiration and photosynthesis",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Respiration occurs at all times while photosynthesis occurs only in the presence of sunlight.",
+              "Respiration produces energy while photosynthesis consumes energy",
+              "Respiration uses oxygen while photosynthesis produces oxygen"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "1, 2 and 3 are all correct",
+            "explanation": "All three statements represent true differences: respiration occurs continuously, releases energy, and uses oxygen, whereas photosynthesis requires sunlight, consumes energy to synthesize organic food, and releases oxygen."
+          },
+          {
+            "questionNumber": "25",
+            "question": "During anaerobic respiration",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": [
+              "Glucose is completely oxidized",
+              "Less energy is produced",
+              "Toxic by-products are produced"
+            ],
+            "selectableOptions": [
+              "1, 2 and 3 are all correct",
+              "1 and 2 only are correct",
+              "2 and 3 only are correct",
+              "1 only is correct"
+            ],
+            "wordAnswer": "2 and 3 only are correct",
+            "explanation": "Anaerobic respiration yields less energy (2 ATP) and produces potentially toxic by-products like lactic acid or alcohol. Complete oxidation of glucose occurs only during aerobic respiration."
+          }
+        ]
+      },
+      {
+        "sectionType": "twoStatements",
+        "title": "Section IV",
+        "numberOfQuestions": 5,
+        "directions": "Each question consists of a First and Second statements. \nChoose: \nA. If both statements are true and the second statement is a correct explanation of the first. \nB. If both statements are true and the second statement is not a correct explanation of the first. \nC. If the first statement is true and the second statement is false. \nD. If the first statement is false and the second statement is true.",
+        "questions": [
+          {
+            "questionNumber": 26,
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "The rate of respiration is higher in a rat than in an elephant.",
+              "A rat loses more heat to the surrounding than an elephant."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: a rat has a high surface area to volume ratio causing rapid body heat loss, requiring a higher metabolic respiration rate than an elephant to maintain body temperature."
+          },
+          {
+            "questionNumber": 27,
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Aerobic respiration takes place in the cytoplasm.",
+              "Aerobic respiration produces more energy than anaerobic respiration."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The statement that aerobic respiration takes place in the cytoplasm is false because it occurs in mitochondria (cytoplasm is the site of anaerobic glycolysis). The statement that aerobic respiration produces more energy is true (yielding 36-38 ATP versus 2 ATP)."
+          },
+          {
+            "questionNumber": 28,
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Carbon monoxide is a respiratory poison.",
+              "Carbon monoxide prevents transport of oxygen to the tissues"
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is a correct explanation of the first",
+            "explanation": "Both statements are true: carbon monoxide is a respiratory poison because it binds tightly to hemoglobin, blocking oxygen binding and transport to tissues."
+          },
+          {
+            "questionNumber": 29,
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "The lung is an organ of gaseous exchange in man.",
+              "The lungs are protected by the rib cage."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "Both statements are True and the second statement is NOT a correct explanation of the first",
+            "explanation": "Both statements are true anatomical facts. However, rib cage protection describes skeletal shielding, not the functional reason why lungs perform gaseous exchange."
+          },
+          {
+            "questionNumber": "30",
+            "question": null,
+            "image": null,
+            "twoStatements": [
+              "Inspired air is warmer than expired air.",
+              "Respiration produces heat energy."
+            ],
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Both statements are True and the second statement is a correct explanation of the first",
+              "Both statements are True and the second statement is NOT a correct explanation of the first",
+              "First statement is True. Second statement is False",
+              "First statement is False. Second statement is True"
+            ],
+            "wordAnswer": "First statement is False. Second statement is True",
+            "explanation": "The statement that inspired air is warmer than expired air is false because expired air is warmed by body heat. The statement that respiration produces heat energy is true as heat is released during metabolic oxidation."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section V",
+        "numberOfQuestions": 10,
+        "directions": "Each question consists of four lettered headings A, B, C and D. \nSelect the heading which is closely related to the description.",
+        "questions": [
+          {
+            "questionNumber": 31,
+            "question": "A set of muscular movements used by animals to keep a gaseous exchange surface supplied with oxygen, and to remove carbon dioxide from the gaseous exchange surface.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Breathing",
+              "Respiration",
+              "Diffusion",
+              "Gaseous exchange"
+            ],
+            "wordAnswer": "Breathing",
+            "explanation": "Breathing refers to the mechanical muscular movements that ventilate lungs or respiratory surfaces. Respiration is internal cellular food oxidation; diffusion is passive gas movement; and gaseous exchange is gas swapping across membranes."
+          },
+          {
+            "questionNumber": 32,
+            "question": "Respiration in the presence of oxygen",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Aerobic respiration",
+              "Anaerobic respiration",
+              "Glycolysis",
+              "Fermentation"
+            ],
+            "wordAnswer": "Aerobic respiration",
+            "explanation": "Aerobic respiration is the breakdown of glucose in the presence of oxygen to produce energy, carbon dioxide, and water. Anaerobic respiration and fermentation occur without oxygen; and glycolysis is the initial oxygen-independent phase."
+          },
+          {
+            "questionNumber": 33,
+            "question": "The volume of air exchanged during normal breathing.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Tidal volume",
+              "Inspiratory reserve volume",
+              "Expiratory reserve volume",
+              "Total lung capacity"
+            ],
+            "wordAnswer": "Tidal volume",
+            "explanation": "Tidal volume is the volume of air inhaled or exhaled during normal, relaxed breathing. Inspiratory reserve volume is extra air forcibly inhaled; expiratory reserve volume is extra air forcibly exhaled; and total lung capacity is maximum possible lung volume."
+          },
+          {
+            "questionNumber": 34,
+            "question": "The volume of air that remains in the lungs after maximum expiration.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Tidal volume",
+              "Inspiratory reserve volume",
+              "Expiratory reserve volume",
+              "Residual volume"
+            ],
+            "wordAnswer": "Residual volume",
+            "explanation": "Residual volume is the air remaining in the lungs after maximum forced exhalation to prevent lung collapse. Tidal volume is normal breathing volume; inspiratory reserve volume is extra air forcibly inhaled; and expiratory reserve volume is extra air forcibly exhaled."
+          },
+          {
+            "questionNumber": 35,
+            "question": "It controls breathing rate.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Hypothalamus",
+              "Lungs",
+              "Medulla oblongata",
+              "Heart"
+            ],
+            "wordAnswer": "Medulla oblongata",
+            "explanation": "The medulla oblongata contains the respiratory center that detects blood carbon dioxide levels and controls breathing rate. Hypothalamus regulates temperature/emotions; lungs execute gas exchange; and the heart pumps blood."
+          },
+          {
+            "questionNumber": 36,
+            "question": "The site of aerobic respiration a eukaryotic cell.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Cytoplasm",
+              "Mitochondrion",
+              "Nucleus",
+              "Chloroplast"
+            ],
+            "wordAnswer": "Mitochondrion",
+            "explanation": "Mitochondria are the organelles where the Krebs cycle and oxidative phosphorylation take place. Cytoplasm hosts anaerobic glycolysis; nucleus stores genetic material; and chloroplasts carry out photosynthesis."
+          },
+          {
+            "questionNumber": 37,
+            "question": "The maximum volume of air that can be expired after deep inspiration.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Tidal volume",
+              "Inspiratory reserve volume",
+              "Vital lung capacity",
+              "Total lung capacity"
+            ],
+            "wordAnswer": "Vital lung capacity",
+            "explanation": "Vital lung capacity is the maximum total volume of air exhaled after maximum deep inhalation. Tidal volume is normal breathing volume; inspiratory reserve volume is additional air forcibly inhaled; and total lung capacity includes residual volume."
+          },
+          {
+            "questionNumber": 38,
+            "question": "The maximum volume of air that can be drawn into the lungs after normal inspiration.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Expiratory reserve volume",
+              "Inspiratory reserve volume",
+              "Vital lung capacity",
+              "Total lung capacity"
+            ],
+            "wordAnswer": "Inspiratory reserve volume",
+            "explanation": "Inspiratory reserve volume is the maximum extra air that can be inhaled after a normal inspiration. Expiratory reserve volume is extra air forcibly exhaled; vital lung capacity is max exhaled volume after max inspiration; and total lung capacity is total lung volume."
+          },
+          {
+            "questionNumber": 39,
+            "question": "The maximum volume of air that can be sent out of the lungs after normal expiration.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Expiratory reserve volume",
+              "Inspiratory reserve volume",
+              "Vital lung capacity",
+              "Total lung capacity"
+            ],
+            "wordAnswer": "Expiratory reserve volume",
+            "explanation": "Expiratory reserve volume is the maximum extra air that can be forcibly exhaled after a normal expiration. Inspiratory reserve volume is extra air forcibly inhaled; vital lung capacity is max exhaled volume after max inspiration; and total lung capacity includes residual volume."
+          },
+          {
+            "questionNumber": 40,
+            "question": "It may only be respired after long period of starvation.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Glucose",
+              "Lipid",
+              "Protein",
+              "Carbohydrate"
+            ],
+            "wordAnswer": "Protein",
+            "explanation": "Body proteins are broken down for energy only during prolonged starvation when carbohydrate and lipid reserves are exhausted. Glucose and carbohydrates are preferred first-line respiratory fuels, followed by stored lipids."
+          }
+        ]
+      },
+      {
+        "sectionType": "fourAlts",
+        "title": "Section VI",
+        "numberOfQuestions": 10,
+        "directions": "Each question or incomplete statement is followed by four suggested answers. Select the best answer in each case.",
+        "questions": [
+          {
+            "questionNumber": "41",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What is the name of the solution in flask D?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Caustic soda",
+              "Lime water",
+              "Pyrogallic acid",
+              "Sodium Bicarbonate"
+            ],
+            "wordAnswer": "Lime water",
+            "explanation": "Lime water in flask D reacts with carbon dioxide to form insoluble calcium carbonate, turning cloudy to confirm carbon dioxide release. Caustic soda in flask A absorbs carbon dioxide; pyrogallic acid absorbs oxygen; and sodium bicarbonate acts as an indicator."
+          },
+          {
+            "questionNumber": "42",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What is the name of the solution in flask A?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Caustic soda",
+              "Lime water",
+              "Pyrogallic acid",
+              "Sodium Bicarbonate"
+            ],
+            "wordAnswer": "Caustic soda",
+            "explanation": "Caustic soda in flask A absorbs pre-existing carbon dioxide from incoming air. Lime water in flasks B and D tests for carbon dioxide; pyrogallic acid absorbs oxygen; and sodium bicarbonate acts as a buffer/indicator."
+          },
+          {
+            "questionNumber": "43",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What is the role of the solution in flask D?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "To detect carbon dioxide in the air coming from bottle C.",
+              "To remove carbon dioxide from the incoming air.",
+              "To produce oxygen used by the small mammal.",
+              "To absorb oxygen"
+            ],
+            "wordAnswer": "To detect carbon dioxide in the air coming from bottle C.",
+            "explanation": "Flask D contains lime water to detect carbon dioxide released by the mammal in bottle C. Removing carbon dioxide from incoming air is done by caustic soda in flask A; producing oxygen is not performed by this setup; and pyrogallic acid absorbs oxygen."
+          },
+          {
+            "questionNumber": "44",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What is the role of the solution in flask A?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "To remove carbon dioxide from the incoming air.",
+              "To remove oxygen from the incoming air.",
+              "To remove water vapour from the incoming air",
+              "To produce oxygen used by the small mammal."
+            ],
+            "wordAnswer": "To remove carbon dioxide from the incoming air.",
+            "explanation": "Caustic soda in flask A removes all atmospheric carbon dioxide from incoming air so that any carbon dioxide detected in flask D comes solely from the mammal. Removing oxygen, removing water vapor, or producing oxygen are not functions of caustic soda in this setup."
+          },
+          {
+            "questionNumber": "45",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What color change in flask D indicates the presence carbon dioxide?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Solution in D turns milky.",
+              "Solution in D turns Blue.",
+              "Solution in D turns Blue black.",
+              "Solution in D remains clear."
+            ],
+            "wordAnswer": "Solution in D turns milky.",
+            "explanation": "Lime water in flask D reacts with carbon dioxide to form an insoluble white calcium carbonate precipitate, turning the solution milky. Turning blue occurs with Benedict's test; blue-black with iodine test for starch; and remaining clear indicates absence of carbon dioxide."
+          },
+          {
+            "questionNumber": "46",
+            "question": "It provides the energy for metabolic activities?.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Heat",
+              "ATP",
+              "DNA",
+              "RNA"
+            ],
+            "wordAnswer": "ATP",
+            "explanation": "ATP (adenosine triphosphate) is the chemical energy currency that powers metabolic reactions. Heat is a thermal energy byproduct; DNA carries genetic instructions; and RNA participates in protein synthesis."
+          },
+          {
+            "questionNumber": "47",
+            "question": "The apparatus below is used to find out if carbon dioxide is released during aerobic respiration by a small mammal. What precaution must be taken if the animal in bottle C is replaced by a plant?",
+            "image": "setup_aerobic_respiration_mammals.jpg",
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Place alkaline pyrogallic acid in flask A.",
+              "Spread paraffin oil on the mouth of flask A, B and D.",
+              "Cover bottle C with a dark cloth.",
+              "Cover bottle C with a transparent cloth."
+            ],
+            "wordAnswer": "Cover bottle C with a dark cloth.",
+            "explanation": "Covering bottle C with a dark cloth prevents photosynthesis, ensuring that the plant only respires and releases carbon dioxide. Placing pyrogallic acid removes oxygen needed for respiration; paraffin oil blocks gas flow; and a transparent cloth would allow photosynthesis to consume carbon dioxide."
+          },
+          {
+            "questionNumber": "48",
+            "question": "The role of mucus in the trachea of a mammal is",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "To dissolve oxygen",
+              "To reduce friction",
+              "To detect the presence of bacteria",
+              "To trap impurities"
+            ],
+            "wordAnswer": "To trap impurities",
+            "explanation": "Sticky mucus secreted by goblet cells traps inhaled dust particles, smoke, and microorganisms in the trachea. Oxygen dissolves across moist alveolar membranes; reducing friction is a function of pleural fluid; and detecting bacteria is an immune cell function."
+          },
+          {
+            "questionNumber": "49",
+            "question": "The presence of carbon dioxide in inspired can be detected using",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Sodium bicarbonate solution",
+              "Lime water",
+              "Pyrogallic acid",
+              "Caustic soda"
+            ],
+            "wordAnswer": "Lime water",
+            "explanation": "Lime water (calcium hydroxide) is used to detect carbon dioxide because it turns milky when reacting with carbon dioxide gas. Sodium bicarbonate is a pH indicator; pyrogallic acid absorbs oxygen; and caustic soda absorbs carbon dioxide without a visible color/milky test change."
+          },
+          {
+            "questionNumber": "50",
+            "question": "Its percentage is the same in inspired and expired air.",
+            "image": null,
+            "twoStatements": null,
+            "nonSelectableOptions": null,
+            "selectableOptions": [
+              "Oxygen",
+              "Carbon dioxide",
+              "Nitrogen",
+              "Water vapour"
+            ],
+            "wordAnswer": "Nitrogen",
+            "explanation": "Nitrogen is an inert gas that is neither absorbed nor produced during metabolism, remaining at approximately 78% in both inspired and expired air. Oxygen concentration decreases in expired air; carbon dioxide increases; and water vapor increases."
+          }
+        ]
+      }
+    ]
+  }
+}

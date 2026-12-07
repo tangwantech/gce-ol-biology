@@ -141,41 +141,41 @@ class SubscriptionActivity: AppCompatActivity(),
 
     }
 
-    private fun setMomoPayFlow(){
-
-        viewModel.transactionStatus.observe(this) {
-//            it.status?.let
-            it?.let{status ->
-                when(status) {
-                    MCQConstants.PENDING -> {
-//                        showRequestUserToPayDialog()
-
-                    }
-                    MCQConstants.SUCCESSFUL -> {
-                        showPaymentReceivedDialog()
-
-                        CoroutineScope(Dispatchers.IO).launch {
-                            delay(2000)
-                            withContext(Dispatchers.Main){
-                                showActivatingPackageDialog()
-//                                activateUserPackage()
-                            }
-                        }
-                    }
-                    MCQConstants.FAILED -> {
-                        showTransactionFailedDialog()
-                    }
-                    MCQConstants.NETWORK_ERROR -> {
-                        showNetWorkErrorDialog()
-                    }
-                }
-            }
-
-
-        }
-
-
-    }
+//    private fun setMomoPayFlow(){
+//
+//        viewModel.transactionStatus.observe(this) {
+////            it.status?.let
+//            it?.let{status ->
+//                when(status) {
+//                    MCQConstants.PENDING -> {
+////                        showRequestUserToPayDialog()
+//
+//                    }
+//                    MCQConstants.SUCCESSFUL -> {
+//                        showPaymentReceivedDialog()
+//
+//                        CoroutineScope(Dispatchers.IO).launch {
+//                            delay(2000)
+//                            withContext(Dispatchers.Main){
+//                                showActivatingPackageDialog()
+////                                activateUserPackage()
+//                            }
+//                        }
+//                    }
+//                    MCQConstants.FAILED -> {
+//                        showTransactionFailedDialog()
+//                    }
+//                    MCQConstants.NETWORK_ERROR -> {
+//                        showNetWorkErrorDialog()
+//                    }
+//                }
+//            }
+//
+//
+//        }
+//
+//
+//    }
 
 
     private fun showProcessingRequestDialog() {
@@ -267,12 +267,14 @@ class SubscriptionActivity: AppCompatActivity(),
         dialog?.show()
     }
 
-    private fun showTransactionFailedDialog() {
+    private fun showTransactionFailedDialog(error: String) {
         val view = layoutInflater.inflate(R.layout.package_activation_failed_dialog, null)
         val tvFailedMessage: TextView = view.findViewById(R.id.tvPackageActivationFailed)
+        val tvFailReasons: TextView = view.findViewById(R.id.tvFailReason)
         val btnOk: View? = view.findViewById(R.id.btnOk)
         tvFailedMessage.text =
             "${resources.getString(R.string.failed_to_activate_package)} ${viewModel.getSubjectPackageType()} "
+        tvFailReasons.text = resources.getString(R.string.possible_reasons, error)
 
         if (dialog != null){
             dialog?.dismiss()
@@ -486,7 +488,7 @@ class SubscriptionActivity: AppCompatActivity(),
 
             override fun onCreateTransactionFailed(error: String) {
                 runOnUiThread {
-                    showTransactionFailedDialog()
+                    showTransactionFailedDialog(error)
                 }
             }
 
@@ -545,9 +547,9 @@ class SubscriptionActivity: AppCompatActivity(),
 
             }
 
-            override fun onTransactionFailed() {
+            override fun onTransactionFailed(message:String) {
                 runOnUiThread {
-                    showTransactionFailedDialog()
+                    showTransactionFailedDialog(message)
                 }
             }
 
