@@ -443,12 +443,12 @@ class MainActivity : AppCompatActivity(),
 
     private fun displayClassSelectionAlertDialog(){
         val spinnerBinding = SpinnerLoBinding.inflate(layoutInflater)
-        val classes = listOf("Form 3", "Form 4", "Form 5")
+        val classes = listOf("Form 4", "Form 5")
         var selectedClassIndex: Int? = null
         val adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, classes)
         spinnerBinding.spinner.setAdapter(adapter)
         spinnerBinding.spinner.setOnItemClickListener { parent, view, position, id ->
-            selectedClassIndex = position
+            selectedClassIndex = position + 1
         }
 
 

@@ -107,6 +107,7 @@ class MCQConstants{
 
         const val SUBJECT_FILE_DATA_NAME = "subject_data.json"
         const val TERMS_URL = "file:///android_asset/Terms of Use of Service.html"
+        const val PRIVACY_POLICY_URL = "file:///android_asset/privacy_policy.html"
         const val MTN = "MTN"
         const val ORANGE = "ORANGE"
         const val MTN_MOMO = "MTN MOMO"

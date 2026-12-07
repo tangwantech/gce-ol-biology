@@ -1,6 +1,5 @@
 package com.example.gceolmcqs
 
-import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.SharedPreferences
 import android.net.Uri
@@ -143,18 +142,7 @@ class GCEFirstActivity : AppCompatActivity() {
     }
 
     private fun gotoPrivacyPolicy() {
-        val uri = Uri.parse(MCQConstants.PRIVACY_POLICY)
-        val intent = Intent(Intent.ACTION_VIEW, uri)
-        intent.addFlags(
-            Intent.FLAG_ACTIVITY_NO_HISTORY or
-                    Intent.FLAG_ACTIVITY_NEW_DOCUMENT or
-                    Intent.FLAG_ACTIVITY_MULTIPLE_TASK
-        )
-        try {
-            startActivity(intent)
-        } catch (e: ActivityNotFoundException) {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(MCQConstants.PRIVACY_POLICY)))
-        }
+        startActivity(PrivacyPolicyActivity.getIntent(this))
     }
 
     private fun errorDialog(errorMessage: String?){
