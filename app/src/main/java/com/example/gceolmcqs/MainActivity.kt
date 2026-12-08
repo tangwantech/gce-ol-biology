@@ -419,7 +419,7 @@ class MainActivity : AppCompatActivity(),
                 gotoAppURL()
             }
             setNegativeButton(getString(R.string.cancel)){_, _ ->
-                finish()
+
             }
             setCancelable(false)
         }.create().show()
